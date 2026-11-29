@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T07:01:27.267074Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borús időnk lesz, ma meggyújtják az első adventi gyertyát a Dóm téren",
+      "url": "https://szeged365.hu/2026/11/29/napi-pakk-borus-idonk-lesz-ma-meggyujtjak-az-elso-adventi-gyertyat-a-dom-teren/"
+    },
+    {
+      "first_seen": "2026-11-29T07:01:27.267074Z",
+      "published_at": "2026-11-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már közel 59 ezer szavazat érkezett a 2026-os Legszegedibb Szegediek versenyére: 101 voks dönt a sportolóknál, a művészeknél még ennél is szorosabb a helyzet!",
+      "url": "https://szeged365.hu/2026/11/20/mar-kozel-59-ezer-szavazat-erkezett-a-2026-os-legszegedibb-szegediek-versenyere-101-voks-dont-a-sportoloknal-a-muveszeknel-meg-ennel-is-szorosabb-a-helyzet/"
+    },
+    {
       "first_seen": "2026-11-28T19:09:47.363256Z",
       "published_at": "2026-11-28T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: esős, szeles napunk lesz, nyílt napot tart az SZTE, hamarosan startol a Szeged Advent",
       "url": "https://szeged365.hu/2026/11/26/napi-pakk-esos-szeles-napunk-lesz-nyilt-napot-tart-az-szte-hamarosan-startol-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-11-27T07:06:44.760111Z",
-      "published_at": "2026-11-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“Finom ecsetvonások, rendkívüli precizitás” – új kiállítás nyílik a Reök-palotában, Halmi-Horváth István nyolcvan alkotását csodálhatjuk meg",
-      "url": "https://szeged365.hu/2026/11/27/finom-ecsetvonasok-rendkivuli-precizitas-uj-kiallitas-nyilik-a-reok-palotaban-halmi-horvath-istvan-nyolcvan-alkotasat-csodalhatjuk-meg/"
-    },
-    {
-      "first_seen": "2026-11-27T07:06:44.760111Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós időben startol a Szeged Advent",
-      "url": "https://szeged365.hu/2026/11/27/napi-pakk-borongos-idoben-startol-a-szeged-advent/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:09:47.363256Z"
+  "updated_at": "2026-11-29T07:01:27.267074Z"
 }

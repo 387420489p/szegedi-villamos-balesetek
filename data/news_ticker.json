@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T10:01:47.743266Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szakembör rovatunk bemutatja: az út közepén hagytak egy sittes konténert Újszegeden, a ködben",
+      "url": "https://szeged365.hu/2026/11/29/szakembor-rovatunk-bemutatja-az-ut-kozepen-hagytak-egy-sittes-kontenert-ujszegeden-a-kodben/"
+    },
+    {
+      "first_seen": "2026-11-29T10:01:47.743266Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ahol a törődés tettekké válik: advent első vasárnapján újra útra készülnek a Trivega Angyalai",
+      "url": "https://szeged365.hu/2026/11/29/ahol-a-torodes-tettekke-valik-advent-elso-vasarnapjan-ujra-utra-keszulnek-a-trivega-angyalai/"
+    },
+    {
       "first_seen": "2026-11-29T07:01:27.267074Z",
       "published_at": "2026-11-29T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "“Itt többé nem lesz posta” – lebontották az egyik bezárt hivatal épületét Újszegeden",
       "url": "https://szeged365.hu/2026/11/27/itt-tobbe-nem-lesz-posta-lebontottak-az-egyik-bezart-hivatal-epuletet-ujszegeden/"
-    },
-    {
-      "first_seen": "2026-11-27T10:07:01.000388Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Több kamera is rögzítette a mezőkövesdi balesetet, mire riasztották a mozdonyvezetőt, a vonat már óránként száz kilométerrel haladt",
-      "url": "https://szeged365.hu/2026/11/27/tobb-kamera-is-rogzitette-a-mezokovesdi-balesetet-mire-riasztottak-a-mozdonyvezetot-a-vonat-mar-orankent-szaz-kilometerrel-haladt/"
-    },
-    {
-      "first_seen": "2026-11-27T07:06:44.760111Z",
-      "published_at": "2026-11-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: esős, szeles napunk lesz, nyílt napot tart az SZTE, hamarosan startol a Szeged Advent",
-      "url": "https://szeged365.hu/2026/11/26/napi-pakk-esos-szeles-napunk-lesz-nyilt-napot-tart-az-szte-hamarosan-startol-a-szeged-advent/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:01:27.267074Z"
+  "updated_at": "2026-11-29T10:01:47.743266Z"
 }

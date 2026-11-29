@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T19:02:17.188178Z",
+      "published_at": "2026-11-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hatalmas győzelem: kettős emberhátrányban nyert a Szeged-Csanád GA Ajka ellen!",
+      "url": "https://szeged365.hu/2026/11/28/hatalmas-gyozelem-kettos-emberhatranyban-nyert-a-szeged-csanad-ga-ajka-ellen/"
+    },
+    {
+      "first_seen": "2026-11-29T19:02:17.188178Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hétfőn végre előbújik a nap Szegeden, de továbbra is hideg lesz",
+      "url": "https://szeged365.hu/2026/11/29/hetfon-vegre-elobujik-a-nap-szegeden-de-tovabbra-is-hideg-lesz/"
+    },
+    {
       "first_seen": "2026-11-29T16:01:38.296973Z",
       "published_at": "2026-11-20T00:00:00",
       "reason": "prefiltered",
@@ -165,14 +181,6 @@
       "published_at": "2026-11-28T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
-      "title": "Hatalmas győzelem: kettős emberhátrányban nyert a Szeged-Csanád GA Ajka ellen!",
-      "url": "https://szeged365.hu/2026/11/28/hatalmas-gyozelem-kettos-emberhatranyban-nyert-a-szeged-csanad-ga-ajka-ellen/"
-    },
-    {
-      "first_seen": "2026-11-28T16:04:06.238958Z",
-      "published_at": "2026-11-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
       "title": "PSA Satellite- verseny érkezett Szegedre, a MyDay Sportcentrumban csapnak össze a fallabda ászai",
       "url": "https://szeged365.hu/2026/11/28/psa-satellite-verseny-erkezett-szegedre-a-myday-sportcentrumban-csapnak-ossze-a-fallabda-aszai/"
     },
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Közel 50 ezer voksnál jár a 2026-os Legszegedibb Szegediek versenye – mutatjuk, kik állnak jelenleg a kategóriák élén",
       "url": "https://szeged365.hu/2026/11/16/kozel-50-ezer-voksnal-jar-a-2026-os-legszegedibb-szegediek-versenye-mutatjuk-kik-allnak-jelenleg-a-kategoriak-elen/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
-      "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T16:01:38.296973Z"
+  "updated_at": "2026-11-29T19:02:17.188178Z"
 }

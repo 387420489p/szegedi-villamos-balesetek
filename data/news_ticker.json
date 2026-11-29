@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már közel 59 ezer szavazat érkezett a 2026-os Legszegedibb Szegediek versenyére: 101 voks dönt a sportolóknál, a művészeknél még ennél is szorosabb a helyzet!",
+      "url": "https://szeged365.hu/2026/11/20/mar-kozel-59-ezer-szavazat-erkezett-a-2026-os-legszegedibb-szegediek-versenyere-101-voks-dont-a-sportoloknal-a-muveszeknel-meg-ennel-is-szorosabb-a-helyzet/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-23T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "65 ezer voks érkezett a Legszegedibb Szegediek 2026-os versenyére: két kategóriában is kiélezett az első helyezett!",
+      "url": "https://szeged365.hu/2026/11/23/65-ezer-voks-erkezett-a-legszegedibb-szegediek-2026-os-versenyere-ket-kategoriaban-is-kielezett-az-elso-helyezett/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-28T00:00:00",
+      "reason": "ai_rejected",
+      "source_name": "Szeged365",
+      "title": "Döbbenetes videót kaptunk: nyitott ajtóval száguld a Napfény InterCity! (frissítve)",
+      "url": "https://szeged365.hu/2026/11/28/dobbenetes-videot-kaptunk-nyitott-ajtoval-szaguld-a-napfeny-intercity/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegeden is mozdonyokat selejtezett le a MÁV, egy nap alatt 11-et vontak ki a forgalomból",
+      "url": "https://szeged365.hu/2026/11/29/szegeden-is-mozdonyokat-selejtezett-le-a-mav-egy-nap-alatt-11-et-vontak-ki-a-forgalombol/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Eltűntként keresnek egy 17 éves szegedi lányt (fotó)",
+      "url": "https://szeged365.hu/2026/11/29/eltuntkent-keresnek-egy-17-eves-szegedi-lanyt-foto/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "„Legyünk együtt büszkék a szegediekre!” – Nagy Péter, Legszegedibb Sportoló is üzent, szavazzunk az idei Legszegedibb Szegediek jelöltjeire! (videó)",
+      "url": "https://szeged365.hu/2026/11/29/legyunk-egyutt-buszkek-a-szegediekre-nagy-peter-legszegedibb-sportolo-is-uzent-szavazzunk-az-idei-legszegedibb-szegediek-jeloltjeire-video/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“A lépcsőre állandóan oda van sza@va!” – már a Redditen is a szegedi Passzázs sor állapota a téma",
+      "url": "https://szeged365.hu/2026/11/29/a-lepcsore-allandoan-oda-van-szava-mar-a-redditen-is-a-szegedi-passzazs-sor-allapota-a-tema/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“Üdvözöljük Újszegeden, a rally pályán!” – kiakadtak a lakók a saras, járhatatlan utak miatt (fotók)",
+      "url": "https://szeged365.hu/2026/11/29/udvozoljuk-ujszegeden-a-rally-palyan-kiakadtak-a-lakok-a-saras-jarhatatlan-utak-miatt-fotok/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Boldog születésnapot, tram-train! Öt éve utazhatunk a villamosvasúton Szeged és Vásárhely között",
+      "url": "https://szeged365.hu/2026/11/29/boldog-szuletesnapot-tram-train-ot-eve-utazhatunk-a-villamosvasuton-szeged-es-vasarhely-kozott/"
+    },
+    {
+      "first_seen": "2026-11-29T16:01:38.296973Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Több gimnazista is kórházba került itthon, az utcán vásároltak e-cigit",
+      "url": "https://szeged365.hu/2026/11/29/tobb-gimnazista-is-korhazba-kerult-itthon-az-utcan-vasaroltak-e-cigit/"
+    },
+    {
       "first_seen": "2026-11-29T13:02:18.389369Z",
       "published_at": "2026-11-29T00:00:00",
       "reason": "prefiltered",
@@ -49,14 +129,6 @@
       "url": "https://szeged365.hu/2026/11/29/napi-pakk-borus-idonk-lesz-ma-meggyujtjak-az-elso-adventi-gyertyat-a-dom-teren/"
     },
     {
-      "first_seen": "2026-11-29T07:01:27.267074Z",
-      "published_at": "2026-11-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már közel 59 ezer szavazat érkezett a 2026-os Legszegedibb Szegediek versenyére: 101 voks dönt a sportolóknál, a művészeknél még ennél is szorosabb a helyzet!",
-      "url": "https://szeged365.hu/2026/11/20/mar-kozel-59-ezer-szavazat-erkezett-a-2026-os-legszegedibb-szegediek-versenyere-101-voks-dont-a-sportoloknal-a-muveszeknel-meg-ennel-is-szorosabb-a-helyzet/"
-    },
-    {
       "first_seen": "2026-11-28T19:09:47.363256Z",
       "published_at": "2026-11-28T00:00:00",
       "reason": "prefiltered",
@@ -71,14 +143,6 @@
       "source_name": "Szeged365",
       "title": "„Szavazzatok idén is mindenkire, mert erős a mezőny!” – Szalai Gréta is üzent a szegedieknek a Legszegedibb Szegediek 2026-os évadának kapcsán (videó)",
       "url": "https://szeged365.hu/2026/11/19/szavazzatok-iden-is-mindenkire-mert-eros-a-mezony-szalai-greta-is-uzent-a-szegedieknek-a-legszegedibb-szegediek-2026-os-evadanak-kapcsan-video/"
-    },
-    {
-      "first_seen": "2026-11-28T16:04:06.238958Z",
-      "published_at": "2026-11-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "65 ezer voks érkezett a Legszegedibb Szegediek 2026-os versenyére: két kategóriában is kiélezett az első helyezett!",
-      "url": "https://szeged365.hu/2026/11/23/65-ezer-voks-erkezett-a-legszegedibb-szegediek-2026-os-versenyere-ket-kategoriaban-is-kielezett-az-elso-helyezett/"
     },
     {
       "first_seen": "2026-11-28T16:04:06.238958Z",
@@ -143,14 +207,6 @@
       "source_name": "Szeged365",
       "title": "Meccsnap: az év utolsó mérkőzése vár a Szeged-Csanád GA-ra, hazai pályán küzdenek meg az FC Ajkával",
       "url": "https://szeged365.hu/2026/11/28/meccsnap-az-ev-utolso-merkozese-var-a-szeged-csanad-ga-ra-hazai-palyan-kuzdenek-meg-az-fc-ajkaval/"
-    },
-    {
-      "first_seen": "2026-11-28T13:02:41.042001Z",
-      "published_at": "2026-11-28T00:00:00",
-      "reason": "ai_rejected",
-      "source_name": "Szeged365",
-      "title": "Döbbenetes videót kaptunk: nyitott ajtóval száguld a Napfény InterCity!",
-      "url": "https://szeged365.hu/2026/11/28/dobbenetes-videot-kaptunk-nyitott-ajtoval-szaguld-a-napfeny-intercity/"
     },
     {
       "first_seen": "2026-11-28T07:01:37.980619Z",
@@ -263,64 +319,8 @@
       "source_name": "Szeged365",
       "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
       "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“Buzdítalak benneteket, hogy szavazzatok” – a 2022-ben Legszegedibb Zenész címmel díjazott Czutor Zoltán videóüzenetet küldött az idei Legszegedibb Szegediek kapcsán (videó)",
-      "url": "https://szeged365.hu/2026/11/26/buzditalak-benneteket-hogy-szavazzatok-a-2022-ben-legszegedibb-zenesz-cimmel-dijazott-czutor-zoltan-videouzenetet-kuldott-az-idei-legszegedibb-szegediek-kapcsan-video/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-21T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Nem a Legszegedibb Jótevő vagyok, hanem egy híd az emberek között” – Kovács Dénes is üzent a szegedieknek a 2026-os Legszegedibb Szegediek kapcsán (videó)",
-      "url": "https://szeged365.hu/2026/11/21/nem-a-legszegedibb-jotevo-vagyok-hanem-egy-hid-az-emberek-kozott-kovacs-denes-is-uzent-a-szegedieknek-a-2026-os-legszegedibb-szegediek-kapcsan-video/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Elhunyt Melocco Miklós szobrászművész, a szegedi Szabadság pillangója alkotója",
-      "url": "https://szeged365.hu/2026/11/27/elhunyt-melocco-miklos-szobraszmuvesz-a-szegedi-szabadsag-pillangoja-alkotoja/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 Kikapcs: adventi varázslat, metálőrület és sztárparádé – mutatjuk, milyen programok várnak a hétvégén Szegeden",
-      "url": "https://szeged365.hu/2026/11/27/szeged365-kikapcs-adventi-varazslat-metalorulet-es-sztarparade-mutatjuk-milyen-programok-varnak-a-hetvegen-szegeden/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ma startol a Szeged Advent! A főszervezővel jártuk végig, mi vár ránk a Dóm téren és a belvárosban (videó)",
-      "url": "https://szeged365.hu/2026/11/27/ma-startol-a-szeged-advent-a-foszervezovel-jartuk-vegig-mi-var-rank-a-dom-teren-es-a-belvarosban-video/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegeden és térségében csökkent leginkább a külföldi vendégek száma októberben",
-      "url": "https://szeged365.hu/2026/11/27/szegeden-es-tersegeben-csokkent-leginkabb-a-kulfoldi-vendegek-szama-oktoberben/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-12-05T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egy este Szegeden, ahol a konyha és a bor ugyanazt a nyelvet beszéli: Kurucz Attila és Maurer Oszkár borvacsorája a Próbafülkében",
-      "url": "https://szeged365.hu/2026/11/27/egy-este-szegeden-ahol-a-konyha-es-a-bor-ugyanazt-a-nyelvet-beszeli-kurucz-attila-es-maurer-oszkar-borvacsoraja-a-probafulkeben/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T13:02:18.389369Z"
+  "updated_at": "2026-11-29T16:01:38.296973Z"
 }

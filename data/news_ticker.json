@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T13:02:18.389369Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hatalmas büszkeség: bronzérmet szerzett a szegedi Rédai Tekla Anita az Kötöttfogású Országos Bajnokságon",
+      "url": "https://szeged365.hu/2026/11/29/hatalmas-buszkeseg-bronzermet-szerzett-a-szegedi-redai-tekla-anita-az-kotottfogasu-orszagos-bajnoksagon/"
+    },
+    {
+      "first_seen": "2026-11-29T13:02:18.389369Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Pofátlan parkolás level1000: zöldterületen, keresztbe-kasul – autó mindenhol a szegedi klinikánál",
+      "url": "https://szeged365.hu/2026/11/29/pofatlan-parkolas-level1000-zoldteruleten-keresztbe-kasul-auto-mindenhol-a-szegedi-klinikanal/"
+    },
+    {
+      "first_seen": "2026-11-29T13:02:18.389369Z",
+      "published_at": "2026-11-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Most forrósodik fel igazán a PSA Satellite Szegeden, hamarosan kezdődnek a döntők",
+      "url": "https://szeged365.hu/2026/11/29/most-forrosodik-fel-igazan-a-psa-satellite-szegeden-hamarosan-kezdodnek-a-dontok/"
+    },
+    {
       "first_seen": "2026-11-29T10:01:47.743266Z",
       "published_at": "2026-11-29T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Egy este Szegeden, ahol a konyha és a bor ugyanazt a nyelvet beszéli: Kurucz Attila és Maurer Oszkár borvacsorája a Próbafülkében",
       "url": "https://szeged365.hu/2026/11/27/egy-este-szegeden-ahol-a-konyha-es-a-bor-ugyanazt-a-nyelvet-beszeli-kurucz-attila-es-maurer-oszkar-borvacsoraja-a-probafulkeben/"
-    },
-    {
-      "first_seen": "2026-11-27T10:07:01.000388Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Minden tisztségéről lemond Jellinek Dániel, nem ő lesz a Szeged Plaza bevásárlóközpontot is tulajdonló Indotek-csoport vezetője",
-      "url": "https://szeged365.hu/2026/11/27/minden-tisztsegerol-lemond-jellinek-daniel-nem-o-lesz-a-szeged-plaza-bevasarlokozpontot-is-tulajdonlo-indotek-csoport-vezetoje/"
-    },
-    {
-      "first_seen": "2026-11-27T10:07:01.000388Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ének az Életért – jótékonysági gospel koncertet szerveznek a szegedi babákért a Honvéd téri református templomban",
-      "url": "https://szeged365.hu/2026/11/27/enek-az-eletert-jotekonysagi-gospel-koncertet-szerveznek-a-szegedi-babakert-a-honved-teri-reformatus-templomban/"
-    },
-    {
-      "first_seen": "2026-11-27T10:07:01.000388Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“Itt többé nem lesz posta” – lebontották az egyik bezárt hivatal épületét Újszegeden",
-      "url": "https://szeged365.hu/2026/11/27/itt-tobbe-nem-lesz-posta-lebontottak-az-egyik-bezart-hivatal-epuletet-ujszegeden/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T10:01:47.743266Z"
+  "updated_at": "2026-11-29T13:02:18.389369Z"
 }

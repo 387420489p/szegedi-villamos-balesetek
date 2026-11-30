@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-30T07:06:47.782558Z",
+      "published_at": "2026-11-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már közel 59 ezer szavazat érkezett a 2026-os Legszegedibb Szegediek versenyére: 101 voks dönt a sportolóknál, a művészeknél még ennél is szorosabb a helyzet!",
+      "url": "https://szeged365.hu/2026/11/20/mar-kozel-59-ezer-szavazat-erkezett-a-2026-os-legszegedibb-szegediek-versenyere-101-voks-dont-a-sportoloknal-a-muveszeknel-meg-ennel-is-szorosabb-a-helyzet/"
+    },
+    {
+      "first_seen": "2026-11-30T07:06:47.782558Z",
+      "published_at": "2026-11-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Fellobbant a hit lángja Szegeden, meggyújtották az első adventi gyertyát a Dóm téren",
+      "url": "https://szeged365.hu/2026/11/30/fellobbant-a-hit-langja-szegeden-meggyujtottak-az-elso-adventi-gyertyat-a-dom-teren/"
+    },
+    {
+      "first_seen": "2026-11-30T07:06:47.782558Z",
+      "published_at": "2026-11-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“Nagyon büszke vagyok arra, hogy betölthetem ezt a pozíciót” – megszólalt Jonas Källman, miután ő lett az OTP Bank-PICK Szeged új vezetőedzője",
+      "url": "https://szeged365.hu/2026/11/30/nagyon-buszke-vagyok-arra-hogy-betolthetem-ezt-a-poziciot-megszolalt-jonas-kallman-miutan-o-lett-az-otp-bank-pick-szeged-uj-vezetoedzoje/"
+    },
+    {
+      "first_seen": "2026-11-30T07:06:47.782558Z",
+      "published_at": "2026-11-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "„Engedd be a napfényt!” – megvan az első Szeged Pride időpontja",
+      "url": "https://szeged365.hu/2026/11/30/engedd-be-a-napfenyt-megvan-az-elso-szeged-pride-idopontja/"
+    },
+    {
+      "first_seen": "2026-11-30T07:06:47.782558Z",
+      "published_at": "2026-11-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: előbújik a nap, de száraz hideg lesz, ma is vár a Szeged Advent!",
+      "url": "https://szeged365.hu/2026/11/30/napi-pakk-elobujik-a-nap-de-szaraz-hideg-lesz-ma-is-var-a-szeged-advent/"
+    },
+    {
       "first_seen": "2026-11-29T19:02:17.188178Z",
       "published_at": "2026-11-28T00:00:00",
       "reason": "prefiltered",
@@ -15,14 +55,6 @@
       "source_name": "Szeged365",
       "title": "Hétfőn végre előbújik a nap Szegeden, de továbbra is hideg lesz",
       "url": "https://szeged365.hu/2026/11/29/hetfon-vegre-elobujik-a-nap-szegeden-de-tovabbra-is-hideg-lesz/"
-    },
-    {
-      "first_seen": "2026-11-29T16:01:38.296973Z",
-      "published_at": "2026-11-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már közel 59 ezer szavazat érkezett a 2026-os Legszegedibb Szegediek versenyére: 101 voks dönt a sportolóknál, a művészeknél még ennél is szorosabb a helyzet!",
-      "url": "https://szeged365.hu/2026/11/20/mar-kozel-59-ezer-szavazat-erkezett-a-2026-os-legszegedibb-szegediek-versenyere-101-voks-dont-a-sportoloknal-a-muveszeknel-meg-ennel-is-szorosabb-a-helyzet/"
     },
     {
       "first_seen": "2026-11-29T16:01:38.296973Z",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Ünnepi fényárba borult a város: hivatalosan is kezdetét vette a Szeged Advent (fotók és videó)",
       "url": "https://szeged365.hu/2026/11/27/unnepi-fenyarba-borult-a-varos-hivatalosan-is-kezdetet-vette-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-11-27T16:00:54.631867Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Michael Apelgren közös megegyezéssel távozik a PICK Szegedtől",
-      "url": "https://szeged365.hu/2026/11/27/michael-apelgren-kozos-megegyezessel-tavozik-a-pick-szegedtol/"
-    },
-    {
-      "first_seen": "2026-11-27T16:00:54.631867Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Forever Black Friday a szegedi Kalmár Motornál: egy hónapon át 20% kedvezményt adnak a motoros ruházatra (videó)",
-      "url": "https://szeged365.hu/2026/11/27/forever-black-friday-a-szegedi-kalmar-motornal-egy-honapon-at-20-kedvezmenyt-adnak-a-motoros-ruhazatra-video/"
-    },
-    {
-      "first_seen": "2026-11-27T16:00:54.631867Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Nehéz döntések előtt a PICK Szeged: a következő időszakban szűkebb pénzügyi keretekkel számolnak",
-      "url": "https://szeged365.hu/2026/11/27/nehez-dontesek-elott-a-pick-szeged-a-kovetkezo-idoszakban-szukebb-penzugyi-keretekkel-szamolnak/"
-    },
-    {
-      "first_seen": "2026-11-27T13:06:27.749142Z",
-      "published_at": "2026-11-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Közel 50 ezer voksnál jár a 2026-os Legszegedibb Szegediek versenye – mutatjuk, kik állnak jelenleg a kategóriák élén",
-      "url": "https://szeged365.hu/2026/11/16/kozel-50-ezer-voksnal-jar-a-2026-os-legszegedibb-szegediek-versenye-mutatjuk-kik-allnak-jelenleg-a-kategoriak-elen/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T19:02:17.188178Z"
+  "updated_at": "2026-11-30T07:06:47.782558Z"
 }

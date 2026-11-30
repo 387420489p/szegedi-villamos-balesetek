@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-30T10:08:00.675708Z",
+      "published_at": "2026-11-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vasútmodell kiállítás jön Szegedre: terepasztalok, működő LEGO-vasút, és különleges diorámák költöznek az Agórába",
+      "url": "https://szeged365.hu/2026/11/30/vasutmodell-kiallitas-jon-szegedre-terepasztalok-mukodo-lego-vasut-es-kulonleges-dioramak-koltoznek-az-agoraba/"
+    },
+    {
+      "first_seen": "2026-11-30T10:08:00.675708Z",
+      "published_at": "2026-11-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“Elérkezett egy pillanat, amiről nem könnyű írni” – tíz év után búcsúzik Bánhidi Bence az OTP Bank-PICK Szegedtől",
+      "url": "https://szeged365.hu/2026/11/30/elerkezett-egy-pillanat-amirol-nem-konnyu-irni-tiz-ev-utan-bucsuzik-banhidi-bence-az-otp-bank-pick-szegedtol/"
+    },
+    {
       "first_seen": "2026-11-30T07:06:47.782558Z",
       "published_at": "2026-11-20T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "A hétvégén is velünk maradnak a felhők Szegeden",
       "url": "https://szeged365.hu/2026/11/27/a-hetvegen-is-velunk-maradnak-a-felhok-szegeden/"
-    },
-    {
-      "first_seen": "2026-11-27T19:08:24.686021Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Két autó karambolozott Újszegeden, forgalmi akadály alakult ki",
-      "url": "https://szeged365.hu/2026/11/27/ket-auto-karambolozott-ujszegeden-forgalmi-akadaly-alakult-ki/"
-    },
-    {
-      "first_seen": "2026-11-27T16:00:54.631867Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ünnepi fényárba borult a város: hivatalosan is kezdetét vette a Szeged Advent (fotók és videó)",
-      "url": "https://szeged365.hu/2026/11/27/unnepi-fenyarba-borult-a-varos-hivatalosan-is-kezdetet-vette-a-szeged-advent/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:06:47.782558Z"
+  "updated_at": "2026-11-30T10:08:00.675708Z"
 }

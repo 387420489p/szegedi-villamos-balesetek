@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-01T10:02:22.826741Z",
+      "published_at": "2026-11-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már közel 80 ezer voks érkezett a 2026-os Legszegedibb Szegediek versenyére: a tanítók kategóriájában most mindössze 2 szavazat dönt!",
+      "url": "https://szeged365.hu/2026/11/30/mar-kozel-80-ezer-voks-erkezett-a-2026-os-legszegedibb-szegediek-versenyere-a-tanitok-kategoriajaban-most-mindossze-2-szavazat-dont/"
+    },
+    {
+      "first_seen": "2026-12-01T10:02:22.826741Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A Szegeden gyárat építő BYD maradt a világ legnagyobb elektromosautó-beszállítója, míg a Tesla piaci részesedése csökkent",
+      "url": "https://szeged365.hu/2026/12/01/a-szegeden-gyarat-epito-byd-maradt-a-vilag-legnagyobb-elektromosauto-beszallitoja-mig-a-tesla-piaci-reszesedese-csokkent/"
+    },
+    {
+      "first_seen": "2026-12-01T10:02:22.826741Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Bodó Ricsi után mehet a PICK Szegedtől távozó Bánhidi Bence",
+      "url": "https://szeged365.hu/2026/12/01/bodo-ricsi-utan-mehet-a-pick-szegedtol-tavozo-banhidi-bence/"
+    },
+    {
+      "first_seen": "2026-12-01T10:02:22.826741Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Tizenegy gyermek édesanyja, két unoka nagymamája – Joób Dóra, Legszegedibb Nő is arra buzdít, hogy szavazz a 2026-os Legszegedibb Szegediek jelöltjeire! (videó)",
+      "url": "https://szeged365.hu/2026/12/01/tizenegy-gyermek-edesanyja-ket-unoka-nagymamaja-joob-dora-legszegedibb-no-is-arra-buzdit-hogy-szavazz-a-2026-os-legszegedibb-szegediek-jeloltjeire-video/"
+    },
+    {
+      "first_seen": "2026-12-01T10:02:22.826741Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ne csak nézd a trendeket, diktáld őket! – Operatőrt keres a Szeged365 és a Marketing365!",
+      "url": "https://szeged365.hu/2026/12/01/ne-csak-nezd-a-trendeket-diktald-oket-operatort-keres-a-szeged365-es-a-marketing365/"
+    },
+    {
       "first_seen": "2026-12-01T07:02:43.619431Z",
       "published_at": "2026-12-01T00:00:00",
       "reason": "prefiltered",
@@ -119,14 +159,6 @@
       "source_name": "Szeged365",
       "title": "Az energia már a tányéron kezdődik: Kis Máté megmutatta, mit érdemes enni edzés előtt a szegedi Hummus Plusban (videó)",
       "url": "https://szeged365.hu/2026/11/30/az-energia-mar-a-tanyeron-kezdodik-kis-mate-megmutatta-mit-erdemes-enni-edzes-elott-a-szegedi-hummus-plusban-video/"
-    },
-    {
-      "first_seen": "2026-11-30T16:09:04.806382Z",
-      "published_at": "2026-11-30T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már közel 80 ezer voks érkezett a 2026-os Legszegedibb Szegediek versenyére: a tanítók kategóriájában most mindössze 2 szavazat dönt!",
-      "url": "https://szeged365.hu/2026/11/30/mar-kozel-80-ezer-voks-erkezett-a-2026-os-legszegedibb-szegediek-versenyere-a-tanitok-kategoriajaban-most-mindossze-2-szavazat-dont/"
     },
     {
       "first_seen": "2026-11-30T16:09:04.806382Z",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Hatalmas győzelem: kettős emberhátrányban nyert a Szeged-Csanád GA Ajka ellen!",
       "url": "https://szeged365.hu/2026/11/28/hatalmas-gyozelem-kettos-emberhatranyban-nyert-a-szeged-csanad-ga-ajka-ellen/"
-    },
-    {
-      "first_seen": "2026-11-29T19:02:17.188178Z",
-      "published_at": "2026-11-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Hétfőn végre előbújik a nap Szegeden, de továbbra is hideg lesz",
-      "url": "https://szeged365.hu/2026/11/29/hetfon-vegre-elobujik-a-nap-szegeden-de-tovabbra-is-hideg-lesz/"
-    },
-    {
-      "first_seen": "2026-11-29T16:01:38.296973Z",
-      "published_at": "2026-11-28T00:00:00",
-      "reason": "ai_rejected",
-      "source_name": "Szeged365",
-      "title": "Döbbenetes videót kaptunk: nyitott ajtóval száguld a Napfény InterCity! (frissítve)",
-      "url": "https://szeged365.hu/2026/11/28/dobbenetes-videot-kaptunk-nyitott-ajtoval-szaguld-a-napfeny-intercity/"
-    },
-    {
-      "first_seen": "2026-11-29T16:01:38.296973Z",
-      "published_at": "2026-11-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“A lépcsőre állandóan oda van sza@va!” – már a Redditen is a szegedi Passzázs sor állapota a téma",
-      "url": "https://szeged365.hu/2026/11/29/a-lepcsore-allandoan-oda-van-szava-mar-a-redditen-is-a-szegedi-passzazs-sor-allapota-a-tema/"
-    },
-    {
-      "first_seen": "2026-11-29T16:01:38.296973Z",
-      "published_at": "2026-11-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“Üdvözöljük Újszegeden, a rally pályán!” – kiakadtak a lakók a saras, járhatatlan utak miatt (fotók)",
-      "url": "https://szeged365.hu/2026/11/29/udvozoljuk-ujszegeden-a-rally-palyan-kiakadtak-a-lakok-a-saras-jarhatatlan-utak-miatt-fotok/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-01T07:02:43.619431Z"
+  "updated_at": "2026-12-01T10:02:22.826741Z"
 }

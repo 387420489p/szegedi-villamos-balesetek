@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-01T07:02:43.619431Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: ködös reggellel indul a december Szegeden, fotókiállítás nyílik a csatkai roma búcsúról",
+      "url": "https://szeged365.hu/2026/12/01/napi-pakk-kodos-reggellel-indul-a-december-szegeden-fotokiallitas-nyilik-a-csatkai-roma-bucsurol/"
+    },
+    {
       "first_seen": "2026-11-30T19:08:18.787239Z",
       "published_at": "2026-11-30T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "“Üdvözöljük Újszegeden, a rally pályán!” – kiakadtak a lakók a saras, járhatatlan utak miatt (fotók)",
       "url": "https://szeged365.hu/2026/11/29/udvozoljuk-ujszegeden-a-rally-palyan-kiakadtak-a-lakok-a-saras-jarhatatlan-utak-miatt-fotok/"
-    },
-    {
-      "first_seen": "2026-11-29T16:01:38.296973Z",
-      "published_at": "2026-11-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Boldog születésnapot, tram-train! Öt éve utazhatunk a villamosvasúton Szeged és Vásárhely között",
-      "url": "https://szeged365.hu/2026/11/29/boldog-szuletesnapot-tram-train-ot-eve-utazhatunk-a-villamosvasuton-szeged-es-vasarhely-kozott/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:08:18.787239Z"
+  "updated_at": "2026-12-01T07:02:43.619431Z"
 }

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-01T19:05:33.362747Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Botka László: „Szeged egyik legfontosabb kerékpárútját újítjuk fel” – folytatódnak a felújítási munkák a Makkosházi körúti kerékpárúton (fotók)",
+      "url": "https://szeged365.hu/2026/12/01/botka-laszlo-szeged-egyik-legfontosabb-kerekparutjat-ujitjuk-fel-folytatodnak-a-felujitasi-munkak-a-makkoshazi-koruti-kerekparuton-fotok/"
+    },
+    {
+      "first_seen": "2026-12-01T19:05:33.362747Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Cidri lesz a szerda: napközben is 0 fok körül alakul a hőmérséklet Szegeden",
+      "url": "https://szeged365.hu/2026/12/01/cidri-lesz-a-szerda-napkozben-is-0-fok-korul-alakul-a-homerseklet-szegeden/"
+    },
+    {
       "first_seen": "2026-12-01T16:09:28.835206Z",
       "published_at": "2026-12-01T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Elképesztően büszkék vagyunk rájuk: Nagy Csongor magyar bajnok lett, Mórahalomról pedig 19 aranyéremmel tértek haza a szatymazi judósok!",
       "url": "https://szeged365.hu/2026/11/30/elkepesztoen-buszkek-vagyunk-rajuk-nagy-csongor-magyar-bajnok-lett-morahalomrol-pedig-19-aranyeremmel-tertek-haza-a-szatymazi-judosok/"
-    },
-    {
-      "first_seen": "2026-11-30T13:08:28.681594Z",
-      "published_at": "2026-11-30T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Tűzzsonglőrök és jégből jeges maci: ilyen volt a Szeged Advent első hétvégéje (galériák)",
-      "url": "https://szeged365.hu/2026/11/30/tuzzsonglorok-es-jegbol-jeges-maci-ilyen-volt-a-szeged-advent-elso-hetvegeje-galeriak/"
-    },
-    {
-      "first_seen": "2026-11-30T13:08:28.681594Z",
-      "published_at": "2026-11-30T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Lerobbant a Szeged-Békéscsaba között közlekedő vonat, pótlóbuszok közlekednek",
-      "url": "https://szeged365.hu/2026/11/30/lerobbant-a-szeged-bekescsaba-kozott-kozlekedo-vonat-potlobuszok-kozlekednek/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-01T16:09:28.835206Z"
+  "updated_at": "2026-12-01T19:05:33.362747Z"
 }

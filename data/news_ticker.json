@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-02T07:08:36.101212Z",
+      "published_at": "2026-12-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Férfi-nő viszony, párkapcsolat és az átalakuló személyiség – fergeteges vígjátékkal indul az új év a Szegedi Nemzeti Színház Kisszínházában",
+      "url": "https://szeged365.hu/2026/12/02/ferfi-no-viszony-parkapcsolat-es-az-atalakulo-szemelyiseg-fergeteges-vigjatekkal-indul-az-uj-ev-a-szegedi-nemzeti-szinhaz-kisszinhazaban/"
+    },
+    {
+      "first_seen": "2026-12-02T07:08:36.101212Z",
+      "published_at": "2026-12-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borús, ködös időnk lesz, repülhetnek a plüssök a Pick Arénában, vár a Manó Műhely a Dóm téren",
+      "url": "https://szeged365.hu/2026/12/02/napi-pakk-borus-kodos-idonk-lesz-repulhetnek-a-plussok-a-pick-arenaban-var-a-mano-muhely-a-dom-teren/"
+    },
+    {
       "first_seen": "2026-12-01T19:05:33.362747Z",
       "published_at": "2026-12-01T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "„Legyünk együtt büszkék a szegediekre!” – Nagy Péter, Legszegedibb Sportoló is üzent, szavazzunk az idei Legszegedibb Szegediek jelöltjeire! (videó)",
       "url": "https://szeged365.hu/2026/11/29/legyunk-egyutt-buszkek-a-szegediekre-nagy-peter-legszegedibb-sportolo-is-uzent-szavazzunk-az-idei-legszegedibb-szegediek-jeloltjeire-video/"
-    },
-    {
-      "first_seen": "2026-11-30T13:08:28.681594Z",
-      "published_at": "2026-11-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Hatalmas büszkeség: bronzérmet szerzett a szegedi Rédai Tekla Anita a Kötöttfogású Országos Bajnokságon",
-      "url": "https://szeged365.hu/2026/11/29/hatalmas-buszkeseg-bronzermet-szerzett-a-szegedi-redai-tekla-anita-az-kotottfogasu-orszagos-bajnoksagon/"
-    },
-    {
-      "first_seen": "2026-11-30T13:08:28.681594Z",
-      "published_at": "2026-11-30T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Elképesztően büszkék vagyunk rájuk: Nagy Csongor magyar bajnok lett, Mórahalomról pedig 19 aranyéremmel tértek haza a szatymazi judósok!",
-      "url": "https://szeged365.hu/2026/11/30/elkepesztoen-buszkek-vagyunk-rajuk-nagy-csongor-magyar-bajnok-lett-morahalomrol-pedig-19-aranyeremmel-tertek-haza-a-szatymazi-judosok/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:05:33.362747Z"
+  "updated_at": "2026-12-02T07:08:36.101212Z"
 }

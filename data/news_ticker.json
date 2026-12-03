@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Jó ügy mellé állt az OTP Bank-Pick Szeged: szurkolói mezt ajánlottak fel egy makói beteg kisfiú segítésére",
+      "url": "https://szeged365.hu/2026/12/02/jo-ugy-melle-allt-az-otp-bank-pick-szeged-szurkoloi-mezt-ajanlottak-fel-egy-makoi-beteg-kisfiu-segitesere/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-11-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Műtő helyett napokon keresztül egy kórteremben végeztek beavatkozásokat a szegedi női klinikán, megszólalt az egyetem is az ügyben",
+      "url": "https://szeged365.hu/2026/12/02/muto-helyett-napokon-keresztul-egy-korteremben-vegeztek-beavatkozasokat-a-szegedi-noi-klinikan-megszolalt-az-egyetem-is-az-ugyben/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napokon belül elfogták a férfit, aki megrongálta a 44. Magyar Sajtófotó Kiállítást Szegeden",
+      "url": "https://szeged365.hu/2026/12/03/napokon-belul-elfogtak-a-ferfit-aki-megrongalta-a-44-magyar-sajtofoto-kiallitast-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Folytatódik Herman Krisztofer hollandiai útja: ezúttal Remy Bonjasky K-1 Világbajnok akadémiájának működésébe kapott betekintést",
+      "url": "https://szeged365.hu/2026/12/03/folytatodik-herman-krisztofer-hollandiai-utja-ezuttal-remy-bonjasky-k-1-vilagbajnok-akademiajanak-mukodesebe-kapott-betekintest/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Kadétokkal telt meg az Erzsébet liget: közös Mikulás-futással készült az ünnepekre a honvédség Szegeden (galéria)",
+      "url": "https://szeged365.hu/2026/12/03/kadetokkal-telt-meg-az-erzsebet-liget-kozos-mikulas-futassal-keszult-az-unnepekre-a-honvedseg-szegeden-galeria/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hősies mentőakció: jégbe fagyott lábú fiatal hattyút szabadítottak ki Szegeden (galéria és videó)",
+      "url": "https://szeged365.hu/2026/12/03/hosies-mentoakcio-jegbe-fagyott-labu-fiatal-hattyut-szabaditottak-ki-szegeden-galeria/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Mintha kicsit elszabadultak volna az állatok Szegeden: racka juh szaladgált a Zászló utcában, kóborló kecskék gazdiját keresik az ipari parkban (videóval)",
+      "url": "https://szeged365.hu/2026/12/03/mintha-kicsit-elszabadultak-volna-az-allatok-szegeden-racka-juh-szaladgalt-a-zaszlo-utcaban-koborlo-kecskek-gazdijat-keresik-az-ipari-parkban-videoval/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Röst Gergely, szegedi matematikus: a szifiliszjárvány további beavatkozások nélkül magától nem áll meg",
+      "url": "https://szeged365.hu/2026/12/03/rost-gergely-szegedi-matematikus-a-szifiliszjarvany-tovabbi-beavatkozasok-nelkul-magatol-nem-all-meg/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Mikuláscsomagokat potyogtatnak szerteszét a városban, játékra hívják a szegedieket a rendőrök",
+      "url": "https://szeged365.hu/2026/12/03/mikulascsomagokat-potyogtatnak-szerteszet-a-varosban-jatekra-hivjak-a-szegedieket-a-rendorok/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegeden is új szabályok jöhetnek a fogvatartottak mindennapjaiban, átfogó felülvizsgálatot folytat a BvOP",
+      "url": "https://szeged365.hu/2026/12/03/szegeden-is-uj-szabalyok-johetnek-a-fogvatartottak-mindennapjaiban-atfogo-felulvizsgalatot-folytat-a-bvop/"
+    },
+    {
+      "first_seen": "2026-12-03T13:00:09.605734Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Traktorral akart felborítani egy autót a férfi, mert feljelentést tettek egy ismerősével szemben – most ellene is vádat emelt a Szegedi Járási Ügyészség",
+      "url": "https://szeged365.hu/2026/12/03/traktorral-akart-felboritani-egy-autot-a-ferfi-mert-feljelentest-tettek-egy-ismerosevel-szemben-most-ellene-is-vadat-emelt-a-szegedi-jarasi-ugyeszseg/"
+    },
+    {
       "first_seen": "2026-12-03T07:00:30.331955Z",
       "published_at": "2026-11-23T00:00:00",
       "reason": "prefiltered",
@@ -213,14 +301,6 @@
       "published_at": "2026-12-02T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
-      "title": "Jó ügy mellé állt az OTP-Bank Pick Szeged: szurkolói mezt ajánlottak fel egy makói beteg kisfiú segítésére",
-      "url": "https://szeged365.hu/2026/12/02/jo-ugy-melle-allt-az-otp-bank-pick-szeged-szurkoloi-mezt-ajanlottak-fel-egy-makoi-beteg-kisfiu-segitesere/"
-    },
-    {
-      "first_seen": "2026-12-02T13:00:07.108802Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
       "title": "Az ünnepi készülődésben is egyél egészségesen: az ÁRKÁD Szeged kedvenc bowljai és salátái házhoz jönnek (videó)",
       "url": "https://szeged365.hu/2026/12/02/az-unnepi-keszulodesben-is-egyel-egeszsegesen-az-arkad-szeged-kedvenc-bowljai-es-salatai-hazhoz-jonnek-video/"
     },
@@ -239,88 +319,8 @@
       "source_name": "Szeged365",
       "title": "A csokimikulás mellé egy közös mozizás? Mutatjuk, milyen filmeket nézhetünk meg hétvégén Újszegeden",
       "url": "https://szeged365.hu/2026/12/02/a-csokimikulas-melle-egy-kozos-mozizas-mutatjuk-milyen-filmeket-nezhetunk-meg-hetvegen-ujszegeden/"
-    },
-    {
-      "first_seen": "2026-12-02T13:00:07.108802Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ugye milyen jó lenne egyszer úgy vendégül látni az egész családot, hogy te is élvezed az ünneplést? Mutatjuk, hol tehetitek meg Szegeden (videó)",
-      "url": "https://szeged365.hu/2026/12/02/ugye-milyen-jo-lenne-egyszer-ugy-vendegul-latni-az-egesz-csaladot-hogy-te-is-elvezed-az-unneplest-mutatjuk-hol-tehetitek-meg-szegeden-video/"
-    },
-    {
-      "first_seen": "2026-12-02T13:00:07.108802Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Tegyük együtt szebbé azok karácsonyát, akiknek kevesebb jutott: ünnepi jótékonysági gálára hívják a szegedieket",
-      "url": "https://szeged365.hu/2026/12/02/tegyuk-egyutt-szebbe-azok-karacsonyat-akiknek-kevesebb-jutott-unnepi-jotekonysagi-galara-hivjak-a-szegedieket/"
-    },
-    {
-      "first_seen": "2026-12-02T13:00:07.108802Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Nem szeretném megvárni, amíg valaki meghal” – koromsötétben közlekednek az ELI-körforgalomnál, egy szegedi buszsofőr sürgős megoldást kér",
-      "url": "https://szeged365.hu/2026/12/02/nem-szeretnem-megvarni-amig-valaki-meghal-koromsotetben-kozlekednek-az-eli-korforgalomnal-egy-szegedi-buszsofor-surgos-megoldast-ker/"
-    },
-    {
-      "first_seen": "2026-12-02T13:00:07.108802Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Eltűnt egy 15 éves fiú, keresi a kisteleki rendőrség (fotó)",
-      "url": "https://szeged365.hu/2026/12/02/eltunt-egy-15-eves-fiu-keresi-a-kisteleki-rendorseg-foto/"
-    },
-    {
-      "first_seen": "2026-12-02T10:01:12.235388Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Hatalmas büszkeség! Ismét Szegedre került az Év Bejglije cím, ráadásul négy nagydíjjal tért haza a REÖK Kézműves Cukrászda!",
-      "url": "https://szeged365.hu/2026/12/02/hatalmas-buszkeseg-ismet-szegedre-kerult-az-ev-bejglije-cim-raadasul-negy-nagydijjal-tert-haza-a-reok-kezmuves-cukraszda/"
-    },
-    {
-      "first_seen": "2026-12-02T10:01:12.235388Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A fiataloké a jövő: három SZTE-s, földrajz szakos hallgató kapta meg a Nemzeti Felsőoktatási Ösztöndíjat a 2026/2027-es tanévben",
-      "url": "https://szeged365.hu/2026/12/02/a-fiataloke-a-jovo-harom-szte-s-foldrajz-szakos-hallgato-kapta-meg-a-nemzeti-felsooktatasi-osztondijat-a-2026-2027-es-tanevben/"
-    },
-    {
-      "first_seen": "2026-12-02T10:01:12.235388Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Műtő helyett napokon keresztül egy kórteremben végeztek beavatkozásokat a szegedi női klinikán, megszólalt az egyetem is az ügyben",
-      "url": "https://szeged365.hu/2026/12/02/muto-helyett-napokon-keresztul-egy-korteremben-vegeztek-beavatkozasokat-a-szegedi-noi-klinikan-megszolalt-az-egyetem-is-az-ugyben/"
-    },
-    {
-      "first_seen": "2026-12-02T10:01:12.235388Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Pofánk leszakad: Hódmezővásárhely után Szegeden is megrongálták a 44. Magyar Sajtófotó Kiállítást",
-      "url": "https://szeged365.hu/2026/12/02/pofank-leszakad-hodmezovasarhely-utan-szegeden-is-megrongaltak-a-44-magyar-sajtofoto-kiallitast/"
-    },
-    {
-      "first_seen": "2026-12-02T07:08:36.101212Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Férfi-nő viszony, párkapcsolat és az átalakuló személyiség – fergeteges vígjátékkal indul az új év a Szegedi Nemzeti Színház Kisszínházában",
-      "url": "https://szeged365.hu/2026/12/02/ferfi-no-viszony-parkapcsolat-es-az-atalakulo-szemelyiseg-fergeteges-vigjatekkal-indul-az-uj-ev-a-szegedi-nemzeti-szinhaz-kisszinhazaban/"
-    },
-    {
-      "first_seen": "2026-12-02T07:08:36.101212Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borús, ködös időnk lesz, repülhetnek a plüssök a Pick Arénában, vár a Manó Műhely a Dóm téren",
-      "url": "https://szeged365.hu/2026/12/02/napi-pakk-borus-kodos-idonk-lesz-repulhetnek-a-plussok-a-pick-arenaban-var-a-mano-muhely-a-dom-teren/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:00:30.331955Z"
+  "updated_at": "2026-12-03T13:00:09.605734Z"
 }

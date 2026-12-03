@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-03T07:00:30.331955Z",
+      "published_at": "2026-11-23T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "65 ezer voks érkezett a Legszegedibb Szegediek 2026-os versenyére: két kategóriában is kiélezett az első helyezett!",
+      "url": "https://szeged365.hu/2026/11/23/65-ezer-voks-erkezett-a-legszegedibb-szegediek-2026-os-versenyere-ket-kategoriaban-is-kielezett-az-elso-helyezett/"
+    },
+    {
+      "first_seen": "2026-12-03T07:00:30.331955Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ho-ho-hoooo! Vállára veszi hatalmas puttonyát a mikulás, és vasárnap több helyszínre is ellátogat Szegeden",
+      "url": "https://szeged365.hu/2026/12/03/ho-ho-hoooo-vallara-veszi-hatalmas-puttonyat-a-mikulas-es-vasarnap-tobb-helyszinre-is-ellatogat-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-03T07:00:30.331955Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: csütörtökön hideg, télies időre számíthatunk, de programokkal vár a Szeged Advent a Dóm téren",
+      "url": "https://szeged365.hu/2026/12/03/napi-pakk-csutortokon-hideg-telies-idore-szamithatunk-de-programokkal-var-a-szeged-advent-a-dom-teren/"
+    },
+    {
+      "first_seen": "2026-12-03T07:00:30.331955Z",
+      "published_at": "2026-12-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A BYD alapító-vezérigazgatóját fogadta Magyar Péter: 2027-ben megkezdi a működését Szegeden Európa legnagyobb elektromos autógyára",
+      "url": "https://szeged365.hu/2026/12/02/a-byd-alapito-vezerigazgatojat-fogadta-magyar-peter-2027-ben-megkezdi-a-mukodeset-szegeden-europa-legnagyobb-elektromos-autogyara/"
+    },
+    {
       "first_seen": "2026-12-02T19:05:16.507913Z",
       "published_at": "2026-12-01T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: borús, ködös időnk lesz, repülhetnek a plüssök a Pick Arénában, vár a Manó Műhely a Dóm téren",
       "url": "https://szeged365.hu/2026/12/02/napi-pakk-borus-kodos-idonk-lesz-repulhetnek-a-plussok-a-pick-arenaban-var-a-mano-muhely-a-dom-teren/"
-    },
-    {
-      "first_seen": "2026-12-01T19:05:33.362747Z",
-      "published_at": "2026-12-01T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Botka László: „Szeged egyik legfontosabb kerékpárútját újítjuk fel” – folytatódnak a felújítási munkák a Makkosházi körúti kerékpárúton (fotók)",
-      "url": "https://szeged365.hu/2026/12/01/botka-laszlo-szeged-egyik-legfontosabb-kerekparutjat-ujitjuk-fel-folytatodnak-a-felujitasi-munkak-a-makkoshazi-koruti-kerekparuton-fotok/"
-    },
-    {
-      "first_seen": "2026-12-01T19:05:33.362747Z",
-      "published_at": "2026-12-01T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Cidri lesz a szerda: napközben is 0 fok körül alakul a hőmérséklet Szegeden",
-      "url": "https://szeged365.hu/2026/12/01/cidri-lesz-a-szerda-napkozben-is-0-fok-korul-alakul-a-homerseklet-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-01T16:09:28.835206Z",
-      "published_at": "2026-12-01T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Tizenegy gyermek édesanyja, két unoka nagymamája – Joób Dóra, Legszegedibb Nő is arra buzdít, hogy szavazz a 2026-os Legszegedibb Szegediek jelöltjeire! (videó)",
-      "url": "https://szeged365.hu/2026/12/01/tizenegy-gyermek-edesanyja-ket-unoka-nagymamaja-joob-dora-legszegedibb-no-is-arra-buzdit-hogy-szavazz-a-2026-os-legszegedibb-szegediek-jeloltjeire-video/"
-    },
-    {
-      "first_seen": "2026-12-01T16:09:28.835206Z",
-      "published_at": "2026-11-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "65 ezer voks érkezett a Legszegedibb Szegediek 2026-os versenyére: két kategóriában is kiélezett az első helyezett!",
-      "url": "https://szeged365.hu/2026/11/23/65-ezer-voks-erkezett-a-legszegedibb-szegediek-2026-os-versenyere-ket-kategoriaban-is-kielezett-az-elso-helyezett/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:05:16.507913Z"
+  "updated_at": "2026-12-03T07:00:30.331955Z"
 }

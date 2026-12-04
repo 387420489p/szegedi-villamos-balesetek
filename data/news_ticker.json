@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-04T10:04:14.099186Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Monumentális monográfia született az SZTE szegedi történetének első 24 évéről – a közel 1400 oldalas mű 43 szerző közreműködésével készült",
+      "url": "https://szeged365.hu/2026/12/04/monumentalis-monografia-szuletett-az-szte-szegedi-tortenetenek-elso-24-everol-a-kozel-1400-oldalas-mu-43-szerzo-kozremukodesevel-keszult/"
+    },
+    {
+      "first_seen": "2026-12-04T10:04:14.099186Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Esik a hó Szegeden! A hópihék mellé viszont elsőfokú figyelmeztetést kaptunk ónos eső miatt Csongrád-Csanád megyére",
+      "url": "https://szeged365.hu/2026/12/04/esik-a-ho-szegeden-elsofoku-figyelmeztetest-kaptunk-onos-eso-miatt-csongrad-csanad-megyere/"
+    },
+    {
+      "first_seen": "2026-12-04T10:04:14.099186Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Nem járatta iskolába a gyerekeket egy Csongrád-Csanád megyei házaspár, felfüggesztett börtönbüntetésre ítélték őket Szegeden",
+      "url": "https://szeged365.hu/2026/12/04/nem-jaratta-iskolaba-a-gyerekeket-egy-csongrad-csanad-megyei-hazaspar-felfuggesztett-bortonbuntetesre-iteltek-oket-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-04T10:04:14.099186Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A szegedi Csillagbörtönbe került Till Tamás gyilkosa, akit 15 év fegyházbüntetésre ítélt a Kecskeméti Törvényszék",
+      "url": "https://szeged365.hu/2026/12/04/a-szegedi-csillagbortonbe-kerult-till-tamas-gyilkosa-akit-15-ev-fegyhazbuntetesre-itelt-a-kecskemeti-torvenyszek/"
+    },
+    {
       "first_seen": "2026-12-04T07:02:38.113528Z",
       "published_at": "2026-11-23T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Bezártak minket! A Szeged365 csapata a szegedi Haunted House-ban próbálta ki magát (videó)",
       "url": "https://szeged365.hu/2026/12/02/bezartak-minket-a-szeged365-csapata-a-szegedi-haunted-house-ban-probalta-ki-magat-video/"
-    },
-    {
-      "first_seen": "2026-12-02T16:04:05.216221Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Hír érkezett az Északi-sarkról: jön a Mikulás Szegedre!",
-      "url": "https://szeged365.hu/2026/12/02/hir-erkezett-az-eszaki-sarkrol-jon-a-mikulas-szegedre/"
-    },
-    {
-      "first_seen": "2026-12-02T16:04:05.216221Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Kárpáti Krisztián az OTP Bank-PICK Szeged új másodedzője",
-      "url": "https://szeged365.hu/2026/12/02/karpati-krisztian-az-otp-bank-pick-szeged-uj-masodedzoje/"
-    },
-    {
-      "first_seen": "2026-12-02T16:04:05.216221Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Hamarosan elrajtol az év utolsó hazai mérkőzése a Pick Arénában, repülhetnek a plüssök",
-      "url": "https://szeged365.hu/2026/12/02/hamarosan-elrajtol-az-ev-utolso-hazai-merkozese-a-pick-arenaban-repulhetnek-a-plussok/"
-    },
-    {
-      "first_seen": "2026-12-02T16:04:05.216221Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„A tehetségek támogatása a jövőbe történő befektetés” –210 középiskolás és egyetemista kap városi támogatást",
-      "url": "https://szeged365.hu/2026/12/02/a-tehetsegek-tamogatasa-a-jovobe-torteno-befektetes-210-kozepiskolas-es-egyetemista-kap-varosi-tamogatast/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:02:38.113528Z"
+  "updated_at": "2026-12-04T10:04:14.099186Z"
 }

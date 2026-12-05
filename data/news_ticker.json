@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T16:00:53.590584Z",
+      "published_at": "2026-12-05T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Parlagból puszta: a szegedi Füvészkert segít visszahozni a löszgyepeket a Körös-Maros Nemzeti Parkban (galéria)",
+      "url": "https://szeged365.hu/2026/12/05/parlagbol-puszta-a-szegedi-fuveszkert-segit-visszahozni-a-loszgyepeket-a-koros-maros-nemzeti-parkban-galeria/"
+    },
+    {
       "first_seen": "2026-12-05T10:02:24.363260Z",
       "published_at": "2026-12-05T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Lufik a Kakasos templom mellett: megnyílt a harmadik szegedi PlusMarket a Kálvin téren (videó)",
       "url": "https://szeged365.hu/2026/12/03/lufik-a-kakasos-templom-mellett-megnyilt-a-harmadik-szegedi-plusmarket-a-kalvin-teren-video/"
-    },
-    {
-      "first_seen": "2026-12-03T16:00:53.389615Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A Bring Floyd pénteken elhozza a Hold sötét oldalát a Szeged Városi Rock Klubba",
-      "url": "https://szeged365.hu/2026/12/03/a-bring-floyd-penteken-elhozza-a-hold-sotet-oldalat-a-szeged-varosi-rock-klubba/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:02:24.363260Z"
+  "updated_at": "2026-12-05T16:00:53.590584Z"
 }

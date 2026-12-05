@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T10:02:24.363260Z",
+      "published_at": "2026-12-05T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Fodor Antal petíciót indított, hogy Szeged önkormányzata megvásárolja a Centrum-gödröt",
+      "url": "https://szeged365.hu/2026/12/05/peticio-indult-hogy-a-szeged-onkormanyzata-megvasarolja-a-centrum-godrot/"
+    },
+    {
       "first_seen": "2026-12-05T07:06:10.602764Z",
       "published_at": "2026-11-24T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "A Bring Floyd pénteken elhozza a Hold sötét oldalát a Szeged Városi Rock Klubba",
       "url": "https://szeged365.hu/2026/12/03/a-bring-floyd-penteken-elhozza-a-hold-sotet-oldalat-a-szeged-varosi-rock-klubba/"
-    },
-    {
-      "first_seen": "2026-12-03T13:00:09.605734Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Jó ügy mellé állt az OTP Bank-Pick Szeged: szurkolói mezt ajánlottak fel egy makói beteg kisfiú segítésére",
-      "url": "https://szeged365.hu/2026/12/02/jo-ugy-melle-allt-az-otp-bank-pick-szeged-szurkoloi-mezt-ajanlottak-fel-egy-makoi-beteg-kisfiu-segitesere/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-05T07:06:10.602764Z"
+  "updated_at": "2026-12-05T10:02:24.363260Z"
 }

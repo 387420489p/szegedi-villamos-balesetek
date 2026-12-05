@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T19:01:32.694539Z",
+      "published_at": "2026-12-05T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vasárnap is folytatódik a ködös, borongós idő Szegeden",
+      "url": "https://szeged365.hu/2026/12/05/vasarnap-is-folytatodik-a-kodos-borongos-ido-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-05T19:01:32.694539Z",
+      "published_at": "2026-12-05T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Fáj vagy nem fáj? A szegedi Lézergyógyászat doktornője szerint a lézerkezelések egyik legmakacsabb tévhite nem igaz (videó)",
+      "url": "https://szeged365.hu/2026/12/05/faj-vagy-nem-faj-a-szegedi-lezergyogyaszat-doktornoje-szerint-a-lezerkezelesek-egyik-legmakacsabb-tevhite-nem-igaz-video/"
+    },
+    {
       "first_seen": "2026-12-05T16:00:53.590584Z",
       "published_at": "2026-12-05T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "A kormányhivatal az év végéig adott határidőt a szegedi női klinika műtőjének felújítására",
       "url": "https://szeged365.hu/2026/12/03/a-kormanyhivatal-az-ev-vegeig-adott-hataridot-a-szegedi-noi-klinika-mutojenek-felujitasara/"
-    },
-    {
-      "first_seen": "2026-12-03T16:00:53.389615Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Magyar Péter szerint pártpolitikai okok miatt kapott több óvoda kevesebb támogatást – szegedi intézmény is érintett lehet",
-      "url": "https://szeged365.hu/2026/12/03/magyar-peter-szerint-partpolitikai-okok-miatt-kapott-tobb-ovoda-kevesebb-tamogatast-szegedi-intezmeny-is-erintett-lehet/"
-    },
-    {
-      "first_seen": "2026-12-03T16:00:53.389615Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Lufik a Kakasos templom mellett: megnyílt a harmadik szegedi PlusMarket a Kálvin téren (videó)",
-      "url": "https://szeged365.hu/2026/12/03/lufik-a-kakasos-templom-mellett-megnyilt-a-harmadik-szegedi-plusmarket-a-kalvin-teren-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:00:53.590584Z"
+  "updated_at": "2026-12-05T19:01:32.694539Z"
 }

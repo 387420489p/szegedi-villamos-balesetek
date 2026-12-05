@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T07:06:10.602764Z",
+      "published_at": "2026-11-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "„A mai napig erőt ad, hogy megérte és megéri küzdeni” – Détári Vilmos, a Legszegedibb Jótevő is szavazásra buzdít minden szegedit a 2026-os Legszegedibb Szegediek versenyen! (videó)",
+      "url": "https://szeged365.hu/2026/11/24/a-mai-napig-erot-ad-hogy-megerte-es-megeri-kuzdeni-detari-vilmos-a-legszegedibb-jotevo-is-szavazasra-buzdit-minden-szegedit-a-2026-os-legszegedibb-szegediek-versenyen-v/"
+    },
+    {
+      "first_seen": "2026-12-05T07:06:10.602764Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Dupla metálroham lesz Szegeden: a Bullet For My Valentine és a Machine Head dalai rázzák meg a Rock Klubot",
+      "url": "https://szeged365.hu/2026/12/04/dupla-metalroham-lesz-szegeden-a-bullet-for-my-valentine-es-a-machine-head-dalai-razzak-meg-a-rock-klubot/"
+    },
+    {
+      "first_seen": "2026-12-05T07:06:10.602764Z",
+      "published_at": "2026-12-05T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: felhős idővel, és 0 fok körüli hőmérséklettel köszönt ránk a hétvége Szegeden, Walt Disney születésnapján",
+      "url": "https://szeged365.hu/2026/12/05/napi-pakk-felhos-idovel-es-0-fok-koruli-homerseklettel-koszont-rank-a-hetvege-szegeden-walt-disney-szuletesnapjan/"
+    },
+    {
       "first_seen": "2026-12-04T19:02:07.108256Z",
       "published_at": "2026-12-04T00:00:00",
       "reason": "prefiltered",
@@ -47,14 +71,6 @@
       "source_name": "Szeged365",
       "title": "Szegedi Pletykák: „mindennek örülök, ha van mellé pálinka” – avagy arról kérdeztük a szegedieket, hogy mi volt a legrosszabb karácsonyi ajándék, amit valaha kaptak (videó)",
       "url": "https://szeged365.hu/2026/12/04/szegedi-pletykak-mindennek-orulok-ha-van-melle-palinka-avagy-arrol-kerdeztuk-a-szegedieket-hogy-mi-volt-a-legrosszabb-karacsonyi-ajandek-amit-valaha-kaptak-video/"
-    },
-    {
-      "first_seen": "2026-12-04T16:02:31.846736Z",
-      "published_at": "2026-11-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„A mai napig erőt ad, hogy megérte és megéri küzdeni” – Détári Vilmos, a Legszegedibb Jótevő is szavazásra buzdít minden szegedit a 2026-os Legszegedibb Szegediek versenyen! (videó)",
-      "url": "https://szeged365.hu/2026/11/24/a-mai-napig-erot-ad-hogy-megerte-es-megeri-kuzdeni-detari-vilmos-a-legszegedibb-jotevo-is-szavazasra-buzdit-minden-szegedit-a-2026-os-legszegedibb-szegediek-versenyen-v/"
     },
     {
       "first_seen": "2026-12-04T16:02:31.846736Z",
@@ -221,14 +237,6 @@
       "published_at": "2026-12-04T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
-      "title": "Dupla metalroham lesz Szegeden: a Bullet For My Valentine és a Machine Head dalai rázzák meg a Rock Klubot",
-      "url": "https://szeged365.hu/2026/12/04/dupla-metalroham-lesz-szegeden-a-bullet-for-my-valentine-es-a-machine-head-dalai-razzak-meg-a-rock-klubot/"
-    },
-    {
-      "first_seen": "2026-12-04T07:02:38.113528Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
       "title": "Napi pakk: marad a hideg és a mínusz, tűzzsonglőr show vár a Dóm téren",
       "url": "https://szeged365.hu/2026/12/04/napi-pakk-marad-a-hideg-es-a-minusz-tuzzsonglor-show-var-a-dom-teren/"
     },
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Jó ügy mellé állt az OTP Bank-Pick Szeged: szurkolói mezt ajánlottak fel egy makói beteg kisfiú segítésére",
       "url": "https://szeged365.hu/2026/12/02/jo-ugy-melle-allt-az-otp-bank-pick-szeged-szurkoloi-mezt-ajanlottak-fel-egy-makoi-beteg-kisfiu-segitesere/"
-    },
-    {
-      "first_seen": "2026-12-03T13:00:09.605734Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Műtő helyett napokon keresztül egy kórteremben végeztek beavatkozásokat a szegedi női klinikán, megszólalt az egyetem is az ügyben",
-      "url": "https://szeged365.hu/2026/12/02/muto-helyett-napokon-keresztul-egy-korteremben-vegeztek-beavatkozasokat-a-szegedi-noi-klinikan-megszolalt-az-egyetem-is-az-ugyben/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:02:07.108256Z"
+  "updated_at": "2026-12-05T07:06:10.602764Z"
 }

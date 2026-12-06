@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-06T16:06:44.586000Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Letépte a rendszámtáblát, letörte a visszapillantó tükröt, a hátsó szélvédőt pedig megkarcolta – személygépkocsit rongált meg egy nő Szegeden, keresi a rendőrség",
+      "url": "https://szeged365.hu/2026/12/06/letepte-a-rendszamtablat-letorte-a-visszapillanto-tukrot-a-hatso-szelvedot-pedig-megkarcolta-szemelygepkocsit-rongalt-meg-egy-no-szegeden-keresi-a-rendorseg/"
+    },
+    {
+      "first_seen": "2026-12-06T16:06:44.586000Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ez menő: Miyawaki-minierdőket hoznak létre Szegeden",
+      "url": "https://szeged365.hu/2026/12/06/ez-meno-miyawaki-minierdoket-hoznak-letre-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-06T16:06:44.586000Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Két napig délelőttönként pótlóbusz jár majd a tram-train és a vonatok helyett Szeged és Hódmezővásárhely között",
+      "url": "https://szeged365.hu/2026/12/06/ket-napig-delelottonkent-potlobusz-jar-majd-a-tram-train-es-a-vonatok-helyett-szeged-es-hodmezovasarhely-kozott/"
+    },
+    {
       "first_seen": "2026-12-06T13:00:08.453764Z",
       "published_at": "2026-12-06T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Nem járatta iskolába a gyerekeket egy Csongrád-Csanád megyei házaspár, felfüggesztett börtönbüntetésre ítélték őket Szegeden",
       "url": "https://szeged365.hu/2026/12/04/nem-jaratta-iskolaba-a-gyerekeket-egy-csongrad-csanad-megyei-hazaspar-felfuggesztett-bortonbuntetesre-iteltek-oket-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-04T10:04:14.099186Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A szegedi Csillagbörtönbe került Till Tamás gyilkosa, akit 15 év fegyházbüntetésre ítélt a Kecskeméti Törvényszék",
-      "url": "https://szeged365.hu/2026/12/04/a-szegedi-csillagbortonbe-kerult-till-tamas-gyilkosa-akit-15-ev-fegyhazbuntetesre-itelt-a-kecskemeti-torvenyszek/"
-    },
-    {
-      "first_seen": "2026-12-04T07:02:38.113528Z",
-      "published_at": "2026-11-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "65 ezer voks érkezett a Legszegedibb Szegediek 2026-os versenyére: két kategóriában is kiélezett az első helyezett!",
-      "url": "https://szeged365.hu/2026/11/23/65-ezer-voks-erkezett-a-legszegedibb-szegediek-2026-os-versenyere-ket-kategoriaban-is-kielezett-az-elso-helyezett/"
-    },
-    {
-      "first_seen": "2026-12-04T07:02:38.113528Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szuper hír: végre aluljárót kaphat a Szabadkai úti vasúti átjáró Szegeden, már megvan az építési engedély",
-      "url": "https://szeged365.hu/2026/12/04/szuper-hir-vegre-aluljarot-kaphat-a-szabadkai-uti-vasuti-atjaro-szegeden-mar-megvan-az-epitesi-engedely/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T13:00:08.453764Z"
+  "updated_at": "2026-12-06T16:06:44.586000Z"
 }

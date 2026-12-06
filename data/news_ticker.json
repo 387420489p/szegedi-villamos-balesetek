@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-06T10:08:43.353579Z",
+      "published_at": "2026-12-05T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Petíció indult, hogy Szeged önkormányzata megvásárolja a Centrum-gödröt",
+      "url": "https://szeged365.hu/2026/12/05/peticio-indult-hogy-a-szeged-onkormanyzata-megvasarolja-a-centrum-godrot/"
+    },
+    {
+      "first_seen": "2026-12-06T10:08:43.353579Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A szegedi rendőrök is nagy erőkkel keresik a Börzsönyben eltűnt fiatal párt (fotók)",
+      "url": "https://szeged365.hu/2026/12/06/a-szegedi-rendorok-is-nagy-erokkel-keresik-a-borzsonyben-eltunt-fiatal-part-fotok/"
+    },
+    {
+      "first_seen": "2026-12-06T10:08:43.353579Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már majdnem 5 millió kilométernél jár a szegedi tram-train: elképesztő számokat közölt a MÁV",
+      "url": "https://szeged365.hu/2026/12/06/mar-majdnem-5-millio-kilometernel-jar-a-szegedi-tram-train-elkepeszto-szamokat-kozolt-a-mav/"
+    },
+    {
       "first_seen": "2026-12-06T07:09:48.596538Z",
       "published_at": "2026-12-04T00:00:00",
       "reason": "prefiltered",
@@ -63,14 +87,6 @@
       "source_name": "Szeged365",
       "title": "Parlagból puszta: a szegedi Füvészkert segít visszahozni a löszgyepeket a Körös-Maros Nemzeti Parkban (galéria)",
       "url": "https://szeged365.hu/2026/12/05/parlagbol-puszta-a-szegedi-fuveszkert-segit-visszahozni-a-loszgyepeket-a-koros-maros-nemzeti-parkban-galeria/"
-    },
-    {
-      "first_seen": "2026-12-05T10:02:24.363260Z",
-      "published_at": "2026-12-05T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Fodor Antal petíciót indított, hogy Szeged önkormányzata megvásárolja a Centrum-gödröt",
-      "url": "https://szeged365.hu/2026/12/05/peticio-indult-hogy-a-szeged-onkormanyzata-megvasarolja-a-centrum-godrot/"
     },
     {
       "first_seen": "2026-12-05T07:06:10.602764Z",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "„Az ország kulturális vérkeringésének egyik motorja” – 180 millió forintos támogatást kapott volna a Szegedi Szabadtéri, de a minisztérium leállította a pénzek kifizetését",
       "url": "https://szeged365.hu/2026/12/03/az-orszag-kulturalis-verkeringesenek-egyik-motorja-megis-allami-tamogatas-nelkul-maradhat-a-szegedi-szabadteri/"
-    },
-    {
-      "first_seen": "2026-12-03T19:06:12.109776Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Nem sok változást hoz időjárás terén a péntek, marad a szürke, fagyos, téli idő Szegeden",
-      "url": "https://szeged365.hu/2026/12/03/nem-sok-valtozast-hoz-idojaras-teren-a-pentek-marad-a-szurke-fagyos-teli-ido-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-03T19:06:12.109776Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Olivin, ősi csigák és mangánérc: ezek lettek 2027 földtudományi kincsei, és mindhárom kötődik a szegedi egyetemhez (galéria)",
-      "url": "https://szeged365.hu/2026/12/03/olivin-osi-csigak-es-manganerc-ezek-lettek-2027-foldtudomanyi-kincsei-es-mindharom-kotodik-a-szegedi-egyetemhez-galeria/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:09:48.596538Z"
+  "updated_at": "2026-12-06T10:08:43.353579Z"
 }

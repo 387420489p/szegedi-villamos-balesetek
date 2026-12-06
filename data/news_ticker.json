@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-06T13:00:08.453764Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Sorsoltak: az MRK Sesvete lesz az ellenfele az OTP Bank-PICK Szegednek az Európa-Liga rájátszásában",
+      "url": "https://szeged365.hu/2026/12/06/sorsoltak-az-mrk-sesvete-lesz-az-ellenfele-az-otp-bank-pick-szegednek-az-europa-liga-rajatszasaban/"
+    },
+    {
+      "first_seen": "2026-12-06T13:00:08.453764Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Újraélesztés a Csillag téren: három szegedi, hétköznapi hős mentette meg a bácsi életét",
+      "url": "https://szeged365.hu/2026/12/06/ujraelesztes-a-csillag-teren-harom-szegedi-hetkoznapi-hos-mentette-meg-a-bacsi-eletet/"
+    },
+    {
+      "first_seen": "2026-12-06T13:00:08.453764Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Téli horgászati tilalmak léptek életbe a szegedi és környékbeli vizeken – mutatjuk a részleteket",
+      "url": "https://szeged365.hu/2026/12/06/teli-horgaszati-tilalmak-leptek-eletbe-a-szegedi-es-kornyekbeli-vizeken-mutatjuk-a-reszleteket/"
+    },
+    {
       "first_seen": "2026-12-06T10:08:43.353579Z",
       "published_at": "2026-12-05T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szuper hír: végre aluljárót kaphat a Szabadkai úti vasúti átjáró Szegeden, már megvan az építési engedély",
       "url": "https://szeged365.hu/2026/12/04/szuper-hir-vegre-aluljarot-kaphat-a-szabadkai-uti-vasuti-atjaro-szegeden-mar-megvan-az-epitesi-engedely/"
-    },
-    {
-      "first_seen": "2026-12-04T07:02:38.113528Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: marad a hideg és a mínusz, tűzzsonglőr show vár a Dóm téren",
-      "url": "https://szeged365.hu/2026/12/04/napi-pakk-marad-a-hideg-es-a-minusz-tuzzsonglor-show-var-a-dom-teren/"
-    },
-    {
-      "first_seen": "2026-12-03T19:06:12.109776Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "40:26 – győzelemmel és jótékonysági programokkal ünnepelt a Pick Szeged (galéria)",
-      "url": "https://szeged365.hu/2026/12/02/40-26-gyozelemmel-es-jotekonysagi-programokkal-unnepelt-a-pick-szeged-galeria/"
-    },
-    {
-      "first_seen": "2026-12-03T19:06:12.109776Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Az ország kulturális vérkeringésének egyik motorja” – 180 millió forintos támogatást kapott volna a Szegedi Szabadtéri, de a minisztérium leállította a pénzek kifizetését",
-      "url": "https://szeged365.hu/2026/12/03/az-orszag-kulturalis-verkeringesenek-egyik-motorja-megis-allami-tamogatas-nelkul-maradhat-a-szegedi-szabadteri/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:08:43.353579Z"
+  "updated_at": "2026-12-06T13:00:08.453764Z"
 }

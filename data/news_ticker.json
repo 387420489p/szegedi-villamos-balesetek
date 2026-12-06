@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-06T07:09:48.596538Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Támad a Covid Szegeden is: a fertőzöttek számának emelkedése várható",
+      "url": "https://szeged365.hu/2026/12/04/tamad-a-covid-szegeden-is-a-fertozottek-emelkedese-varhato/"
+    },
+    {
+      "first_seen": "2026-12-06T07:09:48.596538Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Rohantak a mentők: újra kellett éleszteni egy férfit a Csillag téren",
+      "url": "https://szeged365.hu/2026/12/04/rohantak-a-mentok-ujra-kellett-eleszteni-egy-ferfit-a-csillagteren/"
+    },
+    {
+      "first_seen": "2026-12-06T07:09:48.596538Z",
+      "published_at": "2026-12-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Közel 90 ezer szavazat érkezett eddig a Legszegedibb Szegediek 2026-os közönségszavazásán: mutatjuk, a jelenlegi állást!",
+      "url": "https://szeged365.hu/2026/12/04/kozel-90-ezer-szavazat-erkezett-eddig-a-legszegedibb-szegediek-2026-os-kozonsegszavazasan-mutatjuk-a-jelenlegi-allast/"
+    },
+    {
+      "first_seen": "2026-12-06T07:09:48.596538Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: ködös, borongós időt hoz Szegedre a Mikulás, de a belvárosba már puttonnyal jön",
+      "url": "https://szeged365.hu/2026/12/06/napi-pakk-kodos-borongos-idot-hoz-szegedre-a-mikulas-de-a-belvarosba-mar-puttonnyal-jon/"
+    },
+    {
+      "first_seen": "2026-12-06T07:09:48.596538Z",
+      "published_at": "2026-11-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“Buzdítalak benneteket, hogy szavazzatok” – a 2022-ben Legszegedibb Zenész címmel díjazott Czutor Zoltán videóüzenetet küldött az idei Legszegedibb Szegediek kapcsán (videó)",
+      "url": "https://szeged365.hu/2026/11/26/buzditalak-benneteket-hogy-szavazzatok-a-2022-ben-legszegedibb-zenesz-cimmel-dijazott-czutor-zoltan-videouzenetet-kuldott-az-idei-legszegedibb-szegediek-kapcsan-video/"
+    },
+    {
       "first_seen": "2026-12-05T19:01:32.694539Z",
       "published_at": "2026-12-05T00:00:00",
       "reason": "prefiltered",
@@ -61,22 +101,6 @@
       "published_at": "2026-12-04T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
-      "title": "Támad a Covid Szegeden is: a fertőzöttek emelkedése várható",
-      "url": "https://szeged365.hu/2026/12/04/tamad-a-covid-szegeden-is-a-fertozottek-emelkedese-varhato/"
-    },
-    {
-      "first_seen": "2026-12-04T19:02:07.108256Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Rohantak a mentők: újra kellett éleszteni egy férfit a Csillagtéren",
-      "url": "https://szeged365.hu/2026/12/04/rohantak-a-mentok-ujra-kellett-eleszteni-egy-ferfit-a-csillagteren/"
-    },
-    {
-      "first_seen": "2026-12-04T19:02:07.108256Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
       "title": "Mintegy 3 milliárd forint támogatást nyertek el a Szegedi Tudományegyetem kutatói",
       "url": "https://szeged365.hu/2026/12/04/mintegy-3-milliard-forint-tamogatast-nyertek-el-a-szegedi-tudomanyegyetem-kutatoi/"
     },
@@ -103,14 +127,6 @@
       "source_name": "Szeged365",
       "title": "Szegedi Pletykák: „mindennek örülök, ha van mellé pálinka” – avagy arról kérdeztük a szegedieket, hogy mi volt a legrosszabb karácsonyi ajándék, amit valaha kaptak (videó)",
       "url": "https://szeged365.hu/2026/12/04/szegedi-pletykak-mindennek-orulok-ha-van-melle-palinka-avagy-arrol-kerdeztuk-a-szegedieket-hogy-mi-volt-a-legrosszabb-karacsonyi-ajandek-amit-valaha-kaptak-video/"
-    },
-    {
-      "first_seen": "2026-12-04T16:02:31.846736Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Közel 90 ezer szavazat érkezett eddig a Legszegedibb Szegediek 2026-os közönségszavazásán: mutatjuk, a jelenlegi állást!",
-      "url": "https://szeged365.hu/2026/12/04/kozel-90-ezer-szavazat-erkezett-eddig-a-legszegedibb-szegediek-2026-os-kozonsegszavazasan-mutatjuk-a-jelenlegi-allast/"
     },
     {
       "first_seen": "2026-12-04T16:02:31.846736Z",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Olivin, ősi csigák és mangánérc: ezek lettek 2027 földtudományi kincsei, és mindhárom kötődik a szegedi egyetemhez (galéria)",
       "url": "https://szeged365.hu/2026/12/03/olivin-osi-csigak-es-manganerc-ezek-lettek-2027-foldtudomanyi-kincsei-es-mindharom-kotodik-a-szegedi-egyetemhez-galeria/"
-    },
-    {
-      "first_seen": "2026-12-03T19:06:12.109776Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Bánhidi Bence is a szegedi Aquapolist választotta a családi kikapcsolódáshoz (videó)",
-      "url": "https://szeged365.hu/2026/12/02/banhidi-bence-is-az-aquapolist-valasztotta-a-csaladi-kikapcsolodashoz-video/"
-    },
-    {
-      "first_seen": "2026-12-03T16:00:53.389615Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A kormányhivatal az év végéig adott határidőt a szegedi női klinika műtőjének felújítására",
-      "url": "https://szeged365.hu/2026/12/03/a-kormanyhivatal-az-ev-vegeig-adott-hataridot-a-szegedi-noi-klinika-mutojenek-felujitasara/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:01:32.694539Z"
+  "updated_at": "2026-12-06T07:09:48.596538Z"
 }

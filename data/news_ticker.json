@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-06T19:09:38.844370Z",
+      "published_at": "2026-12-06T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szürke, ködös napok jönnek Szegedre",
+      "url": "https://szeged365.hu/2026/12/06/szurke-kodos-napok-jonnek-szegedre/"
+    },
+    {
       "first_seen": "2026-12-06T16:06:44.586000Z",
       "published_at": "2026-12-06T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Esik a hó Szegeden! A hópihék mellé viszont elsőfokú figyelmeztetést kaptunk ónos eső miatt Csongrád-Csanád megyére",
       "url": "https://szeged365.hu/2026/12/04/esik-a-ho-szegeden-elsofoku-figyelmeztetest-kaptunk-onos-eso-miatt-csongrad-csanad-megyere/"
-    },
-    {
-      "first_seen": "2026-12-04T10:04:14.099186Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Nem járatta iskolába a gyerekeket egy Csongrád-Csanád megyei házaspár, felfüggesztett börtönbüntetésre ítélték őket Szegeden",
-      "url": "https://szeged365.hu/2026/12/04/nem-jaratta-iskolaba-a-gyerekeket-egy-csongrad-csanad-megyei-hazaspar-felfuggesztett-bortonbuntetesre-iteltek-oket-szegeden/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T16:06:44.586000Z"
+  "updated_at": "2026-12-06T19:09:38.844370Z"
 }

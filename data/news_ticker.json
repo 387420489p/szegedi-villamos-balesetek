@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-07T10:01:38.853529Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Tudomány, játék és rengeteg mosoly – idén 20. alkalommal rendezték meg az SZTE Alma Mater Mikulást Szegeden",
+      "url": "https://szeged365.hu/2026/12/07/tudomany-jatek-es-rengeteg-mosoly-iden-20-alkalommal-rendeztek-meg-az-szte-alma-mater-mikulast-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-07T10:01:38.853529Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Történelmet írt a szegedi Szemendrey Zoé: világbajnoki aranyérmet szerzett Törökországban, minden idők legfiatalabb magyar MMA-világbajnoka lett!",
+      "url": "https://szeged365.hu/2026/12/07/tortenelmet-irt-a-szegedi-szemendrey-zoe-vilagbajnoki-aranyermet-szerzett-torokorszagban-minden-idok-legfiatalabb-magyar-mma-vilagbajnoka-lett/"
+    },
+    {
+      "first_seen": "2026-12-07T10:01:38.853529Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Átült a lány mögé a buszon, majd miután leszállt, követni kezdte – aggasztó eset miatt riasztották a polgárőröket Szegeden",
+      "url": "https://szeged365.hu/2026/12/07/atult-a-lany-moge-a-buszon-majd-miutan-leszallt-kovetni-kezdte-aggaszto-eset-miatt-riasztottak-a-polgaroroket-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-07T10:01:38.853529Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "ai_rejected",
+      "source_name": "Szeged365",
+      "title": "Megdöbbentő videót közölt a rendőrség a hármas kamionkarambol pillanatáról, ami az M5-ösön történt",
+      "url": "https://szeged365.hu/2026/12/07/megdobbento-videot-kozolt-a-rendorseg-a-harmas-kamionkarambol-pillanatarol-ami-az-m5-oson-tortent/"
+    },
+    {
       "first_seen": "2026-12-07T07:08:59.832886Z",
       "published_at": "2026-12-07T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szánkó, ajándékok, nagyszülők: két kedvezményes árú SUV a Suzuki Veszpréminél, amiben decemberben is minden elfér",
       "url": "https://szeged365.hu/2026/12/04/szanko-ajandekok-nagyszulok-ket-kedvezmenyes-aru-suv-a-suzuki-veszpreminel-amiben-decemberben-is-minden-elfer/"
-    },
-    {
-      "first_seen": "2026-12-04T13:05:48.625508Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Tényleg éreztem a love-ot a Szeged365 Familytől” – a 2022-ben Legszegedibb Tanító díjjal kitüntetett Kyle Eckhart is üzent az idei Legszegedibb Szegediek verseny kapcsán (videó)",
-      "url": "https://szeged365.hu/2026/12/03/tenyleg-ereztem-a-love-ot-a-szeged365-familytol-a-2022-ben-legszegedibb-tanito-dijjal-kituntetett-kyle-eckhart-is-uzent-az-idei-legszegedibb-szegediek-verseny-kapcsan-vide/"
-    },
-    {
-      "first_seen": "2026-12-04T13:05:48.625508Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Mintha kicsit elszabadultak volna az állatok Szegeden: racka juh szaladgált a Zászló utcában (videóval)",
-      "url": "https://szeged365.hu/2026/12/03/mintha-kicsit-elszabadultak-volna-az-allatok-szegeden-racka-juh-szaladgalt-a-zaszlo-utcaban-koborlo-kecskek-gazdijat-keresik-az-ipari-parkban-videoval/"
-    },
-    {
-      "first_seen": "2026-12-04T13:05:48.625508Z",
-      "published_at": "2026-10-08T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szigorítják az e-rollerek szabályozását, jövő év elején érkezik a nyugdíjas SZÉP-kártya, nem lesz még előrehozott önkormányzati választás (frissül)",
-      "url": "https://szeged365.hu/2026/12/04/szigoritjak-az-e-rollerek-szabalyozasat-jovo-ev-elejen-erkezi-a-nyugdijas-szep-kartya-nem-lesz-meg-elorehozott-onkormanyzati-valasztas/"
-    },
-    {
-      "first_seen": "2026-12-04T13:05:48.625508Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szuper híreket közölt a Szegedi Vadaspark: jól van a Pláza-tóból kimentett hattyú, hamarosan visszatérhet a lakhelyére",
-      "url": "https://szeged365.hu/2026/12/04/szuper-hireket-kozolt-a-szegedi-vadaspark-jol-van-a-plaza-tobol-kimentett-hattyu-hamarosan-visszaterhet-a-lakhelyere/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-07T07:08:59.832886Z"
+  "updated_at": "2026-12-07T10:01:38.853529Z"
 }

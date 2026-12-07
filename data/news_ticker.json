@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-07T07:08:59.832886Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: szürke, ködös időnk lesz Szegeden, ma van a polgári repülés napja",
+      "url": "https://szeged365.hu/2026/12/07/napi-pakk-szurke-kodos-idonk-lesz-szegeden-ma-van-a-polgari-repules-napja/"
+    },
+    {
+      "first_seen": "2026-12-07T07:08:59.832886Z",
+      "published_at": "2026-11-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
+      "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
+    },
+    {
+      "first_seen": "2026-12-07T07:08:59.832886Z",
+      "published_at": "2026-11-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már több mint 73 ezer voks érkezett a Legszegedibb Szegediek versenyére: fordult a kocka a nőknél, a tanítóknál pedig 68 szavazat dönt!",
+      "url": "https://szeged365.hu/2026/11/27/mar-tobb-mint-73-ezer-voks-erkezett-a-legszegedibb-szegediek-versenyere-fordult-a-kocka-a-noknel-a-tanitoknal-pedig-68-szavazat-dont/"
+    },
+    {
       "first_seen": "2026-12-06T19:09:38.844370Z",
       "published_at": "2026-12-06T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szuper híreket közölt a Szegedi Vadaspark: jól van a Pláza-tóból kimentett hattyú, hamarosan visszatérhet a lakhelyére",
       "url": "https://szeged365.hu/2026/12/04/szuper-hireket-kozolt-a-szegedi-vadaspark-jol-van-a-plaza-tobol-kimentett-hattyu-hamarosan-visszaterhet-a-lakhelyere/"
-    },
-    {
-      "first_seen": "2026-12-04T13:05:48.625508Z",
-      "published_at": "2026-12-02T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Nem szeretném megvárni, amíg valaki meghal” – koromsötétben közlekednek az ELI-körforgalomnál, egy szegedi buszsofőr sürgős megoldást kér",
-      "url": "https://szeged365.hu/2026/12/02/nem-szeretnem-megvarni-amig-valaki-meghal-koromsotetben-kozlekednek-az-eli-korforgalomnal-egy-szegedi-buszsofor-surgos-megoldast-ker/"
-    },
-    {
-      "first_seen": "2026-12-04T10:04:14.099186Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Monumentális monográfia született az SZTE szegedi történetének első 24 évéről – a közel 1400 oldalas mű 43 szerző közreműködésével készült",
-      "url": "https://szeged365.hu/2026/12/04/monumentalis-monografia-szuletett-az-szte-szegedi-tortenetenek-elso-24-everol-a-kozel-1400-oldalas-mu-43-szerzo-kozremukodesevel-keszult/"
-    },
-    {
-      "first_seen": "2026-12-04T10:04:14.099186Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Esik a hó Szegeden! A hópihék mellé viszont elsőfokú figyelmeztetést kaptunk ónos eső miatt Csongrád-Csanád megyére",
-      "url": "https://szeged365.hu/2026/12/04/esik-a-ho-szegeden-elsofoku-figyelmeztetest-kaptunk-onos-eso-miatt-csongrad-csanad-megyere/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:09:38.844370Z"
+  "updated_at": "2026-12-07T07:08:59.832886Z"
 }

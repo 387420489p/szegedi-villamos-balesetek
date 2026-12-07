@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-07T16:06:13.078556Z",
+      "published_at": "2026-11-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
+      "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
+    },
+    {
+      "first_seen": "2026-12-07T16:06:13.078556Z",
+      "published_at": "2026-11-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már több mint 73 ezer voks érkezett a Legszegedibb Szegediek versenyére: fordult a kocka a nőknél, a tanítóknál pedig 68 szavazat dönt!",
+      "url": "https://szeged365.hu/2026/11/27/mar-tobb-mint-73-ezer-voks-erkezett-a-legszegedibb-szegediek-versenyere-fordult-a-kocka-a-noknel-a-tanitoknal-pedig-68-szavazat-dont/"
+    },
+    {
+      "first_seen": "2026-12-07T16:06:13.078556Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Kibocsátották a Szegedet bemutató emlékérméket – a Dóm tér és a Tisza is rákerült",
+      "url": "https://szeged365.hu/2026/12/07/kibocsatottak-a-szegedet-bemutato-emlekermeket-a-dom-ter-es-a-tisza-is-rakerult/"
+    },
+    {
+      "first_seen": "2026-12-07T16:06:13.078556Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Bérlakás vagy kollégium épülhet a szegedi Centrum-gödör helyén – Nagy Sándor alpolgármester a Wekerle Sándor Lakásépítési Programba javasolja",
+      "url": "https://szeged365.hu/2026/12/07/berlakas-vagy-kollegium-epulhet-a-szegedi-centrum-godor-helyen-nagy-sandor-alpolgarmester-a-wekerle-sandor-lakasepitesi-programba-javasolja/"
+    },
+    {
+      "first_seen": "2026-12-07T16:06:13.078556Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Elhunyt Ludvig Zoltán, a Szegedi Vasutas Sportegyesület egykori elnöke",
+      "url": "https://szeged365.hu/2026/12/07/elhunyt-ludvig-zoltan-a-szegedi-vasutas-sportegyesulet-egykori-elnoke/"
+    },
+    {
+      "first_seen": "2026-12-07T16:06:13.078556Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Érdemes Szegeden az ég felé nézni: csillaghullás és szuperhold is jön decemberben",
+      "url": "https://szeged365.hu/2026/12/07/erdemes-szegeden-az-eg-fele-nezni-csillaghullas-es-szuperhold-is-jon-decemberben/"
+    },
+    {
+      "first_seen": "2026-12-07T16:06:13.078556Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "92 ezer voks, szoros befutók és új éllovasok – mutatjuk, hogy áll jelenleg a 2026-os Legszegedibb Szegediek közönségszavazása!",
+      "url": "https://szeged365.hu/2026/12/07/92-ezer-voks-szoros-befutok-es-uj-ellovasok-mutatjuk-hogy-all-jelenleg-a-2026-os-legszegedibb-szegediek-kozonsegszavazasa/"
+    },
+    {
       "first_seen": "2026-12-07T13:03:50.964370Z",
       "published_at": "2026-12-06T00:00:00",
       "reason": "prefiltered",
@@ -95,22 +151,6 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: szürke, ködös időnk lesz Szegeden, ma van a polgári repülés napja",
       "url": "https://szeged365.hu/2026/12/07/napi-pakk-szurke-kodos-idonk-lesz-szegeden-ma-van-a-polgari-repules-napja/"
-    },
-    {
-      "first_seen": "2026-12-07T07:08:59.832886Z",
-      "published_at": "2026-11-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
-      "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
-    },
-    {
-      "first_seen": "2026-12-07T07:08:59.832886Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már több mint 73 ezer voks érkezett a Legszegedibb Szegediek versenyére: fordult a kocka a nőknél, a tanítóknál pedig 68 szavazat dönt!",
-      "url": "https://szeged365.hu/2026/11/27/mar-tobb-mint-73-ezer-voks-erkezett-a-legszegedibb-szegediek-versenyere-fordult-a-kocka-a-noknel-a-tanitoknal-pedig-68-szavazat-dont/"
     },
     {
       "first_seen": "2026-12-06T19:09:38.844370Z",
@@ -279,48 +319,8 @@
       "source_name": "Szeged365",
       "title": "Itt a taxi, hol a (Tempó) taxi! – indul a Szeged365 és a Tempó Taxi nagy decemberi nyereményjátéka",
       "url": "https://szeged365.hu/2026/12/04/itt-a-taxi-hol-a-tempo-taxi-indul-a-szeged365-es-a-tempo-taxi-nagy-decemberi-nyeremenyjateka/"
-    },
-    {
-      "first_seen": "2026-12-04T19:02:07.108256Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Borongós, ködös időben telik majd a hétvége Szegeden",
-      "url": "https://szeged365.hu/2026/12/04/borongos-kodos-idoben-telik-majd-a-hetvege-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-04T19:02:07.108256Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegedi Pletykák: „mindennek örülök, ha van mellé pálinka” – avagy arról kérdeztük a szegedieket, hogy mi volt a legrosszabb karácsonyi ajándék, amit valaha kaptak (videó)",
-      "url": "https://szeged365.hu/2026/12/04/szegedi-pletykak-mindennek-orulok-ha-van-melle-palinka-avagy-arrol-kerdeztuk-a-szegedieket-hogy-mi-volt-a-legrosszabb-karacsonyi-ajandek-amit-valaha-kaptak-video/"
-    },
-    {
-      "first_seen": "2026-12-04T16:02:31.846736Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Alföldi Róbert, Stohl András, Rúzsa Magdi és a Quimby is fellép Újszegeden jövőre",
-      "url": "https://szeged365.hu/2026/12/04/alfoldi-robert-stohl-andras-ruzsa-magdi-es-a-quimby-is-fellep-ujszegeden-jovore/"
-    },
-    {
-      "first_seen": "2026-12-04T16:02:31.846736Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged mellett, harmincéves fák között: Deszken 22 passzívházas otthon épül a KöltözzMa új projektjében (videó)",
-      "url": "https://szeged365.hu/2026/12/04/szeged-mellett-harminceves-fak-kozott-deszken-22-passzivhazas-otthon-epul-a-koltozzma-uj-projektjeben-video/"
-    },
-    {
-      "first_seen": "2026-12-04T16:02:31.846736Z",
-      "published_at": "2026-12-04T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Most kaptuk: bolti szarkát fogtak a rendőrök a Csongrádi sugárúton",
-      "url": "https://szeged365.hu/2026/12/04/most-kaptuk-bolti-szarkat-fogtak-a-rendorok-a-csongradi-sugaruton/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-07T13:03:50.964370Z"
+  "updated_at": "2026-12-07T16:06:13.078556Z"
 }

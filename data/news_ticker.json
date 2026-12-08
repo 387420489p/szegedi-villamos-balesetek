@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-08T07:08:48.710600Z",
+      "published_at": "2026-11-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
+      "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
+    },
+    {
+      "first_seen": "2026-12-08T07:08:48.710600Z",
+      "published_at": "2026-11-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már több mint 73 ezer voks érkezett a Legszegedibb Szegediek versenyére: fordult a kocka a nőknél, a tanítóknál pedig 68 szavazat dönt!",
+      "url": "https://szeged365.hu/2026/11/27/mar-tobb-mint-73-ezer-voks-erkezett-a-legszegedibb-szegediek-versenyere-fordult-a-kocka-a-noknel-a-tanitoknal-pedig-68-szavazat-dont/"
+    },
+    {
+      "first_seen": "2026-12-08T07:08:48.710600Z",
+      "published_at": "2026-12-08T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: hideg, borús idő lesz, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/08/napi-pakk-hideg-borus-ido-lesz-ma-is-var-a-szeged-advent/"
+    },
+    {
       "first_seen": "2026-12-07T19:07:12.462985Z",
       "published_at": "2026-12-07T00:00:00",
       "reason": "prefiltered",
@@ -47,22 +71,6 @@
       "source_name": "Szeged365",
       "title": "Amerikai autók sorakoznak fel a Szeged Plázánál: jótékonysági találkozót tartanak az SOS Gyermekfalvakért",
       "url": "https://szeged365.hu/2026/12/07/amerikai-autok-sorakoznak-fel-a-szeged-plazanal-jotekonysagi-talalkozot-tartanak-az-sos-gyermekfalvakert/"
-    },
-    {
-      "first_seen": "2026-12-07T16:06:13.078556Z",
-      "published_at": "2026-11-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
-      "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
-    },
-    {
-      "first_seen": "2026-12-07T16:06:13.078556Z",
-      "published_at": "2026-11-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már több mint 73 ezer voks érkezett a Legszegedibb Szegediek versenyére: fordult a kocka a nőknél, a tanítóknál pedig 68 szavazat dönt!",
-      "url": "https://szeged365.hu/2026/11/27/mar-tobb-mint-73-ezer-voks-erkezett-a-legszegedibb-szegediek-versenyere-fordult-a-kocka-a-noknel-a-tanitoknal-pedig-68-szavazat-dont/"
     },
     {
       "first_seen": "2026-12-07T16:06:13.078556Z",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Vasárnap is folytatódik a ködös, borongós idő Szegeden",
       "url": "https://szeged365.hu/2026/12/05/vasarnap-is-folytatodik-a-kodos-borongos-ido-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-05T19:01:32.694539Z",
-      "published_at": "2026-12-05T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Fáj vagy nem fáj? A szegedi Lézergyógyászat doktornője szerint a lézerkezelések egyik legmakacsabb tévhite nem igaz (videó)",
-      "url": "https://szeged365.hu/2026/12/05/faj-vagy-nem-faj-a-szegedi-lezergyogyaszat-doktornoje-szerint-a-lezerkezelesek-egyik-legmakacsabb-tevhite-nem-igaz-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-07T19:07:12.462985Z"
+  "updated_at": "2026-12-08T07:08:48.710600Z"
 }

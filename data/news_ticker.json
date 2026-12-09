@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-09T13:08:26.844063Z",
+      "published_at": "2026-12-09T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Segítsünk, hogy mások otthonában is meleg legyen karácsonykor! December 14-ig várnak bennünket a Karitász vásárán Szegeden (videó + galéria)",
+      "url": "https://szeged365.hu/2026/12/09/segitsunk-hogy-masok-otthonaban-is-meleg-legyen-karacsonykor-december-14-ig-varnak-bennunket-a-karitasz-vasaran-szegeden-video-galeria/"
+    },
+    {
+      "first_seen": "2026-12-09T13:08:26.844063Z",
+      "published_at": "2026-12-09T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Összefogtak Szegeden, hogy szebb legyen a rászoruló délvidéki gyermekek és idősek karácsonya (videó)",
+      "url": "https://szeged365.hu/2026/12/09/osszefogtak-szegeden-hogy-szebb-legyen-a-raszorulo-delvideki-gyermekek-es-idosek-karacsonya-video/"
+    },
+    {
+      "first_seen": "2026-12-09T13:08:26.844063Z",
+      "published_at": "2026-12-09T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "1200 diák jelentkezett a szegedi Kristó Gyula Történelemversenyre – az ország minden régiójából érkeztek nevezések",
+      "url": "https://szeged365.hu/2026/12/09/1200-diak-jelentkezett-a-szegedi-kristo-gyula-tortenelemversenyen-az-orszag-minden-regiojabol-erkeztek-nevezesek/"
+    },
+    {
+      "first_seen": "2026-12-09T13:08:26.844063Z",
+      "published_at": "2027-05-04T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Neves filmes szakemberek válogatják majd a versenyzőket – összeállt a 11. szegedi Zsigmond Vilmos Filmfesztivál előzsűrije",
+      "url": "https://szeged365.hu/2026/12/09/neves-filmes-szakemberek-valogatjak-majd-a-versenyzoket-osszeallt-a-11-szegedi-zsigmond-vilmos-filmfesztival-elozsurije/"
+    },
+    {
       "first_seen": "2026-12-09T10:04:27.847345Z",
       "published_at": "2026-12-09T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "„Legyünk együtt büszkék a szegediekre!” – Nagy Péter, Legszegedibb Sportoló is üzent, szavazzunk az idei Legszegedibb Szegediek jelöltjeire! (videó)",
       "url": "https://szeged365.hu/2026/11/29/legyunk-egyutt-buszkek-a-szegediekre-nagy-peter-legszegedibb-sportolo-is-uzent-szavazzunk-az-idei-legszegedibb-szegediek-jeloltjeire-video/"
-    },
-    {
-      "first_seen": "2026-12-08T07:08:48.710600Z",
-      "published_at": "2026-11-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Megnyílt a Dóm Látogatóközpont különleges kiállítása: több mint 170 betlehem érkezett Szegedre",
-      "url": "https://szeged365.hu/2026/11/26/megnyilt-a-dom-latogatokozpont-kulonleges-kiallitasa-tobb-mint-170-betlehem-erkezett-szegedre/"
-    },
-    {
-      "first_seen": "2026-12-08T07:08:48.710600Z",
-      "published_at": "2026-12-08T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: hideg, borús idő lesz, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/08/napi-pakk-hideg-borus-ido-lesz-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-07T19:07:12.462985Z",
-      "published_at": "2026-12-07T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Nagy szakáll, tele puttony, széles mosolyok: rengetegen kísérték a Mikulást Szeged belvárosában (galéria)",
-      "url": "https://szeged365.hu/2026/12/07/nagy-szakall-tele-puttony-szeles-mosolyok-rengetegen-kisertek-a-mikulast-szeged-belvarosaban-galeria/"
-    },
-    {
-      "first_seen": "2026-12-07T19:07:12.462985Z",
-      "published_at": "2026-12-07T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Karácsonykor is számíthatsz rájuk: az ünnepek alatt is segít az otthoni gondozásban a szegedi Gyógyulj Otthon",
-      "url": "https://szeged365.hu/2026/12/07/karacsonykor-is-szamithatsz-rajuk-az-unnepek-alatt-is-segit-az-otthoni-gondozasban-a-szegedi-gyogyulj-otthon/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-09T10:04:27.847345Z"
+  "updated_at": "2026-12-09T13:08:26.844063Z"
 }

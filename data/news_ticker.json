@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-10T13:02:09.619506Z",
+      "published_at": "2026-12-10T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Karácsonykor sem maradnak segítség nélkül az ápolásra szorulók Szegeden: kedves üzenettel készült a Care Point csapatának nevében Ambrus Dorka Társtulajdonos (videó)",
+      "url": "https://szeged365.hu/2026/12/10/karacsonykor-sem-maradnak-segitseg-nelkul-az-apolasra-szorulok-szegeden-kedves-uzenettel-keszult-a-care-point-csapatanak-neveben-ambrus-dorka-tarstulajdonos-video/"
+    },
+    {
+      "first_seen": "2026-12-10T13:02:09.619506Z",
+      "published_at": "2026-12-10T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Pacal Péntek jön a szegedi Fasor Vendéglőben, tárazz be pacalból karácsony előtt!",
+      "url": "https://szeged365.hu/2026/12/10/pacal-pentek-jon-a-szegedi-fasor-vendegloben-tarazz-be-pacalbol-karacsony-elott/"
+    },
+    {
+      "first_seen": "2026-12-10T13:02:09.619506Z",
+      "published_at": "2026-12-10T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Kössétek össze a karácsonyi bevásárlást egy jó kis koncerttel: Paulina és az Iszkiri Zenekar is Szegedre érkezik hétvégén",
+      "url": "https://szeged365.hu/2026/12/10/kossetek-ossze-a-karacsonyi-bevasarlast-egy-jo-kis-koncerttel-paulina-es-az-iszkiri-zenekar-is-szegedre-erkezik-hetvegen/"
+    },
+    {
+      "first_seen": "2026-12-10T13:02:09.619506Z",
+      "published_at": "2026-12-10T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vérvételre készülsz Szegeden? A CordenLabnál olyan tanácsokat kaptunk, amelyek neked is jól jöhetnek",
+      "url": "https://szeged365.hu/2026/12/10/vervetelre-keszulsz-szegeden-a-cordenlabnal-olyan-tanacsokat-kaptunk-amelyek-neked-is-jol-johetnek/"
+    },
+    {
       "first_seen": "2026-12-10T10:03:49.865696Z",
       "published_at": "2026-12-10T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szegeden a Grosics Gyula emlékkiállítás: a Szent Gellért Fórumban két napon át ingyenesen lesz látható",
       "url": "https://szeged365.hu/2026/12/08/szegeden-a-grosics-gyula-emlekkiallitas-a-szent-gellert-forumban-ket-napon-at-ingyenesen-lesz-lathato/"
-    },
-    {
-      "first_seen": "2026-12-08T19:09:53.863640Z",
-      "published_at": "2026-12-08T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egy szóban: széles. A Porsche Szegednél kiderítettük, mitől lesz az új Audi A6 allroad igazán allroad (videó)",
-      "url": "https://szeged365.hu/2026/12/08/egy-szoban-szeles-a-porsche-szegednel-kideritettuk-mitol-lesz-az-uj-audi-a6-allroad-igazan-allroad-video/"
-    },
-    {
-      "first_seen": "2026-12-08T19:09:53.863640Z",
-      "published_at": "2026-12-08T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Nem lesz túl barátságos az időjárás szerdán: havazás, ónos eső és köd is jöhet Szegedre",
-      "url": "https://szeged365.hu/2026/12/08/nem-lesz-tul-baratsagos-az-idojaras-szerdan-havazas-onos-eso-es-kod-is-johet-szegedre/"
-    },
-    {
-      "first_seen": "2026-12-08T16:01:14.611494Z",
-      "published_at": "2026-12-08T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Fénnyel mesélnek a Szeged Adventen: Csajkovszkij Diótörője elevenedik meg a Dóm falán (videó)",
-      "url": "https://szeged365.hu/2026/12/08/fennyel-meselnek-a-szeged-adventen-csajkovszkij-diotoroje-elevenedik-meg-a-dom-falan-video/"
-    },
-    {
-      "first_seen": "2026-12-08T16:01:14.611494Z",
-      "published_at": "2026-12-08T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi cuki: szenes teknős-fiókák keltek ki a Szegedi Vadaspark inkubátorában (fotók)",
-      "url": "https://szeged365.hu/2026/12/08/napi-cuki-szenes-teknos-fiokak-keltek-ki-a-szegedi-vadaspark-inkubatoraban-fotok/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:03:49.865696Z"
+  "updated_at": "2026-12-10T13:02:09.619506Z"
 }

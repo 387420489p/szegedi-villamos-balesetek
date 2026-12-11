@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-11T07:01:24.833975Z",
+      "published_at": "2026-12-11T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: csapadékos lesz a péntek Szegeden, a Diótörő pedig megelevenedik a Dóm falán",
+      "url": "https://szeged365.hu/2026/12/11/napi-pakk-csapadekos-lesz-a-pentek-szegeden-a-diotoro-pedig-megelevenedik-a-dom-falan/"
+    },
+    {
+      "first_seen": "2026-12-11T07:01:24.833975Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Tizenegy gyermek édesanyja, két unoka nagymamája – Joób Dóra, Legszegedibb Nő is arra buzdít, hogy szavazz a 2026-os Legszegedibb Szegediek jelöltjeire! (videó)",
+      "url": "https://szeged365.hu/2026/12/01/tizenegy-gyermek-edesanyja-ket-unoka-nagymamaja-joob-dora-legszegedibb-no-is-arra-buzdit-hogy-szavazz-a-2026-os-legszegedibb-szegediek-jeloltjeire-video/"
+    },
+    {
       "first_seen": "2026-12-10T19:02:05.377239Z",
       "published_at": "2026-12-10T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Segítsünk, hogy mások otthonában is meleg legyen karácsonykor! December 14-ig várnak bennünket a Karitász vásárán Szegeden (videó + galéria)",
       "url": "https://szeged365.hu/2026/12/09/segitsunk-hogy-masok-otthonaban-is-meleg-legyen-karacsonykor-december-14-ig-varnak-bennunket-a-karitasz-vasaran-szegeden-video-galeria/"
-    },
-    {
-      "first_seen": "2026-12-09T13:08:26.844063Z",
-      "published_at": "2026-12-09T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Összefogtak Szegeden, hogy szebb legyen a rászoruló délvidéki gyermekek és idősek karácsonya (videó)",
-      "url": "https://szeged365.hu/2026/12/09/osszefogtak-szegeden-hogy-szebb-legyen-a-raszorulo-delvideki-gyermekek-es-idosek-karacsonya-video/"
-    },
-    {
-      "first_seen": "2026-12-09T13:08:26.844063Z",
-      "published_at": "2026-12-09T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "1200 diák jelentkezett a szegedi Kristó Gyula Történelemversenyre – az ország minden régiójából érkeztek nevezések",
-      "url": "https://szeged365.hu/2026/12/09/1200-diak-jelentkezett-a-szegedi-kristo-gyula-tortenelemversenyen-az-orszag-minden-regiojabol-erkeztek-nevezesek/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:02:05.377239Z"
+  "updated_at": "2026-12-11T07:01:24.833975Z"
 }

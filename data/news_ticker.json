@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-11T10:00:17.605123Z",
+      "published_at": "2026-12-10T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Három arannyal tértek haza a szegedi harcosok a budaörsi kempo világbajnokságról",
+      "url": "https://szeged365.hu/2026/12/10/harom-arannyal-tertek-haza-a-szegedi-harcosok-a-budaorsi-kempo-vilagbajnoksagrol/"
+    },
+    {
+      "first_seen": "2026-12-11T10:00:17.605123Z",
+      "published_at": "2026-12-11T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Miért érnéd be egy átlagos bejglivel, ha az ország legjobbja is az ünnepi asztalodra kerülhet? Már országosan is rendelhető a szegedi REÖK díjnyertes bejglije! (galéria)",
+      "url": "https://szeged365.hu/2026/12/11/miert-erned-be-egy-atlagos-bejglivel-ha-az-orszag-legjobbja-is-az-unnepi-asztalodra-kerulhet-mar-orszagosan-is-rendelheto-a-szegedi-reok-dijnyertes-bejglije-galeria/"
+    },
+    {
       "first_seen": "2026-12-11T07:01:24.833975Z",
       "published_at": "2026-12-11T00:00:00",
       "reason": "prefiltered",
@@ -173,14 +189,6 @@
       "published_at": "2026-12-10T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
-      "title": "Három arannyal tértek haza a szegedi harcosok a budaörsi kempo világbajnokságról",
-      "url": "https://szeged365.hu/2026/12/10/harom-arannyal-tertek-haza-a-szegedi-harcosok-a-budaorsi-kempo-vilagbajnoksagrol/"
-    },
-    {
-      "first_seen": "2026-12-10T10:03:49.865696Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
       "title": "Botka László: idén 5622 szegedi család karácsonyát tesszük szebbé",
       "url": "https://szeged365.hu/2026/12/10/botka-laszlo-iden-5622-szegedi-csalad-karacsonyat-tesszuk-szebbe/"
     },
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Botka László: már 30 lakóközösség jelentkezett a panelházakat dekorfestéssel megszépítő pályázatra (galéria)",
       "url": "https://szeged365.hu/2026/12/09/botka-laszlo-mar-30-lakokozosseg-jelentkezett-a-panelhazakat-dekorfestessel-megszepito-palyazatra-galeria/"
-    },
-    {
-      "first_seen": "2026-12-09T13:08:26.844063Z",
-      "published_at": "2026-12-09T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Segítsünk, hogy mások otthonában is meleg legyen karácsonykor! December 14-ig várnak bennünket a Karitász vásárán Szegeden (videó + galéria)",
-      "url": "https://szeged365.hu/2026/12/09/segitsunk-hogy-masok-otthonaban-is-meleg-legyen-karacsonykor-december-14-ig-varnak-bennunket-a-karitasz-vasaran-szegeden-video-galeria/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:01:24.833975Z"
+  "updated_at": "2026-12-11T10:00:17.605123Z"
 }

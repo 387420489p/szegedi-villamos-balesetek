@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-12T16:03:45.900841Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“András testvérem évek óta viselt, nagy fájdalommal járó krónikus betegséggel és depresszióval küzdött” – megszólalt Gyürk András testvére",
+      "url": "https://szeged365.hu/2026/12/12/andras-testverem-evek-ota-viselt-nagy-fajdalommal-jaro-kronikus-betegseggel-es-depresszioval-kuzdott-megszolalt-gyurk-andras-testvere/"
+    },
+    {
+      "first_seen": "2026-12-12T16:03:45.900841Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Meccsnap: a Budai Farkasok-Rév otthonában lép pályára az OTP Bank-Pick Szeged",
+      "url": "https://szeged365.hu/2026/12/12/meccsnap-a-budai-farkasok-rev-otthonaban-lep-palyara-az-otp-bank-pick-szeged/"
+    },
+    {
+      "first_seen": "2026-12-12T16:03:45.900841Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Élőben jön a Szeged365 a Hungiból este: ketrecharc és pusztakezes box lesz a’la Sárközi MMA Team!",
+      "url": "https://szeged365.hu/2026/12/12/eloben-jon-a-szeged365-a-hungibol-este-ketrecharc-es-pusztakezes-box-lesz-ala-sarkozi-mma-team/"
+    },
+    {
+      "first_seen": "2026-12-12T16:03:45.900841Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már 1600 fő felett a szerbiai robbanás sérültjeinek a száma, a szabotázst sem zárják ki (frissítve+videók)",
+      "url": "https://szeged365.hu/2026/12/12/mar-ezer-fo-felett-a-szerbiai-robbanas-serultjeinek-a-szama-a-szabotazst-sem-zarjak-ki/"
+    },
+    {
       "first_seen": "2026-12-12T13:06:45.890584Z",
       "published_at": "2026-12-01T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Pacal Péntek jön a szegedi Fasor Vendéglőben, tárazz be pacalból karácsony előtt!",
       "url": "https://szeged365.hu/2026/12/10/pacal-pentek-jon-a-szegedi-fasor-vendegloben-tarazz-be-pacalbol-karacsony-elott/"
-    },
-    {
-      "first_seen": "2026-12-10T13:02:09.619506Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Kössétek össze a karácsonyi bevásárlást egy jó kis koncerttel: Paulina és az Iszkiri Zenekar is Szegedre érkezik hétvégén",
-      "url": "https://szeged365.hu/2026/12/10/kossetek-ossze-a-karacsonyi-bevasarlast-egy-jo-kis-koncerttel-paulina-es-az-iszkiri-zenekar-is-szegedre-erkezik-hetvegen/"
-    },
-    {
-      "first_seen": "2026-12-10T13:02:09.619506Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Vérvételre készülsz Szegeden? A CordenLabnál olyan tanácsokat kaptunk, amelyek neked is jól jöhetnek",
-      "url": "https://szeged365.hu/2026/12/10/vervetelre-keszulsz-szegeden-a-cordenlabnal-olyan-tanacsokat-kaptunk-amelyek-neked-is-jol-johetnek/"
-    },
-    {
-      "first_seen": "2026-12-10T10:03:49.865696Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Legutóbb még várólistát is kellett nyitni, most újra lehet nevezni: több százezer forint értékű nyereményért folytatódik a dartsbajnokság a szegedi Cheersben",
-      "url": "https://szeged365.hu/2026/12/10/legutobb-meg-varolistat-is-kellett-nyitni-most-ujra-lehet-nevezni-tobb-szazezer-forint-erteku-nyeremenyert-folytatodik-a-dartsbajnoksag-a-szegedi-cheersben/"
-    },
-    {
-      "first_seen": "2026-12-10T10:03:49.865696Z",
-      "published_at": "2026-12-12T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Vastaps és telt házas hangulat: kirobbanó sikerrel hódít az országban a Queen Pop-Rock-Symphonic Live – már csak Szeged van hátra! (videó, galéria)",
-      "url": "https://szeged365.hu/2026/12/10/vastaps-es-telt-hazas-hangulat-kirobbano-sikerrel-hodit-az-orszagban-a-queen-pop-rock-symphonic-live-mar-csak-szeged-van-hatra-video-galeria/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:06:45.890584Z"
+  "updated_at": "2026-12-12T16:03:45.900841Z"
 }

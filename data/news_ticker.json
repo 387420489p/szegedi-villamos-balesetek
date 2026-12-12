@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-12T13:06:45.890584Z",
+      "published_at": "2026-12-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Tizenegy gyermek édesanyja, két unoka nagymamája – Joób Dóra, Legszegedibb Nő is arra buzdít, hogy szavazz a 2026-os Legszegedibb Szegediek jelöltjeire! (videó)",
+      "url": "https://szeged365.hu/2026/12/01/tizenegy-gyermek-edesanyja-ket-unoka-nagymamaja-joob-dora-legszegedibb-no-is-arra-buzdit-hogy-szavazz-a-2026-os-legszegedibb-szegediek-jeloltjeire-video/"
+    },
+    {
+      "first_seen": "2026-12-12T13:06:45.890584Z",
+      "published_at": "2026-12-11T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már a 100 ezres határt súrolja a 2026-os Legszegedibb Szegediek szavazatainak száma, mutatjuk a legfrissebb állást!",
+      "url": "https://szeged365.hu/2026/12/11/mar-a-100-ezres-hatart-surolja-a-2026-os-legszegedibb-szegediek-szavazatainak-szama-mutatjuk-a-legfrissebb-allast/"
+    },
+    {
+      "first_seen": "2026-12-12T13:06:45.890584Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Baleset történt a Szőregi úton, két autó karambolozott",
+      "url": "https://szeged365.hu/2026/12/12/baleset-tortent-a-szoregi-uton-felpalyas-utzar-van/"
+    },
+    {
       "first_seen": "2026-12-12T10:01:45.895309Z",
       "published_at": "2026-12-12T00:00:00",
       "reason": "prefiltered",
@@ -87,22 +111,6 @@
       "source_name": "Szeged365",
       "title": "Árokba borult egy kamion az M5-ös Szeged felé vezető oldalán",
       "url": "https://szeged365.hu/2026/12/11/arokba-borult-egy-kamion-az-m5-os-szeged-fele-vezeto-oldalan/"
-    },
-    {
-      "first_seen": "2026-12-11T13:09:31.102509Z",
-      "published_at": "2026-12-01T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Tizenegy gyermek édesanyja, két unoka nagymamája – Joób Dóra, Legszegedibb Nő is arra buzdít, hogy szavazz a 2026-os Legszegedibb Szegediek jelöltjeire! (videó)",
-      "url": "https://szeged365.hu/2026/12/01/tizenegy-gyermek-edesanyja-ket-unoka-nagymamaja-joob-dora-legszegedibb-no-is-arra-buzdit-hogy-szavazz-a-2026-os-legszegedibb-szegediek-jeloltjeire-video/"
-    },
-    {
-      "first_seen": "2026-12-11T13:09:31.102509Z",
-      "published_at": "2026-12-11T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már a 100 ezres határt súrolja a 2026-os Legszegedibb Szegediek szavazatainak száma, mutatjuk a legfrissebb állást!",
-      "url": "https://szeged365.hu/2026/12/11/mar-a-100-ezres-hatart-surolja-a-2026-os-legszegedibb-szegediek-szavazatainak-szama-mutatjuk-a-legfrissebb-allast/"
     },
     {
       "first_seen": "2026-12-11T13:09:31.102509Z",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Vastaps és telt házas hangulat: kirobbanó sikerrel hódít az országban a Queen Pop-Rock-Symphonic Live – már csak Szeged van hátra! (videó, galéria)",
       "url": "https://szeged365.hu/2026/12/10/vastaps-es-telt-hazas-hangulat-kirobbano-sikerrel-hodit-az-orszagban-a-queen-pop-rock-symphonic-live-mar-csak-szeged-van-hatra-video-galeria/"
-    },
-    {
-      "first_seen": "2026-12-10T10:03:49.865696Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egyenruhások és civilek, most egy közös ügyért: karácsonyi véradásra várják a szegedieket (galéria)",
-      "url": "https://szeged365.hu/2026/12/10/egyenruhasok-es-civilek-most-egy-kozos-ugyert-karacsonyi-veradasra-varjak-a-szegedieket-galeria/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:01:45.895309Z"
+  "updated_at": "2026-12-12T13:06:45.890584Z"
 }

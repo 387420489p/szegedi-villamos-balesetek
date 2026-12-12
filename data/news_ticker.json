@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-12T07:07:45.913733Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: szelet és koncerteket hoz a szombat Szegedre, és a Szeged Advent is folytatódik",
+      "url": "https://szeged365.hu/2026/12/12/napi-pakk-szelet-es-koncerteket-hoz-a-szombat-szegedre-es-a-szeged-advent-is-folytatodik/"
+    },
+    {
+      "first_seen": "2026-12-12T07:07:45.913733Z",
+      "published_at": "2026-12-11T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hivatalos: kiderült, hová igazolt a Szeged365 olvasói által Legszegedibb Sportolónak választott Bánhidi Bence",
+      "url": "https://szeged365.hu/2026/12/11/hivatalos-kiderult-hova-igazolt-a-szeged365-olvasoi-altal-legszegedibb-sportolonak-valasztott-banhidi-bence/"
+    },
+    {
       "first_seen": "2026-12-11T19:08:46.075426Z",
       "published_at": "2026-12-11T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Sztrájk: egy órára Szegeden is leállhatnak a lottózók – jutalékcsökkentés ellen tiltakoznak",
       "url": "https://szeged365.hu/2026/12/10/sztrajk-egy-orara-szegeden-is-leallhatnak-a-lottozok-jutalekcsokkentes-ellen-tiltakoznak/"
-    },
-    {
-      "first_seen": "2026-12-10T10:03:49.865696Z",
-      "published_at": "2027-06-09T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Nicole Scherzinger, Jason Derulo és Shaggy – brutális nevekkel robban be a 2027-es szegedi Deja Vu Fesztivál",
-      "url": "https://szeged365.hu/2026/12/10/nicole-scherzinger-jason-derulo-es-shaggy-brutalis-nevekkel-robban-be-a-2027-es-szegedi-deja-vu-fesztival/"
-    },
-    {
-      "first_seen": "2026-12-10T10:03:49.865696Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Botka László: idén 5622 szegedi család karácsonyát tesszük szebbé",
-      "url": "https://szeged365.hu/2026/12/10/botka-laszlo-iden-5622-szegedi-csalad-karacsonyat-tesszuk-szebbe/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:08:46.075426Z"
+  "updated_at": "2026-12-12T07:07:45.913733Z"
 }

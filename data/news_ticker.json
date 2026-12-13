@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-13T07:05:45.884195Z",
+      "published_at": "2026-12-11T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szeged365 Kikapcs: adventi varázs, ingyenes koncertek és hajnalig tartó bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
+      "url": "https://szeged365.hu/2026/12/11/szeged365-kikapcs-adventi-varazs-ingyenes-koncertek-es-hajnalig-tarto-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
+    },
+    {
+      "first_seen": "2026-12-13T07:05:45.884195Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: melegfront jön, ma felgyullad a Dóm téren is a harmadik gyertya lángja",
+      "url": "https://szeged365.hu/2026/12/13/napi-pakk-melegfront-jon-ma-felgyullad-a-dom-teren-is-a-harmadik-gyertya-langja/"
+    },
+    {
+      "first_seen": "2026-12-13T07:05:45.884195Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már több mint 101 ezer voks érkezett a 2026-os Legszegedibb Szegediek szavazására, alig 1 nap van hátra a nagy hajrából!",
+      "url": "https://szeged365.hu/2026/12/12/mar-tobb-mint-101-ezer-voks-erkezett-a-2026-os-legszegedibb-szegediek-szavazasara-alig-1-nap-van-hatra-a-nagy-hajrabol/"
+    },
+    {
+      "first_seen": "2026-12-13T07:05:45.884195Z",
+      "published_at": "2026-12-03T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "„Tényleg éreztem a love-ot a Szeged365 Familytől” – a 2022-ben Legszegedibb Tanító díjjal kitüntetett Kyle Eckhart is üzent az idei Legszegedibb Szegediek verseny kapcsán (videó)",
+      "url": "https://szeged365.hu/2026/12/03/tenyleg-ereztem-a-love-ot-a-szeged365-familytol-a-2022-ben-legszegedibb-tanito-dijjal-kituntetett-kyle-eckhart-is-uzent-az-idei-legszegedibb-szegediek-verseny-kapcsan-vide/"
+    },
+    {
       "first_seen": "2026-12-12T19:02:45.889558Z",
       "published_at": "2026-12-12T00:00:00",
       "reason": "prefiltered",
@@ -181,14 +213,6 @@
       "published_at": "2026-12-11T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
-      "title": "Szeged365 Kikapcs: adventi varázs, ingyenes koncertek és hajnalig tartó bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
-      "url": "https://szeged365.hu/2026/12/11/szeged365-kikapcs-adventi-varazs-ingyenes-koncertek-es-hajnalig-tarto-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
-    },
-    {
-      "first_seen": "2026-12-11T13:09:31.102509Z",
-      "published_at": "2026-12-11T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
       "title": "Barnák Lászlót, a Szegedi Nemzeti Színház igazgatóját választották a Nemzeti Előadó-művészeti Érdekegyeztető Tanács elnökének",
       "url": "https://szeged365.hu/2026/12/11/barnak-laszlot-a-szegedi-nemzeti-szinhaz-igazgatojat-valasztottak-a-nemzeti-eloado-muveszeti-erdekegyezteto-tanacs-elnokenek/"
     },
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Egyre nagyobb kamionforgalomtól tartanak a klebelsberg-telepiek, Szeged több városrésze is érintett lehet",
       "url": "https://szeged365.hu/2026/12/10/egyre-nagyobb-kamionforgalomtol-tartanak-a-klebelsberg-telepiek-szeged-tobb-varosresze-is-erintett-lehet/"
-    },
-    {
-      "first_seen": "2026-12-10T16:02:26.838421Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegeden is találtak nyugat-nílusi vírust hordozó szúnyogot, és a város toplistás a Lyme-kórt terjesztő kullancsok térképén is",
-      "url": "https://szeged365.hu/2026/12/10/szegeden-is-talaltak-nyugat-nilusi-virust-hordozo-szunyogot-es-a-varos-toplistas-a-lyme-kort-terjeszto-kullancsok-terkepen-is/"
-    },
-    {
-      "first_seen": "2026-12-10T16:02:26.838421Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Felcsendül a Star Wars betétdala is: filmzenékkel köszönti az újévet az SZTE és a Szegedi Szimfonikus Zenekar",
-      "url": "https://szeged365.hu/2026/12/10/felcsendul-a-star-wars-betetdala-is-filmzenekkel-koszonti-az-ujevet-az-szte-es-a-szegedi-szimfonikus-zenekar/"
-    },
-    {
-      "first_seen": "2026-12-10T16:02:26.838421Z",
-      "published_at": "2026-12-06T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "#SZEGEDI ARCOK",
-      "url": "https://szeged365.hu/szegediarcok/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:02:45.889558Z"
+  "updated_at": "2026-12-13T07:05:45.884195Z"
 }

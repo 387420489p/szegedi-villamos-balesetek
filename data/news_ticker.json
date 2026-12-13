@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-13T10:00:45.883803Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Összefogott a világ: az EU, az USA és Oroszország is segítséget ajánlott Szerbiának",
+      "url": "https://szeged365.hu/2026/12/13/osszefogott-a-vilag-az-eu-az-usa-es-oroszorszag-is-segitseget-ajanlott-szerbianak/"
+    },
+    {
+      "first_seen": "2026-12-13T10:00:45.883803Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vitézy Dávid bejelentette: Szegedre is érkeznek a svájci szupervonatok (videó)",
+      "url": "https://szeged365.hu/2026/12/13/vitezy-david-bejelentette-szegedre-is-erkeznek-a-svajci-szupervonatok-video/"
+    },
+    {
       "first_seen": "2026-12-13T07:05:45.884195Z",
       "published_at": "2026-12-11T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szeged365 a világ körül: megérkeztünk a BYD otthonába – már az első estén szóba került Szeged jövője (videó)",
       "url": "https://szeged365.hu/2026/12/10/szeged365-a-vilag-korul-megerkeztunk-a-byd-otthonaba-mar-az-elso-esten-szoba-kerult-szeged-jovoje-video/"
-    },
-    {
-      "first_seen": "2026-12-10T16:02:26.838421Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "140 milliót kapott egy svájciakkal közös bőrgyógyászati kutatásra az SZTE",
-      "url": "https://szeged365.hu/2026/12/10/140-milliot-kapott-egy-svajciakkal-kozos-borgyogyaszati-kutatasra-az-szte/"
-    },
-    {
-      "first_seen": "2026-12-10T16:02:26.838421Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egyre nagyobb kamionforgalomtól tartanak a klebelsberg-telepiek, Szeged több városrésze is érintett lehet",
-      "url": "https://szeged365.hu/2026/12/10/egyre-nagyobb-kamionforgalomtol-tartanak-a-klebelsberg-telepiek-szeged-tobb-varosresze-is-erintett-lehet/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:05:45.884195Z"
+  "updated_at": "2026-12-13T10:00:45.883803Z"
 }

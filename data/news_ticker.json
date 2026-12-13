@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-13T13:08:45.909735Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ketrec a tánctéren, teltház és elképesztő összecsapások – nagyot ment Szeged első Hungi Fight Night gálája! (videók+fotók)",
+      "url": "https://szeged365.hu/2026/12/13/ketrec-a-tancteren-telthaz-es-elkepeszto-osszecsapasok-nagyot-ment-szeged-elso-hungi-fight-night-galaja-videokfotok/"
+    },
+    {
+      "first_seen": "2026-12-13T13:08:45.909735Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Győzelemmel búcsúzott az OTP Bank-Pick Szeged 2026-tól",
+      "url": "https://szeged365.hu/2026/12/13/gyozelemmel-bucsuzott-az-otp-bank-pick-szeged-2026-tol/"
+    },
+    {
+      "first_seen": "2026-12-13T13:08:45.909735Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Sokan vártak már erre a hírre: újra megnyitja kapuit a Wesley-iskola Szegeden",
+      "url": "https://szeged365.hu/2026/12/13/sokan-vartak-mar-erre-a-hirre-ujra-megnyitja-kapuit-a-wesley-iskola-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-13T13:08:45.909735Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Több mint 1100 szegedi gyermek rajza és Csajkovszkij Diótörője elevenedett meg a Dóm falán (fotók)",
+      "url": "https://szeged365.hu/2026/12/13/tobb-mint-1100-szegedi-gyermek-rajza-es-csajkovszkij-diotoroje-elevenedett-meg-a-dom-falan-fotok/"
+    },
+    {
       "first_seen": "2026-12-13T10:00:45.883803Z",
       "published_at": "2026-12-13T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Megalakult az SZTE Robotika Kompetencia Központja, újabb két humanoid robot érkezik Szegedre",
       "url": "https://szeged365.hu/2026/12/10/megalakult-az-szte-robotika-kompetencia-kozpontja-ujabb-ket-humanoid-robot-erkezik-szegedre/"
-    },
-    {
-      "first_seen": "2026-12-10T19:02:05.377239Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "BEST OF 43 – A TEMPÓ TAXI SZTORI: Hogyan lett az 1983-as indulásból Szeged több mint 120 autós taxihálózata?",
-      "url": "https://szeged365.hu/2026/12/10/best-of-43-a-tempo-taxi-sztori-hogyan-lett-az-1983-as-indulasbol-szeged-tobb-mint-120-autos-taxihalozata/"
-    },
-    {
-      "first_seen": "2026-12-10T19:02:05.377239Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Az év ötlete? Hegyet (!) kapna Szeged, a BYD-gyár földjéből épülhetne kilátódomb és 5700 fás emlékerdő!",
-      "url": "https://szeged365.hu/2026/12/10/az-ev-otlete-hegyet-kapna-szeged-a-byd-gyar-foldjebol-epulhetne-kilatodomb-es-5700-fas-emlekerdo/"
-    },
-    {
-      "first_seen": "2026-12-10T19:02:05.377239Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Elrendelték a húsklopfolóval fenyegetőző nő letartóztatását",
-      "url": "https://szeged365.hu/2026/12/10/elrendeltek-a-husklopfoloval-fenyegetozo-no-letartoztatasat/"
-    },
-    {
-      "first_seen": "2026-12-10T19:02:05.377239Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 a világ körül: megérkeztünk a BYD otthonába – már az első estén szóba került Szeged jövője (videó)",
-      "url": "https://szeged365.hu/2026/12/10/szeged365-a-vilag-korul-megerkeztunk-a-byd-otthonaba-mar-az-elso-esten-szoba-kerult-szeged-jovoje-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-13T10:00:45.883803Z"
+  "updated_at": "2026-12-13T13:08:45.909735Z"
 }

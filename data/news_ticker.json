@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-13T19:09:45.743824Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már 1600 fő felett a szerbiai robbanás sérültjeinek a száma, a szabotázst sem zárják ki (frissítve+videók)",
+      "url": "https://szeged365.hu/2026/12/12/mar-ezer-fo-felett-a-szerbiai-robbanas-serultjeinek-a-szama-a-szabotazst-sem-zarjak-ki/"
+    },
+    {
+      "first_seen": "2026-12-13T19:09:45.743824Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hétfőn még enyhe idő lesz Szegeden, de újabb hidegfront jön",
+      "url": "https://szeged365.hu/2026/12/13/hetfon-meg-enyhe-ido-lesz-de-ujabb-hidegfront-jon/"
+    },
+    {
       "first_seen": "2026-12-13T16:01:45.896575Z",
       "published_at": "2026-12-13T00:00:00",
       "reason": "prefiltered",
@@ -127,14 +143,6 @@
       "source_name": "Szeged365",
       "title": "Élőben jön a Szeged365 a Hungiból este: ketrecharc és pusztakezes box lesz a’la Sárközi MMA Team!",
       "url": "https://szeged365.hu/2026/12/12/eloben-jon-a-szeged365-a-hungibol-este-ketrecharc-es-pusztakezes-box-lesz-ala-sarkozi-mma-team/"
-    },
-    {
-      "first_seen": "2026-12-12T16:03:45.900841Z",
-      "published_at": "2026-12-12T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már 1600 fő felett a szerbiai robbanás sérültjeinek a száma, a szabotázst sem zárják ki (frissítve+videók)",
-      "url": "https://szeged365.hu/2026/12/12/mar-ezer-fo-felett-a-szerbiai-robbanas-serultjeinek-a-szama-a-szabotazst-sem-zarjak-ki/"
     },
     {
       "first_seen": "2026-12-12T13:06:45.890584Z",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Miért érnéd be egy átlagos bejglivel, ha az ország legjobbja is az ünnepi asztalodra kerülhet? Már országosan is rendelhető a szegedi REÖK díjnyertes bejglije! (galéria)",
       "url": "https://szeged365.hu/2026/12/11/miert-erned-be-egy-atlagos-bejglivel-ha-az-orszag-legjobbja-is-az-unnepi-asztalodra-kerulhet-mar-orszagosan-is-rendelheto-a-szegedi-reok-dijnyertes-bejglije-galeria/"
-    },
-    {
-      "first_seen": "2026-12-11T07:01:24.833975Z",
-      "published_at": "2026-12-11T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: csapadékos lesz a péntek Szegeden, a Diótörő pedig megelevenedik a Dóm falán",
-      "url": "https://szeged365.hu/2026/12/11/napi-pakk-csapadekos-lesz-a-pentek-szegeden-a-diotoro-pedig-megelevenedik-a-dom-falan/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-13T16:01:45.896575Z"
+  "updated_at": "2026-12-13T19:09:45.743824Z"
 }

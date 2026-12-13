@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-13T16:01:45.896575Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A háborúk áldozatainak sorsát helyezi középpontba a Szegedi Szabadtéri Játékok Miss Saigon bemutatója",
+      "url": "https://szeged365.hu/2026/12/13/a-haboruk-aldozatainak-sorsat-helyezi-kozeppontba-a-szegedi-szabadteri-jatekok-miss-saigon-bemutatoja/"
+    },
+    {
       "first_seen": "2026-12-13T13:08:45.909735Z",
       "published_at": "2026-12-13T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: csapadékos lesz a péntek Szegeden, a Diótörő pedig megelevenedik a Dóm falán",
       "url": "https://szeged365.hu/2026/12/11/napi-pakk-csapadekos-lesz-a-pentek-szegeden-a-diotoro-pedig-megelevenedik-a-dom-falan/"
-    },
-    {
-      "first_seen": "2026-12-10T19:02:05.377239Z",
-      "published_at": "2026-12-10T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Megalakult az SZTE Robotika Kompetencia Központja, újabb két humanoid robot érkezik Szegedre",
-      "url": "https://szeged365.hu/2026/12/10/megalakult-az-szte-robotika-kompetencia-kozpontja-ujabb-ket-humanoid-robot-erkezik-szegedre/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-13T13:08:45.909735Z"
+  "updated_at": "2026-12-13T16:01:45.896575Z"
 }

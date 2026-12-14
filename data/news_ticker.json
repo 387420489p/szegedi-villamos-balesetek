@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-14T19:07:45.898179Z",
+      "published_at": "2026-12-14T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Csokiból mosoly: 28 doboznyi szeretettel csatlakozott a Szegedi Fegyház és Börtön az adománygyűjtéshez",
+      "url": "https://szeged365.hu/2026/12/14/csokibol-mosoly-28-doboznyi-szeretettel-csatlakozott-a-szegedi-fegyhaz-es-borton-az-adomanygyujteshez/"
+    },
+    {
+      "first_seen": "2026-12-14T19:07:45.898179Z",
+      "published_at": "2026-12-14T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ez durva: közel 50 gyorshajtót kapcsoltak le a zsaruk Szegeden, volt, aki 108 km/órával ment, és nem először (videó)",
+      "url": "https://szeged365.hu/2026/12/14/ez-durva-kozel-50-gyorshajtot-kapcsoltak-le-a-zsaruk-szegeden-volt-aki-108-km-oraval-ment-es-nem-eloszor-video/"
+    },
+    {
+      "first_seen": "2026-12-14T19:07:45.898179Z",
+      "published_at": "2026-12-14T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Velünk marad a borongós idő, kedden is sok lesz felettünk a felhő Szegeden",
+      "url": "https://szeged365.hu/2026/12/14/velunk-marad-a-borongos-ido-kedden-is-sok-lesz-felettunk-a-felho-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-14T19:07:45.898179Z",
+      "published_at": "2026-12-14T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Lerobbant egy busz Szegeden, az út szélén vesztegel a Volán járműve",
+      "url": "https://szeged365.hu/2026/12/14/lerobbant-egy-busz-szegeden-az-ut-szelen-vesztegel-a-volan-jarmuve/"
+    },
+    {
       "first_seen": "2026-12-14T16:08:45.897834Z",
       "published_at": "2026-12-04T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Összefogott a világ: az EU, az USA és Oroszország is segítséget ajánlott Szerbiának",
       "url": "https://szeged365.hu/2026/12/13/osszefogott-a-vilag-az-eu-az-usa-es-oroszorszag-is-segitseget-ajanlott-szerbianak/"
-    },
-    {
-      "first_seen": "2026-12-13T10:00:45.883803Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Vitézy Dávid bejelentette: Szegedre is érkeznek a svájci szupervonatok (videó)",
-      "url": "https://szeged365.hu/2026/12/13/vitezy-david-bejelentette-szegedre-is-erkeznek-a-svajci-szupervonatok-video/"
-    },
-    {
-      "first_seen": "2026-12-12T19:02:45.889558Z",
-      "published_at": "2026-12-12T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 a világ körül: 5 perc alatt 70 százalékra tölthető egy autó? Mutatjuk a BYD brutális villámtöltőjét Kínában, amelyből Magyarországra is érkezhet (videó)",
-      "url": "https://szeged365.hu/2026/12/12/szeged365-a-vilag-korul-5-perc-alatt-70-szazalekra-toltheto-egy-auto-mutatjuk-a-byd-brutalis-villamtoltojet-kinaban-amelybol-magyarorszagra-is-erkezhet-video/"
-    },
-    {
-      "first_seen": "2026-12-12T19:02:45.889558Z",
-      "published_at": "2026-12-12T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Vasárnap melegfront érkezik, eleinte a nap is kisüt Szegeden",
-      "url": "https://szeged365.hu/2026/12/12/vasarnap-melegfront-erkezik-eleinte-a-nap-is-kisut/"
-    },
-    {
-      "first_seen": "2026-12-12T16:03:45.900841Z",
-      "published_at": "2026-12-12T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“András testvérem évek óta viselt, nagy fájdalommal járó krónikus betegséggel és depresszióval küzdött” – megszólalt Gyürk András testvére",
-      "url": "https://szeged365.hu/2026/12/12/andras-testverem-evek-ota-viselt-nagy-fajdalommal-jaro-kronikus-betegseggel-es-depresszioval-kuzdott-megszolalt-gyurk-andras-testvere/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-14T16:08:45.897834Z"
+  "updated_at": "2026-12-14T19:07:45.898179Z"
 }

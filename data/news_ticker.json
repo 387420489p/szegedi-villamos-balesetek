@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-15T10:08:30.832366Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Még nem késő időpontot foglalnod: az újszegedi Holistodent segít, hogy a fogfájás ne rontsa el a karácsonyt (videó)",
+      "url": "https://szeged365.hu/2026/12/15/meg-nem-keso-idopontot-foglalnod-az-ujszegedi-holistodent-segit-hogy-a-fogfajas-ne-rontsa-el-a-karacsonyt-video/"
+    },
+    {
+      "first_seen": "2026-12-15T10:08:30.832366Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Csak az idősebbeknek való a lézeres bőrfiatalítás? A szegedi Lézergyógyászat doktornőjével újabb tévhitről beszélgettünk a Sztereotípia Killers harmadik részében (videó)",
+      "url": "https://szeged365.hu/2026/12/15/csak-az-idosebbeknek-valo-a-lezeres-borfiatalitas-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-tevhitrol-beszelgettunk-a-sztereotipia-killers-harmadik-reszeben-video/"
+    },
+    {
+      "first_seen": "2026-12-15T10:08:30.832366Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Éveken át bántalmazta édesanyját egy férfi Szegeden, 3 év börtönt kér rá az ügyészség",
+      "url": "https://szeged365.hu/2026/12/15/eveken-at-bantalmazta-edesanyjat-egy-ferfi-szegeden-3-ev-bortont-ker-ra-az-ugyeszseg/"
+    },
+    {
       "first_seen": "2026-12-15T07:02:54.035517Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Vezeti a világranglistát, és az „Év gokart versenyzője” lett a szegedi fiatal tehetség, Szabó Ádám",
       "url": "https://szeged365.hu/2026/12/14/vezeti-a-vilagranglistat-es-az-ev-gokart-versenyzoje-lett-a-szegedi-fiatal-tehetseg-szabo-adam/"
-    },
-    {
-      "first_seen": "2026-12-14T07:01:45.880654Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 a világ körül: ilyet még tuti nem láttál! Táncol, ugrik, három keréken gurul – egészen hihetetlen autókat mutatott a BYD Kínában (videó)",
-      "url": "https://szeged365.hu/2026/12/13/szeged365-a-vilag-korul-ilyet-meg-tuti-nem-lattal-tancol-ugrik-harom-kereken-gurul-egeszen-hihetetlen-autokat-mutatott-a-byd-kinaban-video/"
-    },
-    {
-      "first_seen": "2026-12-13T19:09:45.743824Z",
-      "published_at": "2026-12-12T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már 1600 fő felett a szerbiai robbanás sérültjeinek a száma, a szabotázst sem zárják ki (frissítve+videók)",
-      "url": "https://szeged365.hu/2026/12/12/mar-ezer-fo-felett-a-szerbiai-robbanas-serultjeinek-a-szama-a-szabotazst-sem-zarjak-ki/"
-    },
-    {
-      "first_seen": "2026-12-13T19:09:45.743824Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Hétfőn még enyhe idő lesz Szegeden, de újabb hidegfront jön",
-      "url": "https://szeged365.hu/2026/12/13/hetfon-meg-enyhe-ido-lesz-de-ujabb-hidegfront-jon/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-15T07:02:54.035517Z"
+  "updated_at": "2026-12-15T10:08:30.832366Z"
 }

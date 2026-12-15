@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-15T07:02:54.035517Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már csak minden ötödik karácsonyon havazik, Budapesten és Szegeden a leglátványosabb a visszaesés",
+      "url": "https://szeged365.hu/2026/12/15/mar-csak-minden-otodik-karacsonyon-havazik-budapesten-es-szegeden-a-leglatvanyosabb-a-visszaeses/"
+    },
+    {
+      "first_seen": "2026-12-15T07:02:54.035517Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szupertiszta timföld kutatására kapott megrendelést az SZTE Kémiai Intézet kutatócsoportja",
+      "url": "https://szeged365.hu/2026/12/15/szupertiszta-timfold-kutatasara-kapott-megrendelest-az-szte-kemiai-intezet-kutatocsoportja/"
+    },
+    {
+      "first_seen": "2026-12-15T07:02:54.035517Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-15T07:02:54.035517Z",
+      "published_at": "2026-12-07T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "92 ezer voks, szoros befutók és új éllovasok – mutatjuk, hogy áll jelenleg a 2026-os Legszegedibb Szegediek közönségszavazása!",
+      "url": "https://szeged365.hu/2026/12/07/92-ezer-voks-szoros-befutok-es-uj-ellovasok-mutatjuk-hogy-all-jelenleg-a-2026-os-legszegedibb-szegediek-kozonsegszavazasa/"
+    },
+    {
       "first_seen": "2026-12-14T19:07:45.898179Z",
       "published_at": "2026-12-14T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Hétfőn még enyhe idő lesz Szegeden, de újabb hidegfront jön",
       "url": "https://szeged365.hu/2026/12/13/hetfon-meg-enyhe-ido-lesz-de-ujabb-hidegfront-jon/"
-    },
-    {
-      "first_seen": "2026-12-13T16:01:45.896575Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A háborúk áldozatainak sorsát helyezi középpontba a Szegedi Szabadtéri Játékok Miss Saigon bemutatója",
-      "url": "https://szeged365.hu/2026/12/13/a-haboruk-aldozatainak-sorsat-helyezi-kozeppontba-a-szegedi-szabadteri-jatekok-miss-saigon-bemutatoja/"
-    },
-    {
-      "first_seen": "2026-12-13T13:08:45.909735Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Győzelemmel búcsúzott az OTP Bank-Pick Szeged 2026-tól",
-      "url": "https://szeged365.hu/2026/12/13/gyozelemmel-bucsuzott-az-otp-bank-pick-szeged-2026-tol/"
-    },
-    {
-      "first_seen": "2026-12-13T13:08:45.909735Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Sokan vártak már erre a hírre: újra megnyitja kapuit a Wesley-iskola Szegeden",
-      "url": "https://szeged365.hu/2026/12/13/sokan-vartak-mar-erre-a-hirre-ujra-megnyitja-kapuit-a-wesley-iskola-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-13T10:00:45.883803Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Összefogott a világ: az EU, az USA és Oroszország is segítséget ajánlott Szerbiának",
-      "url": "https://szeged365.hu/2026/12/13/osszefogott-a-vilag-az-eu-az-usa-es-oroszorszag-is-segitseget-ajanlott-szerbianak/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-14T19:07:45.898179Z"
+  "updated_at": "2026-12-15T07:02:54.035517Z"
 }

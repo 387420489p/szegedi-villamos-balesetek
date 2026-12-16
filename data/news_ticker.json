@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-16T10:02:23.805298Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi cukiság: megkezdődött annak a pingvinfiókának a beszoktatása a csapatba, akit a gondozók neveltek eddig a Szegedi Vadasparkban (videóval)",
+      "url": "https://szeged365.hu/2026/12/16/napi-cukisag-megkezdodott-annak-a-pingvinfiokanak-a-beszoktatasa-a-csapatba-akit-a-gondozok-neveltek-eddig-a-szegedi-vadasparkban-videoval/"
+    },
+    {
+      "first_seen": "2026-12-16T10:02:23.805298Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Karácsonykor sem maradnak segítség nélkül az ápolásra szorulók Szegeden, az ünnepek alatt is számíthatnak a családok a Care Point szakembereire",
+      "url": "https://szeged365.hu/2026/12/16/karacsonykor-sem-maradnak-segitseg-nelkul-az-apolasra-szorulok-szegeden-az-unnepek-alatt-is-szamithatnak-a-csaladok-a-care-point-szakembereire/"
+    },
+    {
+      "first_seen": "2026-12-16T10:02:23.805298Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vajon mi történik a szegedi irodákban, amikor éppen nem a dolgozóké a terep? Meglestük a Proinvest csapatát!",
+      "url": "https://szeged365.hu/2026/12/16/vajon-mi-tortenik-a-szegedi-irodakban-amikor-eppen-nem-a-dolgozoke-a-terep-meglestuk-a-proinvest-csapatat/"
+    },
+    {
+      "first_seen": "2026-12-16T10:02:23.805298Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Öt algyői édesanya fogott össze a hatéves Hannáért, segítsünk nekik valóra váltani egy igazi karácsonyi csodát!",
+      "url": "https://szeged365.hu/2026/12/16/ot-algyoi-edesanya-fogott-ossze-a-hateves-hannaert-segitsunk-nekik-valora-valtani-egy-igazi-karacsonyi-csodat/"
+    },
+    {
       "first_seen": "2026-12-16T07:09:01.328322Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: enyhe idővel indul a hét, ma is vár a Dóm tér",
       "url": "https://szeged365.hu/2026/12/14/napi-pakk-enyhe-idovel-indul-a-het-ma-is-var-a-dom-ter/"
-    },
-    {
-      "first_seen": "2026-12-14T16:08:45.897834Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Több mint 1100 szegedi gyermek rajza és Csajkovszkij Diótörője elevenedett meg a Dóm falán (fotók)",
-      "url": "https://szeged365.hu/2026/12/13/tobb-mint-1100-szegedi-gyermek-rajza-es-csajkovszkij-diotoroje-elevenedett-meg-a-dom-falan-fotok/"
-    },
-    {
-      "first_seen": "2026-12-14T16:08:45.897834Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ismét van okunk büszkének lenni a szegedi teniszezőkre, újabb éremmel tértek haza Budapestről",
-      "url": "https://szeged365.hu/2026/12/14/ismet-van-okunk-buszkenek-lenni-a-szegedi-teniszezokre-ujabb-eremmel-tertek-haza-budapestrol/"
-    },
-    {
-      "first_seen": "2026-12-14T16:08:45.897834Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A szegedi tapasztalatok alapján januártól mindkét dorozsmai iskolában bevezetik a szabadszedéses menzát",
-      "url": "https://szeged365.hu/2026/12/14/a-szegedi-tapasztalatok-alapjan-januartol-mindket-dorozsmai-iskolaban-bevezetik-a-szabadszedeses-menzat/"
-    },
-    {
-      "first_seen": "2026-12-14T16:08:45.897834Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Bajuszt növesztettek, és 1,15 millió forintot gyűjtöttek össze a szegedi Reménysugár Alapítványnak",
-      "url": "https://szeged365.hu/2026/12/14/bajuszt-novesztettek-es-115-millio-forintot-gyujtottek-ossze-a-szegedi-remenysugar-alapitvanynak/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-16T07:09:01.328322Z"
+  "updated_at": "2026-12-16T10:02:23.805298Z"
 }

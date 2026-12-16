@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-16T07:09:01.328322Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-16T07:09:01.328322Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Jótékonykodás karácsonyra: háromszázezer forint adományt, és két hatalmas csomag plüssjátékot gyűjtött össze a Mérnöki Kar Szegeden",
+      "url": "https://szeged365.hu/2026/12/16/jotekonykodas-karacsonyra-haromszazezer-forint-adomanyt-es-ket-hatalmas-csomag-plussjatekot-gyujtott-ossze-a-mernoki-kar-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-16T07:09:01.328322Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: hosszabb időre is kisüthet a nap, karácsonyi flashmob érkezik a Dóm térre",
+      "url": "https://szeged365.hu/2026/12/16/napi-pakk-hosszabb-idore-is-kisuthet-a-nap-karacsonyi-flashmob-erkezik-a-dom-terre/"
+    },
+    {
       "first_seen": "2026-12-15T19:09:44.930745Z",
       "published_at": "2026-12-13T00:00:00",
       "reason": "prefiltered",
@@ -194,14 +218,6 @@
     },
     {
       "first_seen": "2026-12-15T07:02:54.035517Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-15T07:02:54.035517Z",
       "published_at": "2026-12-07T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Bajuszt növesztettek, és 1,15 millió forintot gyűjtöttek össze a szegedi Reménysugár Alapítványnak",
       "url": "https://szeged365.hu/2026/12/14/bajuszt-novesztettek-es-115-millio-forintot-gyujtottek-ossze-a-szegedi-remenysugar-alapitvanynak/"
-    },
-    {
-      "first_seen": "2026-12-14T16:08:45.897834Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ilyen feldolgozásban talán még nem hallottátok Mozart és Vivaldi műveit, januárban különleges koncert vár ránk Szegeden",
-      "url": "https://szeged365.hu/2026/12/14/ilyen-feldolgozasban-talan-meg-nem-hallottatok-mozart-es-vivaldi-muveit-januarban-kulonleges-koncert-var-rank-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-14T13:05:45.901990Z",
-      "published_at": "2026-12-03T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Tényleg éreztem a love-ot a Szeged365 Familytől” – a 2022-ben Legszegedibb Tanító díjjal kitüntetett Kyle Eckhart is üzent az idei Legszegedibb Szegediek verseny kapcsán (videó)",
-      "url": "https://szeged365.hu/2026/12/03/tenyleg-ereztem-a-love-ot-a-szeged365-familytol-a-2022-ben-legszegedibb-tanito-dijjal-kituntetett-kyle-eckhart-is-uzent-az-idei-legszegedibb-szegediek-verseny-kapcsan-vide/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:09:44.930745Z"
+  "updated_at": "2026-12-16T07:09:01.328322Z"
 }

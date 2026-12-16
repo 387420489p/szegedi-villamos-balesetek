@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-16T16:01:51.311484Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-16T16:01:51.311484Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: hosszabb időre is kisüthet a nap, karácsonyi flashmob érkezik a Dóm térre",
+      "url": "https://szeged365.hu/2026/12/16/napi-pakk-hosszabb-idore-is-kisuthet-a-nap-karacsonyi-flashmob-erkezik-a-dom-terre/"
+    },
+    {
+      "first_seen": "2026-12-16T16:01:51.311484Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Bent vár rátok valami: a szegedi Haunted House zsúrtermében kaland a születésnap (videó)",
+      "url": "https://szeged365.hu/2026/12/16/bent-var-ratok-valami-a-szegedi-haunted-house-zsurtermeben-kaland-a-szuletesnap-video/"
+    },
+    {
+      "first_seen": "2026-12-16T16:01:51.311484Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szuperhősök, homokdűnék és karácsonyi hangulat – izgalmas hetet kínál a Belvárosi Mozi Szegeden",
+      "url": "https://szeged365.hu/2026/12/16/szuperhosok-homokdunek-es-karacsonyi-hangulat-izgalmas-hetet-kinal-a-belvarosi-mozi-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-16T16:01:51.311484Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Rágyújtotta a lakást testvérére egy szatymazi nő, most jogerősen elítélték",
+      "url": "https://szeged365.hu/2026/12/16/ragyujtotta-a-lakast-testverere-egy-szatymazi-no-most-jogerosen-eliteltek/"
+    },
+    {
+      "first_seen": "2026-12-16T16:01:51.311484Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ajándékozz Global Fitness-bérletet karácsonyra! Szeged legnagyobb fitness komplexumában az ajándék kicsomagolása csak a bemelegítés (galéria)",
+      "url": "https://szeged365.hu/2026/12/16/ajandekozz-global-fitness-berletet-karacsonyra-szeged-legnagyobb-fitness-komplexumaban-az-ajandek-kicsomagolasa-csak-a-bemelegites-galeria/"
+    },
+    {
       "first_seen": "2026-12-16T13:00:06.558698Z",
       "published_at": "2026-12-16T00:00:00",
       "reason": "prefiltered",
@@ -82,27 +130,11 @@
     },
     {
       "first_seen": "2026-12-16T07:09:01.328322Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-16T07:09:01.328322Z",
       "published_at": "2026-12-16T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
       "title": "Jótékonykodás karácsonyra: háromszázezer forint adományt, és két hatalmas csomag plüssjátékot gyűjtött össze a Mérnöki Kar Szegeden",
       "url": "https://szeged365.hu/2026/12/16/jotekonykodas-karacsonyra-haromszazezer-forint-adomanyt-es-ket-hatalmas-csomag-plussjatekot-gyujtott-ossze-a-mernoki-kar-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-16T07:09:01.328322Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: hosszabb időre is kisüthet a nap, karácsonyi flashmob érkezik a Dóm térre",
-      "url": "https://szeged365.hu/2026/12/16/napi-pakk-hosszabb-idore-is-kisuthet-a-nap-karacsonyi-flashmob-erkezik-a-dom-terre/"
     },
     {
       "first_seen": "2026-12-15T19:09:44.930745Z",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Már csak minden ötödik karácsonyon havazik, Budapesten és Szegeden a leglátványosabb a visszaesés",
       "url": "https://szeged365.hu/2026/12/15/mar-csak-minden-otodik-karacsonyon-havazik-budapesten-es-szegeden-a-leglatvanyosabb-a-visszaeses/"
-    },
-    {
-      "first_seen": "2026-12-15T07:02:54.035517Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szupertiszta timföld kutatására kapott megrendelést az SZTE Kémiai Intézet kutatócsoportja",
-      "url": "https://szeged365.hu/2026/12/15/szupertiszta-timfold-kutatasara-kapott-megrendelest-az-szte-kemiai-intezet-kutatocsoportja/"
-    },
-    {
-      "first_seen": "2026-12-15T07:02:54.035517Z",
-      "published_at": "2026-12-07T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "92 ezer voks, szoros befutók és új éllovasok – mutatjuk, hogy áll jelenleg a 2026-os Legszegedibb Szegediek közönségszavazása!",
-      "url": "https://szeged365.hu/2026/12/07/92-ezer-voks-szoros-befutok-es-uj-ellovasok-mutatjuk-hogy-all-jelenleg-a-2026-os-legszegedibb-szegediek-kozonsegszavazasa/"
-    },
-    {
-      "first_seen": "2026-12-14T19:07:45.898179Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Csokiból mosoly: 28 doboznyi szeretettel csatlakozott a Szegedi Fegyház és Börtön az adománygyűjtéshez",
-      "url": "https://szeged365.hu/2026/12/14/csokibol-mosoly-28-doboznyi-szeretettel-csatlakozott-a-szegedi-fegyhaz-es-borton-az-adomanygyujteshez/"
-    },
-    {
-      "first_seen": "2026-12-14T19:07:45.898179Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ez durva: közel 50 gyorshajtót kapcsoltak le a zsaruk Szegeden, volt, aki 108 km/órával ment, és nem először (videó)",
-      "url": "https://szeged365.hu/2026/12/14/ez-durva-kozel-50-gyorshajtot-kapcsoltak-le-a-zsaruk-szegeden-volt-aki-108-km-oraval-ment-es-nem-eloszor-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:00:06.558698Z"
+  "updated_at": "2026-12-16T16:01:51.311484Z"
 }

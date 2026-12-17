@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: enyhe, napsütéses időt hoz a csütörtök, folytatódik a Szeged Advent és az egyenruhások karácsonyi véradó akciója",
+      "url": "https://szeged365.hu/2026/12/17/napi-pakk-enyhe-napsuteses-idot-hoz-a-csutortok-folytatodik-a-szeged-advent-es-az-egyenruhasok-karacsonyi-verado-akcioja/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "2027-ben még mindig 2025-ös árak? Bizony, Szegeden ilyen is létezik, sőt, még további kedvezményeket is adnak!",
+      "url": "https://szeged365.hu/2026/12/17/2027-ben-meg-mindig-2025-os-arak-bizony-szegeden-ilyen-is-letezik-sot-meg-tovabbi-kedvezmenyeket-is-adnak/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Gondoltatok már bele, mennyi időnk megy el egyetlen héten Szegeden bevásárlással, közlekedéssel és parkolóhely-kereséssel? Mutatjuk, hogyan nyerhetnénk vissza ebből akár több órát is!",
+      "url": "https://szeged365.hu/2026/12/17/gondoltatok-mar-bele-mennyi-idonk-megy-el-egyetlen-heten-szegeden-bevasarlassal-kozlekedessel-es-parkolohely-keresessel-mutatjuk-hogyan-nyerhetnenk-vissza-ebbol-akar-tobb-orat-is/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Egy kezelés után már látványos eredmény várható? A szegedi Lézergyógyászat doktornőjével újabb sztereotípiáról beszélgettünk a Sztereotípia Killers negyedik részében (videó)",
+      "url": "https://szeged365.hu/2026/12/17/egy-kezeles-utan-mar-latvanyos-eredmeny-varhato-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-sztereotipiarol-beszelgettunk-a-sztereotipia-killers-negyedik-reszeben-video/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegedi kutatók szerint a Covid-intézkedések után egyes fertőzések esetszáma megnőtt, mások szezonja pedig eltolódott",
+      "url": "https://szeged365.hu/2026/12/17/szegedi-kutatok-szerint-a-covid-intezkedesek-utan-egyes-fertozesek-esetszama-megnott-masok-szezonja-pedig-eltolodott/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Zöldövezeti nyugalom, belvárosi kényelem: szupermodern társasház épül a szegedi Sándor utcában! (videó)",
+      "url": "https://szeged365.hu/2026/12/17/zoldovezeti-nyugalom-belvarosi-kenyelem-szupermodern-tarsashaz-epul-a-szegedi-sandor-utcaban-video/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Csak az idősebbeknek való a lézeres bőrfiatalítás? A szegedi Lézergyógyászat doktornőjével újabb tévhitről beszélgettünk a Sztereotípia Killers harmadik részében (videó)",
+      "url": "https://szeged365.hu/2026/12/15/csak-az-idosebbeknek-valo-a-lezeres-borfiatalitas-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-tevhitrol-beszelgettunk-a-sztereotipia-killers-harmadik-reszeben-video/"
+    },
+    {
+      "first_seen": "2026-12-17T16:04:46.024295Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Háromszázötven nehéz sorsú gyermeket láttak vendégül a Városházán Szegeden",
+      "url": "https://szeged365.hu/2026/12/16/haromszaz-nehez-sorsu-gyermeket-lattak-vendegul-a-varoshazan/"
+    },
+    {
       "first_seen": "2026-12-17T13:03:46.046080Z",
       "published_at": "2026-12-17T00:00:00",
       "reason": "prefiltered",
@@ -50,14 +122,6 @@
     },
     {
       "first_seen": "2026-12-17T07:03:58.553015Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-17T07:03:58.553015Z",
       "published_at": "2026-12-17T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
@@ -79,14 +143,6 @@
       "source_name": "Szeged365",
       "title": "A szegedi D.O.R.T. Speciális Mentők csapata is csatlakozott egy, a Mecsekben eltűnt férfi kereséséhez",
       "url": "https://szeged365.hu/2026/12/17/a-szegedi-d-o-r-t-specialis-mentok-csapata-is-csatlakozott-egy-a-mecsekben-eltunt-ferfi-keresesehez/"
-    },
-    {
-      "first_seen": "2026-12-17T07:03:58.553015Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: enyhe, napsütéses időt hoz a csütörtök, folytatódik a Szeged Advent és az egyenruhások karácsonyi véradó akciója",
-      "url": "https://szeged365.hu/2026/12/17/napi-pakk-enyhe-napsuteses-idot-hoz-a-csutortok-folytatodik-a-szeged-advent-es-az-egyenruhasok-karacsonyi-verado-akcioja/"
     },
     {
       "first_seen": "2026-12-17T07:03:58.553015Z",
@@ -263,64 +319,8 @@
       "source_name": "Szeged365",
       "title": "Vajon mi történik a szegedi irodákban, amikor éppen nem a dolgozóké a terep? Meglestük a Proinvest csapatát!",
       "url": "https://szeged365.hu/2026/12/16/vajon-mi-tortenik-a-szegedi-irodakban-amikor-eppen-nem-a-dolgozoke-a-terep-meglestuk-a-proinvest-csapatat/"
-    },
-    {
-      "first_seen": "2026-12-16T10:02:23.805298Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Öt algyői édesanya fogott össze a hatéves Hannáért, segítsünk nekik valóra váltani egy igazi karácsonyi csodát!",
-      "url": "https://szeged365.hu/2026/12/16/ot-algyoi-edesanya-fogott-ossze-a-hateves-hannaert-segitsunk-nekik-valora-valtani-egy-igazi-karacsonyi-csodat/"
-    },
-    {
-      "first_seen": "2026-12-16T07:09:01.328322Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Jótékonykodás karácsonyra: háromszázezer forint adományt, és két hatalmas csomag plüssjátékot gyűjtött össze a Mérnöki Kar Szegeden",
-      "url": "https://szeged365.hu/2026/12/16/jotekonykodas-karacsonyra-haromszazezer-forint-adomanyt-es-ket-hatalmas-csomag-plussjatekot-gyujtott-ossze-a-mernoki-kar-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-15T19:09:44.930745Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ketrec a tánctéren, teltház és elképesztő összecsapások – nagyot ment Szeged első Hungi Fight Night gálája! (videók+fotók)",
-      "url": "https://szeged365.hu/2026/12/13/ketrec-a-tancteren-telthaz-es-elkepeszto-osszecsapasok-nagyot-ment-szeged-elso-hungi-fight-night-galaja-videokfotok/"
-    },
-    {
-      "first_seen": "2026-12-15T19:09:44.930745Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Az SZTE Szenátusa Prof. Dr. Karsai Krisztinát ajánlja rektornak (frissítve)",
-      "url": "https://szeged365.hu/2026/12/14/az-szte-szenatusa-karsai-krisztinat-ajanlja-rektornak/"
-    },
-    {
-      "first_seen": "2026-12-15T19:09:44.930745Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szerdán visszatér a napsütés, és pár fokkal melegebb is lesz Szegeden",
-      "url": "https://szeged365.hu/2026/12/15/szerdan-visszater-a-napsutes-es-par-fokkal-melegebb-is-lesz-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-15T19:09:44.930745Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Vitézy: 2028-tól teljesen újjáépíthetik a szegedi fővonalat Kiskunfélegyháza és Szeged között",
-      "url": "https://szeged365.hu/2026/12/15/vitezy-2028-tol-teljesen-ujjaepithetik-a-szegedi-fovonalat-kiskunfelegyhaza-es-szeged-kozott/"
-    },
-    {
-      "first_seen": "2026-12-15T16:00:26.801906Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Liptai Claudiától Stohl Andráson át Reviczky Gáborig, nem akármilyen vendégekkel büszkélkedhet az egyik szegedi étterem (videó)",
-      "url": "https://szeged365.hu/2026/12/15/liptai-claudiatol-stohl-andrason-at-reviczky-gaborig-nem-akarmilyen-vendegekkel-buszkelkedhet-az-egyik-szegedi-etterem-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:03:46.046080Z"
+  "updated_at": "2026-12-17T16:04:46.024295Z"
 }

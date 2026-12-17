@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-17T07:03:58.553015Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-17T07:03:58.553015Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szerelmi háromszög mutatja meg, hogyan lehet két embert is szeretni – Novák Eszter állítja színpadra a Viktória nagyoperettet Szegeden",
+      "url": "https://szeged365.hu/2026/12/17/szerelmi-haromszog-mutatja-meg-hogyan-lehet-ket-embert-is-szeretni-novak-eszter-allitja-szinpadra-a-viktoria-nagyoperettet-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-17T07:03:58.553015Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Új kártevőt azonosítottak a kínai pisztácián a szegedi Füvészkertben: szinte biztos, hogy import szaporítóanyaggal került be",
+      "url": "https://szeged365.hu/2026/12/17/uj-kartevot-azonositottak-a-kinai-pisztacian-a-szegedi-fuveszkertben-szinte-biztos-hogy-import-szaporitoanyaggal-kerult-be/"
+    },
+    {
+      "first_seen": "2026-12-17T07:03:58.553015Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A szegedi D.O.R.T. Speciális Mentők csapata is csatlakozott egy, a Mecsekben eltűnt férfi kereséséhez",
+      "url": "https://szeged365.hu/2026/12/17/a-szegedi-d-o-r-t-specialis-mentok-csapata-is-csatlakozott-egy-a-mecsekben-eltunt-ferfi-keresesehez/"
+    },
+    {
+      "first_seen": "2026-12-17T07:03:58.553015Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: enyhe, napsütéses időt hoz a csütörtök, folytatódik a Szeged Advent és az egyenruhások karácsonyi véradó akciója",
+      "url": "https://szeged365.hu/2026/12/17/napi-pakk-enyhe-napsuteses-idot-hoz-a-csutortok-folytatodik-a-szeged-advent-es-az-egyenruhasok-karacsonyi-verado-akcioja/"
+    },
+    {
+      "first_seen": "2026-12-17T07:03:58.553015Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Rendőri intézkedés a Kárász utcán: őrjöngő férfihez siettek a zsaruk",
+      "url": "https://szeged365.hu/2026/12/16/rendori-intezkedes-a-karasz-utcan-orjongo-ferfihez-siettek-a-zsaruk/"
+    },
+    {
+      "first_seen": "2026-12-17T07:03:58.553015Z",
+      "published_at": "2026-12-11T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már a 100 ezres határt súrolja a 2026-os Legszegedibb Szegediek szavazatainak száma, mutatjuk a legfrissebb állást!",
+      "url": "https://szeged365.hu/2026/12/11/mar-a-100-ezres-hatart-surolja-a-2026-os-legszegedibb-szegediek-szavazatainak-szama-mutatjuk-a-legfrissebb-allast/"
+    },
+    {
       "first_seen": "2026-12-16T19:09:27.055595Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -47,14 +103,6 @@
       "source_name": "Szeged365",
       "title": "Kulcsrakész otthon medencével, Szeged mellett, 100 millió alatt? Ez nem csak álom, már épül Szerelem Lakópark",
       "url": "https://szeged365.hu/2026/12/16/kulcsrakesz-otthon-medencevel-szeged-mellett-100-millio-alatt-ez-nem-csak-alom-mar-epul-szerelem-lakopark/"
-    },
-    {
-      "first_seen": "2026-12-16T16:01:51.311484Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
     },
     {
       "first_seen": "2026-12-16T16:01:51.311484Z",
@@ -271,56 +319,8 @@
       "source_name": "Szeged365",
       "title": "Kilencszer ütközött a rendőrautóknak az M5-ösön lopott autóval menekülő férfi, ítéletet hozott a Szegedi Járásbíróság (videóval)",
       "url": "https://szeged365.hu/2026/12/15/kilencszer-utkozott-a-rendorautoknak-az-m5-oson-lopott-autoval-menekulo-ferfi-iteletet-hozott-a-szegedi-jarasbirosag/"
-    },
-    {
-      "first_seen": "2026-12-15T13:08:25.584429Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egész Európában különleges hely lett Szeged: már csak városunkban zakatolnak a legendás Škoda trolik",
-      "url": "https://szeged365.hu/2026/12/15/egesz-europaban-kulonleges-hely-lett-szeged-mar-csak-varosunkban-zakatolnak-a-legendas-skoda-trolik/"
-    },
-    {
-      "first_seen": "2026-12-15T13:08:25.584429Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 a világ körül: belestünk a BYD csengcsoui gyárába, és leteszteltük a márka legvagányabb autóit",
-      "url": "https://szeged365.hu/2026/12/15/szeged365-a-vilag-korul-belestunk-a-byd-csengcsoui-gyaraba-es-leteszteltuk-a-marka-legvaganyabb-autoit/"
-    },
-    {
-      "first_seen": "2026-12-15T13:08:25.584429Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Személyesen adták át a szegedi rendőrök a Mikulás-csomagkereső játék extra ajándékát",
-      "url": "https://szeged365.hu/2026/12/15/szemelyesen-adtak-at-a-rendorok-a-mikulas-csomagkereso-jatek-extra-ajandekat/"
-    },
-    {
-      "first_seen": "2026-12-15T13:08:25.584429Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Fák miatt kerülhet veszélybe a béketelepi jótékonysági majális? Előzetes egyeztetés nélkül kezdődhetett meg a fatelepítés egy szegedi játszótérnél (fotókkal)",
-      "url": "https://szeged365.hu/2026/12/15/fak-miatt-kerulhet-veszelybe-a-beketelepi-jotekonysagi-majalis-elozetes-egyeztetes-nelkul-kezdodhetett-meg-a-fatelepites-egy-szegedi-jatszoternel-fotokkal/"
-    },
-    {
-      "first_seen": "2026-12-15T13:08:25.584429Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Csőtörés miatt több társasházban szünetel a melegvíz-szolgáltatás Tarjánban",
-      "url": "https://szeged365.hu/2026/12/15/csotores-miatt-tobb-tarsashazban-szunetel-a-melegviz-szolgaltatas-tarjanban/"
-    },
-    {
-      "first_seen": "2026-12-15T13:08:25.584429Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "SZKT: változik a parkolási rend az ünnepek alatt Szegeden, egy belvárosi parkolóautomata pedig nem üzemel",
-      "url": "https://szeged365.hu/2026/12/15/szkt-valtozik-a-parkolasi-rend-az-unnepek-alatt-szegeden-egy-belvarosi-parkoloautomata-pedig-nem-uzemel/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:09:27.055595Z"
+  "updated_at": "2026-12-17T07:03:58.553015Z"
 }

@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-17T19:07:45.993974Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Felhőátvonulásokkal tarkított, télies időnk lesz pénteken Szegeden",
+      "url": "https://szeged365.hu/2026/12/17/felhoatvonulasokkal-tarkitott-telies-idonk-lesz-penteken-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-17T19:07:45.993974Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Új elektromos autós rekordot állított fel a Szegeden gyárat építő BYD Denza márkája a Nürburgringen (galéria és videó)",
+      "url": "https://szeged365.hu/2026/12/17/uj-elektromos-autos-rekordot-allitott-fel-a-szegeden-gyarat-epito-byd-denza-markaja-a-nurburgringen-galeria-es-video/"
+    },
+    {
+      "first_seen": "2026-12-17T19:07:45.993974Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ha a BYD-hegy nem megy Szegedhez, majd a szegediek mennek a hegyhez.. vagy fordítva? Megkérdeztük a Kárász utca járókelőit! (videóval)",
+      "url": "https://szeged365.hu/2026/12/17/ha-a-byd-hegy-nem-megy-szegedez-majd-a-szegediek-mennek-a-hegyhez-vagy-forditva-megkerdeztuk-a-karasz-utca-jarokeloit-videoval/"
+    },
+    {
       "first_seen": "2026-12-17T16:04:46.024295Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Tíz évre ítéltek egy szatymazi nőt, aki megpróbálta megölni a testvérét",
       "url": "https://szeged365.hu/2026/12/16/tiz-evre-iteltek-egy-szatymazi-not-aki-megprobalta-megolni-a-testveret/"
-    },
-    {
-      "first_seen": "2026-12-16T10:02:23.805298Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi cukiság: megkezdődött annak a pingvinfiókának a beszoktatása a csapatba, akit a gondozók neveltek eddig a Szegedi Vadasparkban (videóval)",
-      "url": "https://szeged365.hu/2026/12/16/napi-cukisag-megkezdodott-annak-a-pingvinfiokanak-a-beszoktatasa-a-csapatba-akit-a-gondozok-neveltek-eddig-a-szegedi-vadasparkban-videoval/"
-    },
-    {
-      "first_seen": "2026-12-16T10:02:23.805298Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Karácsonykor sem maradnak segítség nélkül az ápolásra szorulók Szegeden, az ünnepek alatt is számíthatnak a családok a Care Point szakembereire",
-      "url": "https://szeged365.hu/2026/12/16/karacsonykor-sem-maradnak-segitseg-nelkul-az-apolasra-szorulok-szegeden-az-unnepek-alatt-is-szamithatnak-a-csaladok-a-care-point-szakembereire/"
-    },
-    {
-      "first_seen": "2026-12-16T10:02:23.805298Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Vajon mi történik a szegedi irodákban, amikor éppen nem a dolgozóké a terep? Meglestük a Proinvest csapatát!",
-      "url": "https://szeged365.hu/2026/12/16/vajon-mi-tortenik-a-szegedi-irodakban-amikor-eppen-nem-a-dolgozoke-a-terep-meglestuk-a-proinvest-csapatat/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:04:46.024295Z"
+  "updated_at": "2026-12-17T19:07:45.993974Z"
 }

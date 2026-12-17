@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-17T10:04:46.216371Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“A jó ügy mellé mindig szívesen áll az ember” – 200 adag pörkölttel lepi meg Rokszin Richárd és Kószó András a nehéz sorsú szegedieket",
+      "url": "https://szeged365.hu/2026/12/17/a-jo-ugy-melle-mindig-szivesen-all-az-ember-200-adag-porkolttel-lepi-meg-rokszin-richard-es-koszo-andras-a-nehez-sorsu-szegedieket/"
+    },
+    {
       "first_seen": "2026-12-17T07:03:58.553015Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Micsoda évet zárnak a szatymazi judósok! Húsz magyar bajnoki érem, nemzetközi sikerek és egy világbajnoki bronzérem is született 2026-ban",
       "url": "https://szeged365.hu/2026/12/15/micsoda-evet-zarnak-a-szatymazi-judosok-husz-magyar-bajnoki-erem-nemzetkozi-sikerek-es-egy-vilagbajnoki-bronzerem-is-szuletett-2026-ban/"
-    },
-    {
-      "first_seen": "2026-12-15T16:00:26.801906Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Kilencszer ütközött a rendőrautóknak az M5-ösön lopott autóval menekülő férfi, ítéletet hozott a Szegedi Járásbíróság (videóval)",
-      "url": "https://szeged365.hu/2026/12/15/kilencszer-utkozott-a-rendorautoknak-az-m5-oson-lopott-autoval-menekulo-ferfi-iteletet-hozott-a-szegedi-jarasbirosag/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:03:58.553015Z"
+  "updated_at": "2026-12-17T10:04:46.216371Z"
 }

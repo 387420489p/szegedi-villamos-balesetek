@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-18T07:07:46.050060Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-18T07:07:46.050060Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegedi bejgli a hősöknek: a Heim Pál és Bethesda Gyermekkórházakat lepte meg díjnyertes bejglivel a REÖK Kézműves Cukrászda",
+      "url": "https://szeged365.hu/2026/12/18/szegedi-bejgli-a-hosoknek-a-heim-pal-es-bethesda-gyermekkorhazakat-lepte-meg-dijnyertes-bejglivel-a-reok-kezmuves-cukraszda/"
+    },
+    {
+      "first_seen": "2026-12-18T07:07:46.050060Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: marad a kora tavaszias idő, ma este is fényfestés lesz a Dóm falán",
+      "url": "https://szeged365.hu/2026/12/18/napi-pakk-marad-a-kora-tavaszias-ido-ma-este-is-fenyfestes-lesz-a-dom-falan/"
+    },
+    {
+      "first_seen": "2026-12-18T07:07:46.050060Z",
+      "published_at": "2026-12-12T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Már több mint 101 ezer voks érkezett a 2026-os Legszegedibb Szegediek szavazására, alig 1 nap van hátra a nagy hajrából!",
+      "url": "https://szeged365.hu/2026/12/12/mar-tobb-mint-101-ezer-voks-erkezett-a-2026-os-legszegedibb-szegediek-szavazasara-alig-1-nap-van-hatra-a-nagy-hajrabol/"
+    },
+    {
       "first_seen": "2026-12-17T19:07:45.993974Z",
       "published_at": "2026-12-17T00:00:00",
       "reason": "prefiltered",
@@ -23,14 +55,6 @@
       "source_name": "Szeged365",
       "title": "Ha a BYD-hegy nem megy Szegedhez, majd a szegediek mennek a hegyhez.. vagy fordítva? Megkérdeztük a Kárász utca járókelőit! (videóval)",
       "url": "https://szeged365.hu/2026/12/17/ha-a-byd-hegy-nem-megy-szegedez-majd-a-szegediek-mennek-a-hegyhez-vagy-forditva-megkerdeztuk-a-karasz-utca-jarokeloit-videoval/"
-    },
-    {
-      "first_seen": "2026-12-17T16:04:46.024295Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
     },
     {
       "first_seen": "2026-12-17T16:04:46.024295Z",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Ingyenes koncertet ad a Megasztár győztese Szegeden, az utolsó adventi hétvégére is remek programokkal készül az ÁRKÁD Szeged! (videó)",
       "url": "https://szeged365.hu/2026/12/16/ingyenes-koncertet-ad-a-megasztar-gyoztese-szegeden-az-utolso-adventi-hetvegere-is-remek-programokkal-keszul-az-arkad-szeged-video/"
-    },
-    {
-      "first_seen": "2026-12-16T13:00:06.558698Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Két szegedi helyszín, tíz reformergép, kamerák nélkül: így vár a Zen Den az év végi feltöltődésre (videó)",
-      "url": "https://szeged365.hu/2026/12/16/ket-szegedi-helyszin-tiz-reformergep-kamerak-nelkul-igy-var-a-zen-den-az-ev-vegi-feltoltodesre-video/"
-    },
-    {
-      "first_seen": "2026-12-16T13:00:06.558698Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Együttműködési megállapodást kötött a Szegeden gyárat építő BYD és az Eötvös Loránd Tudományegyetem",
-      "url": "https://szeged365.hu/2026/12/16/egyuttmukodesi-megallapodast-kotott-a-szegeden-gyarat-epito-byd-es-az-eotvos-lorand-tudomanyegyetem/"
-    },
-    {
-      "first_seen": "2026-12-16T13:00:06.558698Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Tíz évre ítéltek egy szatymazi nőt, aki megpróbálta megölni a testvérét",
-      "url": "https://szeged365.hu/2026/12/16/tiz-evre-iteltek-egy-szatymazi-not-aki-megprobalta-megolni-a-testveret/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-17T19:07:45.993974Z"
+  "updated_at": "2026-12-18T07:07:46.050060Z"
 }

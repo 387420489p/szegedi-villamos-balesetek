@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-18T19:00:46.023083Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szeged365 Kikapcs: fényárban úszó Szili, adventi forgatag és fergeteges bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
+      "url": "https://szeged365.hu/2026/12/18/szeged365-kikapcs-fenyarban-uszo-szili-adventi-forgatag-es-fergeteges-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
+    },
+    {
+      "first_seen": "2026-12-18T19:00:46.023083Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-18T19:00:46.023083Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Jövőre újabb kilenc szegedi iskolában vezetik be a szabadszedéses menzát",
+      "url": "https://szeged365.hu/2026/12/18/jovore-ujabb-kilenc-szegedi-iskolaban-vezetik-be-a-szabadszedeses-menzat/"
+    },
+    {
+      "first_seen": "2026-12-18T19:00:46.023083Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Helyben hagyták a Szegedi Törvényszék ítéletét: jogerősen felmentették a kényszervallatás vádja alól a Till Tamás ügyében nyomozó rendőröket",
+      "url": "https://szeged365.hu/2026/12/18/helyben-hagytak-a-szegedi-torvenyszek-iteletet-jogerosen-felmentettek-a-kenyszervallatas-vadja-alol-a-till-tamas-ugyeben-nyomozo-rendoroket/"
+    },
+    {
+      "first_seen": "2026-12-18T19:00:46.023083Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ilyen nincs: egy rollerest is elütöttek Szegeden!",
+      "url": "https://szeged365.hu/2026/12/18/ilyen-nincs-egy-rollerest-is-elutottek-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-18T19:00:46.023083Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Enyhe, kora tavaszias idővel lep meg bennünket a szombat Szegeden",
+      "url": "https://szeged365.hu/2026/12/18/enyhe-kora-tavaszias-idovel-lep-meg-bennunket-a-szombat-szegeden/"
+    },
+    {
       "first_seen": "2026-12-18T16:05:25.191091Z",
       "published_at": "2026-12-18T00:00:00",
       "reason": "prefiltered",
@@ -109,14 +157,6 @@
       "published_at": "2026-12-18T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
-      "title": "Szeged365 Kikapcs: fényárban úszó Szili, adventi forgatag és fergeteges bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
-      "url": "https://szeged365.hu/2026/12/18/szeged365-kikapcs-fenyarban-uszo-szili-adventi-forgatag-es-fergeteges-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
-    },
-    {
-      "first_seen": "2026-12-18T13:06:45.983963Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
       "title": "Mesi 44! Születésnapi villámakcióval és különleges ajándékkal várja a szegedieket Mesi Virágoskertje!",
       "url": "https://szeged365.hu/2026/12/18/mesi-44-szuletesnapi-villamakcioval-es-kulonleges-ajandekkal-varja-a-szegedieket-mesi-viragoskertje/"
     },
@@ -167,14 +207,6 @@
       "source_name": "Szeged365",
       "title": "Két szegedi gokartos is dobogóra állhatott a Magyar Nemzeti Autósport Szövetség gáláján, jövőre már négy versenyzővel erősít a Vital ISE",
       "url": "https://szeged365.hu/2026/12/18/ket-szegedi-gokartos-is-dobogora-allhatott-a-magyar-nemzeti-autosport-szovetseg-galajan-jovore-mar-negy-versenyzovel-erosit-a-vital-ise/"
-    },
-    {
-      "first_seen": "2026-12-18T07:07:46.050060Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
     },
     {
       "first_seen": "2026-12-18T07:07:46.050060Z",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Karácsonyi közlekedés: hamarosan ünnepek alatti menetrendre áll át az SZKT, jönnek a „K” jelzésű járatok és a leállások",
       "url": "https://szeged365.hu/2026/12/17/karacsonyi-kozlekedes-hamarosan-unnepek-alatti-menetrendre-all-at-az-szkt-jonnek-a-k-jelzesu-jaratok-es-a-leallasok/"
-    },
-    {
-      "first_seen": "2026-12-17T13:03:46.046080Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Annyira összebarátkoztak a szegedi rehabilitációs központban a páciensek, hogy már együtt szeretnének visszatérni, Détári Vilmosék pedig egy újabb kedvezményen gondolkodnak (videó)",
-      "url": "https://szeged365.hu/2026/12/17/annyira-osszebaratkoztak-a-szegedi-rehabilitacios-kozpontban-a-paciensek-hogy-mar-egyutt-szeretnenek-visszaterni-detari-vilmosek-pedig-egy-ujabb-kedvezmenyen-gondolkodnak-video/"
-    },
-    {
-      "first_seen": "2026-12-17T13:03:46.046080Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "ai_rejected",
-      "source_name": "Szeged365",
-      "title": "E-kerozin és e-benzin? Naná! Szén-dioxidból üzemanyagot gyártó rendszert fejlesztenek az SZTE kutatói",
-      "url": "https://szeged365.hu/2026/12/17/e-kerozin-es-e-benzin-nana-szen-dioxidbol-uzemanyagot-gyarto-rendszert-fejlesztenek-az-szte-kutatoi/"
-    },
-    {
-      "first_seen": "2026-12-17T07:03:58.553015Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szerelmi háromszög mutatja meg, hogyan lehet két embert is szeretni – Novák Eszter állítja színpadra a Viktória nagyoperettet Szegeden",
-      "url": "https://szeged365.hu/2026/12/17/szerelmi-haromszog-mutatja-meg-hogyan-lehet-ket-embert-is-szeretni-novak-eszter-allitja-szinpadra-a-viktoria-nagyoperettet-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-17T07:03:58.553015Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Új kártevőt azonosítottak a kínai pisztácián a szegedi Füvészkertben: szinte biztos, hogy import szaporítóanyaggal került be",
-      "url": "https://szeged365.hu/2026/12/17/uj-kartevot-azonositottak-a-kinai-pisztacian-a-szegedi-fuveszkertben-szinte-biztos-hogy-import-szaporitoanyaggal-kerult-be/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:05:25.191091Z"
+  "updated_at": "2026-12-18T19:00:46.023083Z"
 }

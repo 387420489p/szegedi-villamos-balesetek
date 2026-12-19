@@ -1,20 +1,36 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T07:01:45.988068Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-19T07:01:45.988068Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Egy kezelés után már látványos eredmény várható? A szegedi Lézergyógyászat doktornőjével újabb sztereotípiáról beszélgettünk a Sztereotípia Killers negyedik részében (videó)",
+      "url": "https://szeged365.hu/2026/12/17/egy-kezeles-utan-mar-latvanyos-eredmeny-varhato-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-sztereotipiarol-beszelgettunk-a-sztereotipia-killers-negyedik-reszeben-video/"
+    },
+    {
+      "first_seen": "2026-12-19T07:01:45.988068Z",
+      "published_at": "2026-12-19T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: kora tavaszias időt, 12 fokot hoz a szombat Szegedre, visszatér Fény Szili a városunkba",
+      "url": "https://szeged365.hu/2026/12/19/napi-pakk-kora-tavaszias-idot-12-fokot-hoz-a-szombat-szegedre-es-visszater-feny-szili-is-a-varosunkba/"
+    },
+    {
       "first_seen": "2026-12-18T19:00:46.023083Z",
       "published_at": "2026-12-18T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
       "title": "Szeged365 Kikapcs: fényárban úszó Szili, adventi forgatag és fergeteges bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
       "url": "https://szeged365.hu/2026/12/18/szeged365-kikapcs-fenyarban-uszo-szili-adventi-forgatag-es-fergeteges-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
-    },
-    {
-      "first_seen": "2026-12-18T19:00:46.023083Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
     },
     {
       "first_seen": "2026-12-18T19:00:46.023083Z",
@@ -162,14 +178,6 @@
     },
     {
       "first_seen": "2026-12-18T10:06:45.976318Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egy kezelés után már látványos eredmény várható? A szegedi Lézergyógyászat doktornőjével újabb sztereotípiáról beszélgettünk a Sztereotípia Killers negyedik részében (videó)",
-      "url": "https://szeged365.hu/2026/12/17/egy-kezeles-utan-mar-latvanyos-eredmeny-varhato-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-sztereotipiarol-beszelgettunk-a-sztereotipia-killers-negyedik-reszeben-video/"
-    },
-    {
-      "first_seen": "2026-12-18T10:06:45.976318Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "„Minden napunk a túlélésről szól” – súlyos helyzettel néz szembe az ünnepek előtt a szegedi Turcsik család, biztonságos otthont keresnek (videó)",
       "url": "https://szeged365.hu/2026/12/17/minden-napunk-a-tulelesrol-szol-sulyos-helyzettel-nez-szembe-az-unnepek-elott-a-szegedi-turcsik-csalad-biztonsagos-otthont-keresnek-video/"
-    },
-    {
-      "first_seen": "2026-12-17T13:03:46.046080Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Karácsonyi közlekedés: hamarosan ünnepek alatti menetrendre áll át az SZKT, jönnek a „K” jelzésű járatok és a leállások",
-      "url": "https://szeged365.hu/2026/12/17/karacsonyi-kozlekedes-hamarosan-unnepek-alatti-menetrendre-all-at-az-szkt-jonnek-a-k-jelzesu-jaratok-es-a-leallasok/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-18T19:00:46.023083Z"
+  "updated_at": "2026-12-19T07:01:45.988068Z"
 }

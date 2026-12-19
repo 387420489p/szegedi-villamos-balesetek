@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T19:04:46.019190Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Súlyos baleset történt a szegedi Huszár Mátyás rakparton: rendőrök, mentő a helyszínen (fotók+videó)",
+      "url": "https://szeged365.hu/2026/12/18/sulyos-baleset-tortent-a-szegedi-huszar-matyas-rakparton-rendorok-mento-a-helyszinen/"
+    },
+    {
+      "first_seen": "2026-12-19T19:04:46.019190Z",
+      "published_at": "2026-12-19T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Felhős időt hoz a vasárnap Szegedre, és záporok is előfordulhatnak",
+      "url": "https://szeged365.hu/2026/12/19/felhos-idot-hoz-a-vasarnap-szegedre-es-zaporok-is-elofordulhatnak/"
+    },
+    {
       "first_seen": "2026-12-19T16:03:45.993500Z",
       "published_at": "2026-12-19T00:00:00",
       "reason": "prefiltered",
@@ -87,14 +103,6 @@
       "source_name": "Szeged365",
       "title": "Enyhe, kora tavaszias idővel lep meg bennünket a szombat Szegeden",
       "url": "https://szeged365.hu/2026/12/18/enyhe-kora-tavaszias-idovel-lep-meg-bennunket-a-szombat-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-18T16:05:25.191091Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Súlyos baleset történt a szegedi Huszár Mátyás rakparton: rendőrök, mentő a helyszínen",
-      "url": "https://szeged365.hu/2026/12/18/sulyos-baleset-tortent-a-szegedi-huszar-matyas-rakparton-rendorok-mento-a-helyszinen/"
     },
     {
       "first_seen": "2026-12-18T16:05:25.191091Z",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szegedi kutatók szerint a Covid-intézkedések után egyes fertőzések esetszáma megnőtt, mások szezonja pedig eltolódott",
       "url": "https://szeged365.hu/2026/12/17/szegedi-kutatok-szerint-a-covid-intezkedesek-utan-egyes-fertozesek-esetszama-megnott-masok-szezonja-pedig-eltolodott/"
-    },
-    {
-      "first_seen": "2026-12-17T16:04:46.024295Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Zöldövezeti nyugalom, belvárosi kényelem: szupermodern társasház épül a szegedi Sándor utcában! (videó)",
-      "url": "https://szeged365.hu/2026/12/17/zoldovezeti-nyugalom-belvarosi-kenyelem-szupermodern-tarsashaz-epul-a-szegedi-sandor-utcaban-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:03:45.993500Z"
+  "updated_at": "2026-12-19T19:04:46.019190Z"
 }

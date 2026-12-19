@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T13:05:45.982872Z",
+      "published_at": "2026-12-19T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Karácsonykor ritkul a vonatközlekedés Szegedre és Szegedről, több InterCity is kimarad szenteste",
+      "url": "https://szeged365.hu/2026/12/19/karacsonykor-ritkul-a-vonatkozlekedes-szegedre-es-szegedrol-tobb-intercity-is-kimarad-szenteste/"
+    },
+    {
       "first_seen": "2026-12-19T10:09:45.982999Z",
       "published_at": "2026-12-19T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Háromszázötven nehéz sorsú gyermeket láttak vendégül a Városházán Szegeden",
       "url": "https://szeged365.hu/2026/12/16/haromszaz-nehez-sorsu-gyermeket-lattak-vendegul-a-varoshazan/"
-    },
-    {
-      "first_seen": "2026-12-17T13:03:46.046080Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Akire büszkék lehetünk: Dr. Horváth Andrea kapta idén a Móra Ferenc Múzeum Törömörkény-díját",
-      "url": "https://szeged365.hu/2026/12/17/akire-buszkek-lehetunk-dr-horvath-andrea-kapta-iden-a-mora-ferenc-muzeum-toromorkeny-dijat/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T10:09:45.982999Z"
+  "updated_at": "2026-12-19T13:05:45.982872Z"
 }

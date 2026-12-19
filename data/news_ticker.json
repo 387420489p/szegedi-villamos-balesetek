@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T16:03:45.993500Z",
+      "published_at": "2026-12-19T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegedi büszkeségek: rangos szakmai elismerést kapott a szegedi Radnóti Gimnázium három pedagógusa",
+      "url": "https://szeged365.hu/2026/12/19/szegedi-buszkesegek-rangos-szakmai-elismerest-kapott-a-szegedi-radnoti-gimnazium-harom-pedagogusa/"
+    },
+    {
       "first_seen": "2026-12-19T13:05:45.982872Z",
       "published_at": "2026-12-19T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Zöldövezeti nyugalom, belvárosi kényelem: szupermodern társasház épül a szegedi Sándor utcában! (videó)",
       "url": "https://szeged365.hu/2026/12/17/zoldovezeti-nyugalom-belvarosi-kenyelem-szupermodern-tarsashaz-epul-a-szegedi-sandor-utcaban-video/"
-    },
-    {
-      "first_seen": "2026-12-17T16:04:46.024295Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Háromszázötven nehéz sorsú gyermeket láttak vendégül a Városházán Szegeden",
-      "url": "https://szeged365.hu/2026/12/16/haromszaz-nehez-sorsu-gyermeket-lattak-vendegul-a-varoshazan/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:05:45.982872Z"
+  "updated_at": "2026-12-19T16:03:45.993500Z"
 }

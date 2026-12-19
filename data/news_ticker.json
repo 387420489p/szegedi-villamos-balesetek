@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T10:09:45.982999Z",
+      "published_at": "2026-12-19T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Újra nekifut Szeged a helyi autóbusz-közlekedés megpályáztatásának",
+      "url": "https://szeged365.hu/2026/12/19/ujra-nekifut-szeged-a-helyi-autobusz-kozlekedes-megpalyaztatasanak/"
+    },
+    {
       "first_seen": "2026-12-19T07:01:45.988068Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Akire büszkék lehetünk: Dr. Horváth Andrea kapta idén a Móra Ferenc Múzeum Törömörkény-díját",
       "url": "https://szeged365.hu/2026/12/17/akire-buszkek-lehetunk-dr-horvath-andrea-kapta-iden-a-mora-ferenc-muzeum-toromorkeny-dijat/"
-    },
-    {
-      "first_seen": "2026-12-17T13:03:46.046080Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Minden napunk a túlélésről szól” – súlyos helyzettel néz szembe az ünnepek előtt a szegedi Turcsik család, biztonságos otthont keresnek (videó)",
-      "url": "https://szeged365.hu/2026/12/17/minden-napunk-a-tulelesrol-szol-sulyos-helyzettel-nez-szembe-az-unnepek-elott-a-szegedi-turcsik-csalad-biztonsagos-otthont-keresnek-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T07:01:45.988068Z"
+  "updated_at": "2026-12-19T10:09:45.982999Z"
 }

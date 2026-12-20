@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-20T13:03:45.913624Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegeden kezdte a szolgálatot, négy évtized után ünnepélyes fogadtatásban köszöntek el a kiskunfélegyházi baleseti helyszínelőtől (videó)",
+      "url": "https://szeged365.hu/2026/12/20/szegeden-kezdte-a-szolgalatot-negy-evtized-utan-unnepelyes-fogadtatasban-koszontek-el-a-kiskunfelegyhazi-baleseti-helyszinelotol-video/"
+    },
+    {
+      "first_seen": "2026-12-20T13:03:45.913624Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "570 tonna reaktor haladt át Szegeden a Tiszán: Mohácson hónapokat vártak, Bodrogkisfaludig még közel 300 kilométer az út (galéria)",
+      "url": "https://szeged365.hu/2026/12/20/570-tonna-reaktor-haladt-at-szegeden-a-tiszan-mohacson-honapokat-vartak-bodrogkisfaludig-meg-kozel-300-kilometer-az-ut-galeria/"
+    },
+    {
+      "first_seen": "2026-12-20T13:03:45.913624Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Még a szalmalabirintus is megtelt: az eső ellenére rengetegen voltak kíváncsiak a Szeged Advent utolsó Diótörő-fényfestésére (galéria)",
+      "url": "https://szeged365.hu/2026/12/20/meg-a-szalmalabirintus-is-megtelt-az-eso-ellenere-rengetegen-voltak-kivancsiak-a-szeged-advent-utolso-diotoro-fenyfestesere-galeria/"
+    },
+    {
       "first_seen": "2026-12-20T10:04:46.053847Z",
       "published_at": "2026-12-20T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Felhőátvonulásokkal tarkított, télies időnk lesz pénteken Szegeden",
       "url": "https://szeged365.hu/2026/12/17/felhoatvonulasokkal-tarkitott-telies-idonk-lesz-penteken-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-17T19:07:45.993974Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Új elektromos autós rekordot állított fel a Szegeden gyárat építő BYD Denza márkája a Nürburgringen (galéria és videó)",
-      "url": "https://szeged365.hu/2026/12/17/uj-elektromos-autos-rekordot-allitott-fel-a-szegeden-gyarat-epito-byd-denza-markaja-a-nurburgringen-galeria-es-video/"
-    },
-    {
-      "first_seen": "2026-12-17T19:07:45.993974Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ha a BYD-hegy nem megy Szegedhez, majd a szegediek mennek a hegyhez.. vagy fordítva? Megkérdeztük a Kárász utca járókelőit! (videóval)",
-      "url": "https://szeged365.hu/2026/12/17/ha-a-byd-hegy-nem-megy-szegedez-majd-a-szegediek-mennek-a-hegyhez-vagy-forditva-megkerdeztuk-a-karasz-utca-jarokeloit-videoval/"
-    },
-    {
-      "first_seen": "2026-12-17T16:04:46.024295Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: enyhe, napsütéses időt hoz a csütörtök, folytatódik a Szeged Advent és az egyenruhások karácsonyi véradó akciója",
-      "url": "https://szeged365.hu/2026/12/17/napi-pakk-enyhe-napsuteses-idot-hoz-a-csutortok-folytatodik-a-szeged-advent-es-az-egyenruhasok-karacsonyi-verado-akcioja/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:04:46.053847Z"
+  "updated_at": "2026-12-20T13:03:45.913624Z"
 }

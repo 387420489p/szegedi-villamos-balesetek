@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-20T19:06:45.947835Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Tavaszias idővel indítjuk a hetet Szegeden, de egy kis eső előfordulhat",
+      "url": "https://szeged365.hu/2026/12/20/tavaszias-idovel-inditjuk-a-hetet-szegeden-de-egy-kis-eso-elofordulhat/"
+    },
+    {
+      "first_seen": "2026-12-20T19:06:45.947835Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "#KÖZÉLET",
+      "url": "https://szeged365.hu/kozelet/"
+    },
+    {
+      "first_seen": "2026-12-20T19:06:45.947835Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "#KIKAPCS",
+      "url": "https://szeged365.hu/kikapcs/"
+    },
+    {
+      "first_seen": "2026-12-20T19:06:45.947835Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "#SPORT",
+      "url": "https://szeged365.hu/sport/"
+    },
+    {
+      "first_seen": "2026-12-20T19:06:45.947835Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "#MINDENMÁS",
+      "url": "https://szeged365.hu/mindenmas/"
+    },
+    {
+      "first_seen": "2026-12-20T19:06:45.947835Z",
+      "published_at": "2026-12-13T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "#BLOG",
+      "url": "https://szeged365.hu/blog/"
+    },
+    {
       "first_seen": "2026-12-20T16:09:15.085160Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -271,56 +319,8 @@
       "source_name": "Szeged365",
       "title": "Mesi 44! Születésnapi villámakcióval és különleges ajándékkal várja a szegedieket Mesi Virágoskertje!",
       "url": "https://szeged365.hu/2026/12/18/mesi-44-szuletesnapi-villamakcioval-es-kulonleges-ajandekkal-varja-a-szegedieket-mesi-viragoskertje/"
-    },
-    {
-      "first_seen": "2026-12-18T10:06:45.976318Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Csak az idősebbeknek való a lézeres bőrfiatalítás? A szegedi Lézergyógyászat doktornőjével újabb tévhitről beszélgettünk a Sztereotípia Killers harmadik részében (videó)",
-      "url": "https://szeged365.hu/2026/12/15/csak-az-idosebbeknek-valo-a-lezeres-borfiatalitas-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-tevhitrol-beszelgettunk-a-sztereotipia-killers-harmadik-reszeben-video/"
-    },
-    {
-      "first_seen": "2026-12-18T10:06:45.976318Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“A jó ügy mellé mindig szívesen áll az ember” – 200 adag pörkölttel lepi meg Rokszin Richárd és Kószó András a nehéz sorsú szegedieket",
-      "url": "https://szeged365.hu/2026/12/17/a-jo-ugy-melle-mindig-szivesen-all-az-ember-200-adag-porkolttel-lepi-meg-rokszin-richard-es-koszo-andras-a-nehez-sorsu-szegedieket/"
-    },
-    {
-      "first_seen": "2026-12-18T10:06:45.976318Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Nem az számít, mi van a karácsonyfa alatt, hanem az, hogy kik állnak körülötte! Idén ajándékozzatok valamit, amivel a szeretteitek egészségéért is tehettek (videó)",
-      "url": "https://szeged365.hu/2026/12/18/nem-az-szamit-mi-van-a-karacsonyfa-alatt-hanem-az-hogy-kik-allnak-korulotte-iden-ajandekozzatok-valamit-amivel-a-szeretteitek-egeszsegeert-is-tehettek-video/"
-    },
-    {
-      "first_seen": "2026-12-18T10:06:45.976318Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Közel 5 milliárd forintos kollégiumfelújítási program indulhat Szegeden",
-      "url": "https://szeged365.hu/2026/12/18/kozel-5-milliard-forintos-kollegiumfelujitasi-program-indulhat-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-18T10:06:45.976318Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Két szegedi gokartos is dobogóra állhatott a Magyar Nemzeti Autósport Szövetség gáláján, jövőre már négy versenyzővel erősít a Vital ISE",
-      "url": "https://szeged365.hu/2026/12/18/ket-szegedi-gokartos-is-dobogora-allhatott-a-magyar-nemzeti-autosport-szovetseg-galajan-jovore-mar-negy-versenyzovel-erosit-a-vital-ise/"
-    },
-    {
-      "first_seen": "2026-12-18T07:07:46.050060Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegedi bejgli a hősöknek: a Heim Pál és Bethesda Gyermekkórházakat lepte meg díjnyertes bejglivel a REÖK Kézműves Cukrászda",
-      "url": "https://szeged365.hu/2026/12/18/szegedi-bejgli-a-hosoknek-a-heim-pal-es-bethesda-gyermekkorhazakat-lepte-meg-dijnyertes-bejglivel-a-reok-kezmuves-cukraszda/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:09:15.085160Z"
+  "updated_at": "2026-12-20T19:06:45.947835Z"
 }

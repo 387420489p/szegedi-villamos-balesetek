@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-20T07:09:45.985717Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: felhős időt hoz Szegedre az advent negyedik vasárnapja, a Dóm téren két koncert után felgyullad a negyedik gyertya",
+      "url": "https://szeged365.hu/2026/12/20/napi-pakk-felhos-idot-hoz-szegedre-az-advent-negyedik-vasarnapja-a-dom-teren-ket-koncert-utan-felgyullad-a-negyedik-gyertya/"
+    },
+    {
       "first_seen": "2026-12-19T19:04:46.019190Z",
       "published_at": "2026-12-18T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Gondoltatok már bele, mennyi időnk megy el egyetlen héten Szegeden bevásárlással, közlekedéssel és parkolóhely-kereséssel? Mutatjuk, hogyan nyerhetnénk vissza ebből akár több órát is!",
       "url": "https://szeged365.hu/2026/12/17/gondoltatok-mar-bele-mennyi-idonk-megy-el-egyetlen-heten-szegeden-bevasarlassal-kozlekedessel-es-parkolohely-keresessel-mutatjuk-hogyan-nyerhetnenk-vissza-ebbol-akar-tobb-orat-is/"
-    },
-    {
-      "first_seen": "2026-12-17T16:04:46.024295Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegedi kutatók szerint a Covid-intézkedések után egyes fertőzések esetszáma megnőtt, mások szezonja pedig eltolódott",
-      "url": "https://szeged365.hu/2026/12/17/szegedi-kutatok-szerint-a-covid-intezkedesek-utan-egyes-fertozesek-esetszama-megnott-masok-szezonja-pedig-eltolodott/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:04:46.019190Z"
+  "updated_at": "2026-12-20T07:09:45.985717Z"
 }

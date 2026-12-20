@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-20T16:09:15.085160Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-20T16:09:15.085160Z",
+      "published_at": "2026-12-19T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: kora tavaszias időt, 12 fokot hoz a szombat Szegedre, visszatér Fény Szili a városunkba",
+      "url": "https://szeged365.hu/2026/12/19/napi-pakk-kora-tavaszias-idot-12-fokot-hoz-a-szombat-szegedre-es-visszater-feny-szili-is-a-varosunkba/"
+    },
+    {
+      "first_seen": "2026-12-20T16:09:15.085160Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Megérkezett Szeged legőrültebb karácsonyi slágere: Kijött a Gyagyás karácsony!",
+      "url": "https://szeged365.hu/2026/12/20/megerkezett-szeged-legorultebb-karacsonyi-slagere-kijott-a-gyagyas-karacsony/"
+    },
+    {
+      "first_seen": "2026-12-20T16:09:15.085160Z",
+      "published_at": "2026-12-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Fennakadás történt Szeged és Hódmezővásárhely között: késések várhatók a személyvonatokon és a tram-traineken (frissítve)",
+      "url": "https://szeged365.hu/2026/12/20/fennakadas-tortent-szeged-es-hodmezovasarhely-kozott-kesesek-varhatok-a-szemelyvonatokon-es-a-tram-traineken/"
+    },
+    {
       "first_seen": "2026-12-20T13:03:45.913624Z",
       "published_at": "2026-12-20T00:00:00",
       "reason": "prefiltered",
@@ -90,27 +122,11 @@
     },
     {
       "first_seen": "2026-12-19T07:01:45.988068Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-19T07:01:45.988068Z",
       "published_at": "2026-12-17T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
       "title": "Egy kezelés után már látványos eredmény várható? A szegedi Lézergyógyászat doktornőjével újabb sztereotípiáról beszélgettünk a Sztereotípia Killers negyedik részében (videó)",
       "url": "https://szeged365.hu/2026/12/17/egy-kezeles-utan-mar-latvanyos-eredmeny-varhato-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-sztereotipiarol-beszelgettunk-a-sztereotipia-killers-negyedik-reszeben-video/"
-    },
-    {
-      "first_seen": "2026-12-19T07:01:45.988068Z",
-      "published_at": "2026-12-19T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: kora tavaszias időt, 12 fokot hoz a szombat Szegedre, visszatér Fény Szili a városunkba",
-      "url": "https://szeged365.hu/2026/12/19/napi-pakk-kora-tavaszias-idot-12-fokot-hoz-a-szombat-szegedre-es-visszater-feny-szili-is-a-varosunkba/"
     },
     {
       "first_seen": "2026-12-18T19:00:46.023083Z",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szegedi bejgli a hősöknek: a Heim Pál és Bethesda Gyermekkórházakat lepte meg díjnyertes bejglivel a REÖK Kézműves Cukrászda",
       "url": "https://szeged365.hu/2026/12/18/szegedi-bejgli-a-hosoknek-a-heim-pal-es-bethesda-gyermekkorhazakat-lepte-meg-dijnyertes-bejglivel-a-reok-kezmuves-cukraszda/"
-    },
-    {
-      "first_seen": "2026-12-18T07:07:46.050060Z",
-      "published_at": "2026-12-12T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Már több mint 101 ezer voks érkezett a 2026-os Legszegedibb Szegediek szavazására, alig 1 nap van hátra a nagy hajrából!",
-      "url": "https://szeged365.hu/2026/12/12/mar-tobb-mint-101-ezer-voks-erkezett-a-2026-os-legszegedibb-szegediek-szavazasara-alig-1-nap-van-hatra-a-nagy-hajrabol/"
-    },
-    {
-      "first_seen": "2026-12-17T19:07:45.993974Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Felhőátvonulásokkal tarkított, télies időnk lesz pénteken Szegeden",
-      "url": "https://szeged365.hu/2026/12/17/felhoatvonulasokkal-tarkitott-telies-idonk-lesz-penteken-szegeden/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:03:45.913624Z"
+  "updated_at": "2026-12-20T16:09:15.085160Z"
 }

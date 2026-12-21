@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-21T10:08:46.010573Z",
+      "published_at": "2026-12-21T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Mentés közben kapott stroke-ot Nagy Csaba, aki 21 éven át másokon segített, most Szegeden kapott segítséget a felépüléshez (videó)",
+      "url": "https://szeged365.hu/2026/12/21/mentes-kozben-kapott-stroke-ot-nagy-csaba-aki-21-even-at-masokon-segitett-most-szegeden-kapott-segitseget-a-felepuleshez-video/"
+    },
+    {
+      "first_seen": "2026-12-21T10:08:46.010573Z",
+      "published_at": "2026-12-21T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Nagy tervekkel vág neki az új évnek Szeged egyik belvárosi étterme, december végén pedig olyan újdonságokról is lerántják a leplet, amelyek már a tavaszi hónapokat is érintik (videó)",
+      "url": "https://szeged365.hu/2026/12/21/nagy-tervekkel-vag-neki-az-uj-evnek-szeged-egyik-belvarosi-etterme-december-vegen-pedig-olyan-ujdonsagokrol-is-lerantjak-a-leplet-amelyek-mar-a-tavaszi-honapokat-is-erintik-video/"
+    },
+    {
+      "first_seen": "2026-12-21T10:08:46.010573Z",
+      "published_at": "2026-12-21T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Két éven át zaklatta szegedi ismerősét egy nő az interneten, most vádat emeltek ellene",
+      "url": "https://szeged365.hu/2026/12/21/ket-even-at-zaklatta-szegedi-ismeroset-egy-no-az-interneten-most-vadat-emeltek-ellene/"
+    },
+    {
       "first_seen": "2026-12-21T07:08:45.990175Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Új szemüveget a fa alá? Karácsonyi kirakat és akciós keretek várnak a szegedi Erényi Optikában (videó és galéria)",
       "url": "https://szeged365.hu/2026/12/18/uj-szemuveget-a-fa-ala-karacsonyi-kirakat-es-akcios-keretek-varnak-a-szegedi-erenyi-optikaban-video-es-galeria/"
-    },
-    {
-      "first_seen": "2026-12-18T13:06:45.983963Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: marad a kora tavaszias idő, ma este is fényfestés lesz a Dóm falán",
-      "url": "https://szeged365.hu/2026/12/18/napi-pakk-marad-a-kora-tavaszias-ido-ma-este-is-fenyfestes-lesz-a-dom-falan/"
-    },
-    {
-      "first_seen": "2026-12-18T13:06:45.983963Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegedre jön a család karácsonyra? A Janker üzleteiben mindent megtalálsz az ünnepi asztalra",
-      "url": "https://szeged365.hu/2026/12/18/szegedre-jon-a-csalad-karacsonyra-a-janker-uzleteiben-mindent-megtalalsz-az-unnepi-asztalra/"
-    },
-    {
-      "first_seen": "2026-12-18T13:06:45.983963Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Felvételi nélkül is nyitva az egyetem kapuja: részismereti képzések az SZTE-n",
-      "url": "https://szeged365.hu/2026/12/18/felveteli-nelkul-is-nyitva-az-egyetem-kapuja-reszismereti-kepzesek-az-szte-n/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:08:45.990175Z"
+  "updated_at": "2026-12-21T10:08:46.010573Z"
 }

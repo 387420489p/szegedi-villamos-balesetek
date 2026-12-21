@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-21T16:08:45.905189Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-21T16:08:45.905189Z",
+      "published_at": "2026-12-21T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: tavaszias, esős idővel indítjuk a hetet Szegeden, és ma is utazhatunk Fény Szilivel",
+      "url": "https://szeged365.hu/2026/12/21/napi-pakk-tavaszias-esos-idovel-inditjuk-a-hetet-szegeden-es-ma-is-utazhatunk-feny-szilivel/"
+    },
+    {
       "first_seen": "2026-12-21T13:09:45.921483Z",
       "published_at": "2026-12-21T00:00:00",
       "reason": "prefiltered",
@@ -74,14 +90,6 @@
     },
     {
       "first_seen": "2026-12-21T07:08:45.990175Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-21T07:08:45.990175Z",
       "published_at": "2026-12-21T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
@@ -95,14 +103,6 @@
       "source_name": "Szeged365",
       "title": "Gigantikus gratuláció: 0:2-ről fordítva nyert aranyat a szegedi Takács Benedek, edzőjével, Kohlrusz Balázzsal együtt rangos elismerést is kapott!",
       "url": "https://szeged365.hu/2026/12/21/gigantikus-gratulacio-02-rol-forditva-nyert-aranyat-a-szegedi-takacs-benedek-edzojevel-kohlrusz-balazzsal-egyutt-rangos-elismerest-is-kapott/"
-    },
-    {
-      "first_seen": "2026-12-21T07:08:45.990175Z",
-      "published_at": "2026-12-21T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: tavaszias, esős idővel indítjuk a hetet Szegeden, és ma is utazhatunk Fény Szilivel",
-      "url": "https://szeged365.hu/2026/12/21/napi-pakk-tavaszias-esos-idovel-inditjuk-a-hetet-szegeden-es-ma-is-utazhatunk-feny-szilivel/"
     },
     {
       "first_seen": "2026-12-21T07:08:45.990175Z",
@@ -322,5 +322,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-21T13:09:45.921483Z"
+  "updated_at": "2026-12-21T16:08:45.905189Z"
 }

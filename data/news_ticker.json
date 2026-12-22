@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-22T10:00:45.940104Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Sötétben, színes bójákkal, hangulatvilágítással csobbantak a 4 fokos vízben a szegedi Jégmadarak",
+      "url": "https://szeged365.hu/2026/12/22/sotetben-szines-bojakkal-hangulatvilagitassal-csobbantak-a-4-fokos-vizben-a-szegedi-jegmadarak/"
+    },
+    {
+      "first_seen": "2026-12-22T10:00:45.940104Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szalagkorlátnak csapódott egy autó Szegednél, a tűzoltókat is riasztották a balesethez",
+      "url": "https://szeged365.hu/2026/12/22/szalagkorlatnak-csapodott-egy-auto-szegednel-a-tuzoltokat-is-riasztottak-a-balesethez/"
+    },
+    {
+      "first_seen": "2026-12-22T10:00:45.940104Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hadházy Ákos a Szeged-Kiskunfélegyháza vasúti szakasz újjáépítéséről: “Vitézy Dávidnak sikerült rögtön az új kormány első nagy vasúti tenderét masszívan elmutyiznia” – Magyar Péteren keresztül válaszolt a miniszter a vádakra",
+      "url": "https://szeged365.hu/2026/12/22/hadhazy-akos-a-szeged-kiskunfelegyhaza-vasuti-szakasz-ujjaepiteserol-vitezy-davidnak-sikerult-rogton-az-uj-kormany-elso-nagy-vasuti-tenderet-masszivan-elmutyiznia-magyar-peteren-keresztul-valas/"
+    },
+    {
       "first_seen": "2026-12-22T07:03:45.979426Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szegedi büszkeségek: rangos szakmai elismerést kapott a szegedi Radnóti Gimnázium három pedagógusa",
       "url": "https://szeged365.hu/2026/12/19/szegedi-buszkesegek-rangos-szakmai-elismerest-kapott-a-szegedi-radnoti-gimnazium-harom-pedagogusa/"
-    },
-    {
-      "first_seen": "2026-12-19T13:05:45.982872Z",
-      "published_at": "2026-12-19T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Karácsonykor ritkul a vonatközlekedés Szegedre és Szegedről, több InterCity is kimarad szenteste",
-      "url": "https://szeged365.hu/2026/12/19/karacsonykor-ritkul-a-vonatkozlekedes-szegedre-es-szegedrol-tobb-intercity-is-kimarad-szenteste/"
-    },
-    {
-      "first_seen": "2026-12-19T10:09:45.982999Z",
-      "published_at": "2026-12-19T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Újra nekifut Szeged a helyi autóbusz-közlekedés megpályáztatásának",
-      "url": "https://szeged365.hu/2026/12/19/ujra-nekifut-szeged-a-helyi-autobusz-kozlekedes-megpalyaztatasanak/"
-    },
-    {
-      "first_seen": "2026-12-19T07:01:45.988068Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egy kezelés után már látványos eredmény várható? A szegedi Lézergyógyászat doktornőjével újabb sztereotípiáról beszélgettünk a Sztereotípia Killers negyedik részében (videó)",
-      "url": "https://szeged365.hu/2026/12/17/egy-kezeles-utan-mar-latvanyos-eredmeny-varhato-a-szegedi-lezergyogyaszat-doktornojevel-ujabb-sztereotipiarol-beszelgettunk-a-sztereotipia-killers-negyedik-reszeben-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-22T07:03:45.979426Z"
+  "updated_at": "2026-12-22T10:00:45.940104Z"
 }

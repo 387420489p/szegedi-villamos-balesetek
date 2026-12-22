@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-22T16:03:45.140326Z",
+      "published_at": "2026-12-15T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
+      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
+    },
+    {
+      "first_seen": "2026-12-22T16:03:45.140326Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: hűvösebb lesz az idő, még mindig várnak minden szegedit a jótékonysági véradásra",
+      "url": "https://szeged365.hu/2026/12/22/napi-pakk-huvosebb-lesz-az-ido-meg-mindig-varnak-minden-szegedit-a-jotekonysagi-veradasra/"
+    },
+    {
+      "first_seen": "2026-12-22T16:03:45.140326Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Imádják a szegediek: előbb egy hóember, majd Grincs is beköltözött egy társasház építkezésére (videó)",
+      "url": "https://szeged365.hu/2026/12/22/imadjak-a-szegediek-elobb-egy-hoember-majd-grincs-is-bekoltozott-egy-tarsashaz-epitkezesere-video/"
+    },
+    {
+      "first_seen": "2026-12-22T16:03:45.140326Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Ma tízéves a Csak Előre a Szegedi Kézilabdáért Egyesület, az OTP Bank-Pick Szeged szurkolótábora!",
+      "url": "https://szeged365.hu/2026/12/22/ma-tizeves-a-csak-elore-a-szegedi-kezilabdaert-egyesulet-az-otp-bank-pick-szeged-szurkoloi-tabora/"
+    },
+    {
       "first_seen": "2026-12-22T13:05:45.923933Z",
       "published_at": "2026-12-22T00:00:00",
       "reason": "prefiltered",
@@ -66,14 +98,6 @@
     },
     {
       "first_seen": "2026-12-22T07:03:45.979426Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-22T07:03:45.979426Z",
       "published_at": "2026-12-22T00:00:00",
       "reason": "prefiltered",
       "source_name": "Szeged365",
@@ -87,14 +111,6 @@
       "source_name": "Szeged365",
       "title": "Ismét megtelik a Maty-ér: Szeged ad otthont 2027-ben az evezős világkupasorozat egyik állomásának",
       "url": "https://szeged365.hu/2026/12/22/ismet-megtelik-a-maty-er-szeged-ad-otthont-2027-ben-az-evezos-vilagkupasorozat-egyik-allomasanak/"
-    },
-    {
-      "first_seen": "2026-12-22T07:03:45.979426Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: hűvösebb lesz az idő, még mindig várnak minden szegedit a jótékonysági véradásra",
-      "url": "https://szeged365.hu/2026/12/22/napi-pakk-huvosebb-lesz-az-ido-meg-mindig-varnak-minden-szegedit-a-jotekonysagi-veradasra/"
     },
     {
       "first_seen": "2026-12-22T07:03:45.979426Z",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "570 tonna reaktor haladt át Szegeden a Tiszán: Mohácson hónapokat vártak, Bodrogkisfaludig még közel 300 kilométer az út (galéria)",
       "url": "https://szeged365.hu/2026/12/20/570-tonna-reaktor-haladt-at-szegeden-a-tiszan-mohacson-honapokat-vartak-bodrogkisfaludig-meg-kozel-300-kilometer-az-ut-galeria/"
-    },
-    {
-      "first_seen": "2026-12-20T13:03:45.913624Z",
-      "published_at": "2026-12-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Még a szalmalabirintus is megtelt: az eső ellenére rengetegen voltak kíváncsiak a Szeged Advent utolsó Diótörő-fényfestésére (galéria)",
-      "url": "https://szeged365.hu/2026/12/20/meg-a-szalmalabirintus-is-megtelt-az-eso-ellenere-rengetegen-voltak-kivancsiak-a-szeged-advent-utolso-diotoro-fenyfestesere-galeria/"
-    },
-    {
-      "first_seen": "2026-12-20T10:04:46.053847Z",
-      "published_at": "2026-12-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Petíció indult a Szeged–Kiskunfélegyháza vasútvonal teljes kétvágányúsításáért",
-      "url": "https://szeged365.hu/2026/12/20/peticio-indult-a-szeged-kiskunfelegyhaza-vasutvonal-teljes-ketvaganyusitasaert/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:05:45.923933Z"
+  "updated_at": "2026-12-22T16:03:45.140326Z"
 }

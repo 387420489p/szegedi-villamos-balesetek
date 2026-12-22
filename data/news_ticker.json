@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-22T19:05:45.916013Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Eleinte borult, felhős időnk lesz szerdán, majd egy kicsit a napot is láthatjuk Szegeden",
+      "url": "https://szeged365.hu/2026/12/22/eleinte-borult-felhos-idonk-lesz-szerdan-majd-egy-kicsit-a-napot-is-lathatjuk-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-22T19:05:45.916013Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Jó ügy mellé állt a Kétfarkú Kutya Párt: ötmillió forinttal támogatták a szegedi Fatima Ház Alapítványt",
+      "url": "https://szeged365.hu/2026/12/22/jo-ugy-melle-allt-a-ketfarku-kutya-part-otmillio-forinttal-tamogattak-a-szegedi-fatima-haz-alapitvanyt/"
+    },
+    {
       "first_seen": "2026-12-22T16:03:45.140326Z",
       "published_at": "2026-12-15T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Fennakadás történt Szeged és Hódmezővásárhely között: késések várhatók a személyvonatokon és a tram-traineken (frissítve)",
       "url": "https://szeged365.hu/2026/12/20/fennakadas-tortent-szeged-es-hodmezovasarhely-kozott-kesesek-varhatok-a-szemelyvonatokon-es-a-tram-traineken/"
-    },
-    {
-      "first_seen": "2026-12-20T13:03:45.913624Z",
-      "published_at": "2026-12-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegeden kezdte a szolgálatot, négy évtized után ünnepélyes fogadtatásban köszöntek el a kiskunfélegyházi baleseti helyszínelőtől (videó)",
-      "url": "https://szeged365.hu/2026/12/20/szegeden-kezdte-a-szolgalatot-negy-evtized-utan-unnepelyes-fogadtatasban-koszontek-el-a-kiskunfelegyhazi-baleseti-helyszinelotol-video/"
-    },
-    {
-      "first_seen": "2026-12-20T13:03:45.913624Z",
-      "published_at": "2026-12-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "570 tonna reaktor haladt át Szegeden a Tiszán: Mohácson hónapokat vártak, Bodrogkisfaludig még közel 300 kilométer az út (galéria)",
-      "url": "https://szeged365.hu/2026/12/20/570-tonna-reaktor-haladt-at-szegeden-a-tiszan-mohacson-honapokat-vartak-bodrogkisfaludig-meg-kozel-300-kilometer-az-ut-galeria/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:03:45.140326Z"
+  "updated_at": "2026-12-22T19:05:45.916013Z"
 }

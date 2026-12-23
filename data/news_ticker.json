@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-23T10:10:45.921597Z",
+      "published_at": "2026-12-23T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A gyalogosok és a kerékpárosok szemszögéből tervezteti át az önkormányzat a Mars teret, kiírták a közbeszerzést",
+      "url": "https://szeged365.hu/2026/12/23/a-gyalogosok-es-a-kerekparosok-szemszogebol-tervezteti-at-az-onkormanyzat-a-mars-teret-kiirtak-a-kozbeszerzest/"
+    },
+    {
+      "first_seen": "2026-12-23T10:10:45.921597Z",
+      "published_at": "2026-12-23T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A klasszikus, illatos lucfenyő a sláger – Szeged365 fenyőfa-mustra Mesi Virágoskertjében",
+      "url": "https://szeged365.hu/2026/12/23/a-klasszikus-illatos-lucfenyo-a-slager-szeged365-fenyofa-mustra-mesi-viragoskertjeben/"
+    },
+    {
       "first_seen": "2026-12-23T07:00:45.985403Z",
       "published_at": "2026-12-23T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "#KÖZÉLET",
       "url": "https://szeged365.hu/kozelet/"
-    },
-    {
-      "first_seen": "2026-12-20T19:06:45.947835Z",
-      "published_at": "2026-12-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "#KIKAPCS",
-      "url": "https://szeged365.hu/kikapcs/"
-    },
-    {
-      "first_seen": "2026-12-20T19:06:45.947835Z",
-      "published_at": "2026-12-20T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "#SPORT",
-      "url": "https://szeged365.hu/sport/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-23T07:00:45.985403Z"
+  "updated_at": "2026-12-23T10:10:45.921597Z"
 }

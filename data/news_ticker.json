@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-23T16:01:45.900186Z",
+      "published_at": "2026-12-23T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi cukiság: látogatóba érkezett Szegedre Aman, a fiatal indiai orrszarvúbika(videó és galéria)",
+      "url": "https://szeged365.hu/2026/12/23/napi-cukisag-szegedre-latogatoba-erkezett-aman-a-fiatal-indiai-orrszarvubikavideo-es-galeria/"
+    },
+    {
       "first_seen": "2026-12-23T13:05:45.909836Z",
       "published_at": "2026-12-23T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Nagy tervekkel vág neki az új évnek Szeged egyik belvárosi étterme, december végén pedig olyan újdonságokról is lerántják a leplet, amelyek már a tavaszi hónapokat is érintik (videó)",
       "url": "https://szeged365.hu/2026/12/21/nagy-tervekkel-vag-neki-az-uj-evnek-szeged-egyik-belvarosi-etterme-december-vegen-pedig-olyan-ujdonsagokrol-is-lerantjak-a-leplet-amelyek-mar-a-tavaszi-honapokat-is-erintik-video/"
-    },
-    {
-      "first_seen": "2026-12-21T10:08:46.010573Z",
-      "published_at": "2026-12-21T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Két éven át zaklatta szegedi ismerősét egy nő az interneten, most vádat emeltek ellene",
-      "url": "https://szeged365.hu/2026/12/21/ket-even-at-zaklatta-szegedi-ismeroset-egy-no-az-interneten-most-vadat-emeltek-ellene/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-23T13:05:45.909836Z"
+  "updated_at": "2026-12-23T16:01:45.900186Z"
 }

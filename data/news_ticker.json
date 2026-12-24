@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-24T13:05:45.948134Z",
+      "published_at": "2026-12-23T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A gyalogosok és a kerékpárosok szemszögéből tervezteti át az önkormányzat a Mars teret, kiírták a közbeszerzést",
+      "url": "https://szeged365.hu/2026/12/23/a-gyalogosok-es-a-kerekparosok-szemszogebol-tervezteti-at-az-onkormanyzat-a-mars-teret-kiirtak-a-kozbeszerzest/"
+    },
+    {
+      "first_seen": "2026-12-24T13:05:45.948134Z",
+      "published_at": "2026-12-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“A legfontosabb, hogy mindenki épségben hazaérjen” – baleset történt hajnalban az 5-ös főúton, a polgárőrök nyújtottak segítséget a helyszínen",
+      "url": "https://szeged365.hu/2026/12/24/a-legfontosabb-hogy-mindenki-epsegben-hazaerjen-baleset-tortent-hajnalban-az-5-os-fouton-a-polgarorok-nyujtottak-segitseget-a-helyszinen/"
+    },
+    {
+      "first_seen": "2026-12-24T13:05:45.948134Z",
+      "published_at": "2026-12-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegedi Pletykák: “felesleges kidobni rá a pénzt, mert januárban tele lesznek a kukák vele” – avagy arról kérdeztük a szegedieket, mennyit költöttek idén karácsonyi ajándékokra (videó)",
+      "url": "https://szeged365.hu/2026/12/24/szegedi-pletykak-felesleges-kidobni-ra-a-penzt-mert-januarban-tele-lesznek-a-kukak-vele-avagy-arrol-kerdeztuk-a-szegedieket-mennyit-koltottek-iden-karacsonyi-ajandekokra-video/"
+    },
+    {
       "first_seen": "2026-12-24T10:04:45.916277Z",
       "published_at": "2026-12-24T00:00:00",
       "reason": "prefiltered",
@@ -135,14 +159,6 @@
       "source_name": "Szeged365",
       "title": "“Szívügyem az újszülöttek gyógyítása” – második alkalommal vehette át a Hippokratész-díjat Prof. Dr. Katona Márta Szegeden",
       "url": "https://szeged365.hu/2026/12/23/szivugyem-az-ujszulottek-gyogyitasa-masodik-alkalommal-vehette-at-a-hippokratesz-dijat-prof-dr-katona-marta-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-23T10:10:45.921597Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A gyalogosok és a kerékpárosok szemszögéből tervezteti át az önkormányzat a Mars teret, kiírták a közbeszerzést",
-      "url": "https://szeged365.hu/2026/12/23/a-gyalogosok-es-a-kerekparosok-szemszogebol-tervezteti-at-az-onkormanyzat-a-mars-teret-kiirtak-a-kozbeszerzest/"
     },
     {
       "first_seen": "2026-12-23T10:10:45.921597Z",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Hadházy Ákos a Szeged-Kiskunfélegyháza vasúti szakasz újjáépítéséről: “Vitézy Dávidnak sikerült rögtön az új kormány első nagy vasúti tenderét masszívan elmutyiznia” – Magyar Péteren keresztül válaszolt a miniszter a vádakra",
       "url": "https://szeged365.hu/2026/12/22/hadhazy-akos-a-szeged-kiskunfelegyhaza-vasuti-szakasz-ujjaepiteserol-vitezy-davidnak-sikerult-rogton-az-uj-kormany-elso-nagy-vasuti-tenderet-masszivan-elmutyiznia-magyar-peteren-keresztul-valas/"
-    },
-    {
-      "first_seen": "2026-12-22T07:03:45.979426Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Páratlan esztétikai élményben lehet részünk: alkotói tárlatvezetés és előadás zárja Halmi-Horváth István kiállítását a szegedi REÖK-ben",
-      "url": "https://szeged365.hu/2026/12/22/paratlan-esztetikai-elmenyben-lehet-reszunk-alkotoi-tarlatvezetes-es-eloadas-zarja-halmi-horvath-istvan-kiallitasat-a-szegedi-reok-ben/"
-    },
-    {
-      "first_seen": "2026-12-22T07:03:45.979426Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ismét megtelik a Maty-ér: Szeged ad otthont 2027-ben az evezős világkupasorozat egyik állomásának",
-      "url": "https://szeged365.hu/2026/12/22/ismet-megtelik-a-maty-er-szeged-ad-otthont-2027-ben-az-evezos-vilagkupasorozat-egyik-allomasanak/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T10:04:45.916277Z"
+  "updated_at": "2026-12-24T13:05:45.948134Z"
 }

@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-24T16:03:10.308114Z",
+      "published_at": "2026-12-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“Mindig a gyermek az első” – országos minta lehet a szegedi gyermekvédelmi koordinációs modell",
+      "url": "https://szeged365.hu/2026/12/24/mindig-a-gyermek-az-elso-orszagos-minta-lehet-a-szegedi-gyermekvedelmi-koordinacios-modell/"
+    },
+    {
       "first_seen": "2026-12-24T13:05:45.948134Z",
       "published_at": "2026-12-23T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szalagkorlátnak csapódott egy autó Szegednél, a tűzoltókat is riasztották a balesethez",
       "url": "https://szeged365.hu/2026/12/22/szalagkorlatnak-csapodott-egy-auto-szegednel-a-tuzoltokat-is-riasztottak-a-balesethez/"
-    },
-    {
-      "first_seen": "2026-12-22T10:00:45.940104Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Hadházy Ákos a Szeged-Kiskunfélegyháza vasúti szakasz újjáépítéséről: “Vitézy Dávidnak sikerült rögtön az új kormány első nagy vasúti tenderét masszívan elmutyiznia” – Magyar Péteren keresztül válaszolt a miniszter a vádakra",
-      "url": "https://szeged365.hu/2026/12/22/hadhazy-akos-a-szeged-kiskunfelegyhaza-vasuti-szakasz-ujjaepiteserol-vitezy-davidnak-sikerult-rogton-az-uj-kormany-elso-nagy-vasuti-tenderet-masszivan-elmutyiznia-magyar-peteren-keresztul-valas/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:05:45.948134Z"
+  "updated_at": "2026-12-24T16:03:10.308114Z"
 }

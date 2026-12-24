@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-24T10:04:45.916277Z",
+      "published_at": "2026-12-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Érdemes lesz feltekinteni az égboltra Szegeden: 1787 óta nem látott szuperhold ragyog majd az égen szenteste",
+      "url": "https://szeged365.hu/2026/12/24/erdemes-lesz-feltekinteni-szenteste-az-egboltra-szegeden-1787-ota-nem-latott-szuperhold-ragyog-majd-az-egen/"
+    },
+    {
+      "first_seen": "2026-12-24T10:04:45.916277Z",
+      "published_at": "2026-12-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "„Isten nemcsak megüzente, hogy szeret minket, hanem maga is közénk jött” – interjú a szegedi Kardos atyával a karácsony valódi jelentőségéről",
+      "url": "https://szeged365.hu/2026/12/24/isten-nemcsak-meguzente-hogy-szeret-minket-hanem-maga-is-kozenk-jott-interju-a-szegedi-kardos-atyaval-a-karacsony-valodi-jelentosegerol/"
+    },
+    {
+      "first_seen": "2026-12-24T10:04:45.916277Z",
+      "published_at": "2026-12-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Balesettel indul a nap: szalagkorlátnak ütközött egy személygépkocsi az M5-ösön, Szeged felé",
+      "url": "https://szeged365.hu/2026/12/24/balesettel-indul-a-nap-szalagkorlatnak-utkozott-egy-szemelygepkocsi-az-m5-oson-szeged-fele/"
+    },
+    {
       "first_seen": "2026-12-24T07:10:45.096706Z",
       "published_at": "2026-12-24T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Ismét megtelik a Maty-ér: Szeged ad otthont 2027-ben az evezős világkupasorozat egyik állomásának",
       "url": "https://szeged365.hu/2026/12/22/ismet-megtelik-a-maty-er-szeged-ad-otthont-2027-ben-az-evezos-vilagkupasorozat-egyik-allomasanak/"
-    },
-    {
-      "first_seen": "2026-12-22T07:03:45.979426Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Késésben vagy az ajándékkal? Márkás kiegészítők, 50% kedvezménnyel Szegeden a Boutique Optique-ban és a Prágai Látszerészetnél (videó)",
-      "url": "https://szeged365.hu/2026/12/18/kesesben-vagy-az-ajandekkal-markas-keretek-50-kedvezmennyel-szegeden-a-boutique-optique-ban-es-a-pragai-latszereszetnel-video/"
-    },
-    {
-      "first_seen": "2026-12-21T19:01:18.949407Z",
-      "published_at": "2026-12-21T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Kedden délelőtt még kaphatunk némi esőt, de délután már kisüthet a nap is Szegeden",
-      "url": "https://szeged365.hu/2026/12/21/kedden-delelott-meg-kaphatunk-nemi-esot-de-delutan-mar-kisuthet-a-nap-is-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-21T16:08:45.905189Z",
-      "published_at": "2026-12-21T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: tavaszias, esős idővel indítjuk a hetet Szegeden, és ma is utazhatunk Fény Szilivel",
-      "url": "https://szeged365.hu/2026/12/21/napi-pakk-tavaszias-esos-idovel-inditjuk-a-hetet-szegeden-es-ma-is-utazhatunk-feny-szilivel/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T07:10:45.096706Z"
+  "updated_at": "2026-12-24T10:04:45.916277Z"
 }

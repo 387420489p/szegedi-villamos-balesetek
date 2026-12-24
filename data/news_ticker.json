@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-24T07:10:45.096706Z",
+      "published_at": "2026-12-24T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: délelőtti napsütést, majd délutáni esőt hoz Szegedre a szenteste, és idén már munkaszüneti nap is",
+      "url": "https://szeged365.hu/2026/12/24/napi-pakk-delelotti-napsutest-majd-delutani-esot-hoz-szegedre-a-szenteste-iden-eloszor-munkaszuneti-nap-van/"
+    },
+    {
+      "first_seen": "2026-12-24T07:10:45.096706Z",
+      "published_at": "2026-12-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: hosszabb időre is kisüthet a nap, karácsonyi flashmob érkezik a Dóm térre",
+      "url": "https://szeged365.hu/2026/12/16/napi-pakk-hosszabb-idore-is-kisuthet-a-nap-karacsonyi-flashmob-erkezik-a-dom-terre/"
+    },
+    {
       "first_seen": "2026-12-23T19:01:33.326558Z",
       "published_at": "2026-12-23T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: tavaszias, esős idővel indítjuk a hetet Szegeden, és ma is utazhatunk Fény Szilivel",
       "url": "https://szeged365.hu/2026/12/21/napi-pakk-tavaszias-esos-idovel-inditjuk-a-hetet-szegeden-es-ma-is-utazhatunk-feny-szilivel/"
-    },
-    {
-      "first_seen": "2026-12-21T13:09:45.921483Z",
-      "published_at": "2026-12-21T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napelemes átemelő szivattyúra gyűjtenek a Szegedi Vízőrzők! 30 hektárra juttatnának ki vele vizet",
-      "url": "https://szeged365.hu/2026/12/21/napelemes-atemelo-szivattyura-gyujtenek-a-szegedi-vizorzok/"
-    },
-    {
-      "first_seen": "2026-12-21T13:09:45.921483Z",
-      "published_at": "2026-12-21T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Elképesztő! 100 kör, 137 kilométer, 16 óra 47 perc – a szegedi Jakab Győzőt sem tudta ledarálni a Daráló (fotókkal)",
-      "url": "https://szeged365.hu/2026/12/21/elkepeszto-100-kor-137-kilometer-16-ora-47-perc-a-szegedi-jakab-gyozot-sem-tudta-ledaralni-a-daralo-fotokkal/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-23T19:01:33.326558Z"
+  "updated_at": "2026-12-24T07:10:45.096706Z"
 }

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-25T07:08:06.095279Z",
+      "published_at": "2026-12-25T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: boldog karácsonyt, Szeged365 Family! Napos-felhővel, és egy kis széllel köszönt ránk az ünnep Szegeden",
+      "url": "https://szeged365.hu/2026/12/25/napi-pakk-boldog-karacsonyt-szeged365-family-napos-felhovel-es-egy-kis-szellel-koszont-rank-az-unnep-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-25T07:08:06.095279Z",
+      "published_at": "2026-12-14T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Óriásit pörgött a Legszegedibb Szegediek 2026-os közönségszavazása! Rettentően büszkék vagyunk: több mint százezer voks után megvannak az idei győztesek!",
+      "url": "https://szeged365.hu/2026/12/14/oriasit-porgott-a-legszegedibb-szegediek-2026-os-kozonsegszavazasa-rettentoen-buszkek-vagyunk-tobb-mint-szazezer-voks-utan-megvannak-az-idei-gyoztesek/"
+    },
+    {
       "first_seen": "2026-12-24T19:07:00.311384Z",
       "published_at": "2026-12-24T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Újabb baleset történt Szegeden, egy kerékpárost ütöttek el (frissítve)",
       "url": "https://szeged365.hu/2026/12/22/ujabb-baleset-tortent-szegeden-egy-kerekparost-utottek-el/"
-    },
-    {
-      "first_seen": "2026-12-22T13:05:45.923933Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 Kisokos: idén szenteste napján is zárva tarthatnak a boltok, mutatjuk, hol vásárolhatsz az ünnepek alatt Szegeden",
-      "url": "https://szeged365.hu/2026/12/22/szeged365-kisokos-iden-szenteste-napjan-is-zarva-tarthatnak-a-boltok-mutatjuk-hol-vasarolhatsz-az-unnepek-alatt-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-22T10:00:45.940104Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Sötétben, színes bójákkal, hangulatvilágítással csobbantak a 4 fokos vízben a szegedi Jégmadarak",
-      "url": "https://szeged365.hu/2026/12/22/sotetben-szines-bojakkal-hangulatvilagitassal-csobbantak-a-4-fokos-vizben-a-szegedi-jegmadarak/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T19:07:00.311384Z"
+  "updated_at": "2026-12-25T07:08:06.095279Z"
 }

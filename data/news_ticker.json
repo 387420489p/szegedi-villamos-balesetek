@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-25T10:09:52.922026Z",
+      "published_at": "2026-12-25T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Balesettel indult karácsony első napja: öt autó ütközött az M5-ösön",
+      "url": "https://szeged365.hu/2026/12/25/balesettel-indult-karacsony-elso-napja-ot-auto-utkozott-az-m5-oson/"
+    },
+    {
       "first_seen": "2026-12-25T07:08:06.095279Z",
       "published_at": "2026-12-25T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Samara Morgan kimászott egy szegedi kútból és bement a Luxoya VIP-be",
       "url": "https://szeged365.hu/2026/12/22/samara-morgan-kimaszott-egy-szegedi-kutbol-es-bement-a-luxoya-vip-be/"
-    },
-    {
-      "first_seen": "2026-12-22T13:05:45.923933Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Újabb baleset történt Szegeden, egy kerékpárost ütöttek el (frissítve)",
-      "url": "https://szeged365.hu/2026/12/22/ujabb-baleset-tortent-szegeden-egy-kerekparost-utottek-el/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T07:08:06.095279Z"
+  "updated_at": "2026-12-25T10:09:52.922026Z"
 }

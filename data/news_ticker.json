@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-25T19:07:42.887467Z",
+      "published_at": "2026-12-23T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Közel kétmillió forintnyi adomány gyűlt össze harminc családnak Szegeden",
+      "url": "https://szeged365.hu/2026/12/23/kozel-ketmillio-forintnyi-adomany-gyult-ossze-harminc-csaladnak-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-25T19:07:42.887467Z",
+      "published_at": "2026-12-25T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Sok napsütést hoz Szegedre karácsony második napja",
+      "url": "https://szeged365.hu/2026/12/25/napsutest-hoz-szegedre-karacsony-masodik-napja/"
+    },
+    {
       "first_seen": "2026-12-25T16:02:39.267729Z",
       "published_at": "2026-12-25T00:00:00",
       "reason": "prefiltered",
@@ -135,14 +151,6 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: hosszabb időre is kisüthet a nap, karácsonyi flashmob érkezik a Dóm térre",
       "url": "https://szeged365.hu/2026/12/16/napi-pakk-hosszabb-idore-is-kisuthet-a-nap-karacsonyi-flashmob-erkezik-a-dom-terre/"
-    },
-    {
-      "first_seen": "2026-12-23T19:01:33.326558Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Közel kétmillió forintnyi adomány gyűlt össze harminc családnak Szegeden",
-      "url": "https://szeged365.hu/2026/12/23/kozel-ketmillio-forintnyi-adomany-gyult-ossze-harminc-csaladnak-szegeden/"
     },
     {
       "first_seen": "2026-12-23T19:01:33.326558Z",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: hűvösebb lesz az idő, még mindig várnak minden szegedit a jótékonysági véradásra",
       "url": "https://szeged365.hu/2026/12/22/napi-pakk-huvosebb-lesz-az-ido-meg-mindig-varnak-minden-szegedit-a-jotekonysagi-veradasra/"
-    },
-    {
-      "first_seen": "2026-12-22T16:03:45.140326Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Imádják a szegediek: előbb egy hóember, majd Grincs is beköltözött egy társasház építkezésére (videó)",
-      "url": "https://szeged365.hu/2026/12/22/imadjak-a-szegediek-elobb-egy-hoember-majd-grincs-is-bekoltozott-egy-tarsashaz-epitkezesere-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T16:02:39.267729Z"
+  "updated_at": "2026-12-25T19:07:42.887467Z"
 }

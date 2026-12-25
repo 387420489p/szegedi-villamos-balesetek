@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-25T16:02:39.267729Z",
+      "published_at": "2026-12-25T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Idén sem lesz fehér karácsony Szegeden, csak a hegycsúcsokon esett hó Magyarországon",
+      "url": "https://szeged365.hu/2026/12/25/iden-sem-lesz-feher-karacsony-szegeden-csak-a-hegycsucsokon-esett-ho/"
+    },
+    {
+      "first_seen": "2026-12-25T16:02:39.267729Z",
+      "published_at": "2026-12-25T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "„Olyan egyetemet szeretnék, ahol jó lenni, jó tanulni és jó dolgozni” – nagy tervekkel készülhet az SZTE jövőjére Prof. Dr. Karsai Krisztina",
+      "url": "https://szeged365.hu/2026/12/25/olyan-egyetemet-szeretnek-ahol-jo-lenni-jo-tanulni-es-jo-dolgozni-nagy-tervekkel-keszulhet-az-szte-jovojere-prof-dr-karsai-krisztina/"
+    },
+    {
+      "first_seen": "2026-12-25T16:02:39.267729Z",
+      "published_at": "2026-12-25T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi cukiság: a Szegedi Vadaspark lakói is kibontották karácsonyi ajándékaikat (videó)",
+      "url": "https://szeged365.hu/2026/12/25/napi-cukisag-a-szegedi-vadaspark-lakoi-is-kibontottak-karacsonyi-ajandekaikat-video/"
+    },
+    {
       "first_seen": "2026-12-25T13:06:06.851355Z",
       "published_at": "2026-12-24T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Imádják a szegediek: előbb egy hóember, majd Grincs is beköltözött egy társasház építkezésére (videó)",
       "url": "https://szeged365.hu/2026/12/22/imadjak-a-szegediek-elobb-egy-hoember-majd-grincs-is-bekoltozott-egy-tarsashaz-epitkezesere-video/"
-    },
-    {
-      "first_seen": "2026-12-22T16:03:45.140326Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ma tízéves a Csak Előre a Szegedi Kézilabdáért Egyesület, az OTP Bank-Pick Szeged szurkolótábora!",
-      "url": "https://szeged365.hu/2026/12/22/ma-tizeves-a-csak-elore-a-szegedi-kezilabdaert-egyesulet-az-otp-bank-pick-szeged-szurkoloi-tabora/"
-    },
-    {
-      "first_seen": "2026-12-22T13:05:45.923933Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Jó hír a szegedi paneleseknek is: több mint 273 milliárd forintot biztosítanak társasházak energetikai felújítására",
-      "url": "https://szeged365.hu/2026/12/22/jo-hir-a-szegedi-paneleseknek-is-tobb-mint-273-milliard-forintot-biztositanak-tarsashazak-energetikai-felujitasara/"
-    },
-    {
-      "first_seen": "2026-12-22T13:05:45.923933Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Tűzoltók siettek egy idős hölgy segítségére a szegedi Kemes utcában",
-      "url": "https://szeged365.hu/2026/12/22/tuzoltok-siettek-egy-idos-holgy-segitsegere-a-szegedi-kemes-utcaban/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T13:06:06.851355Z"
+  "updated_at": "2026-12-25T16:02:39.267729Z"
 }

@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-26T07:02:47.597615Z",
+      "published_at": "2026-12-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: karácsony második napján napfényes lesz a Napfény Városa, 55 éves lett Jared Leto",
+      "url": "https://szeged365.hu/2026/12/26/napi-pakk-karacsony-masodik-napjan-napfenyes-lesz-a-napfeny-varosa-55-eves-lett-jared-leto/"
+    },
+    {
       "first_seen": "2026-12-25T19:07:42.887467Z",
       "published_at": "2026-12-23T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
       "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
-    },
-    {
-      "first_seen": "2026-12-22T16:03:45.140326Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: hűvösebb lesz az idő, még mindig várnak minden szegedit a jótékonysági véradásra",
-      "url": "https://szeged365.hu/2026/12/22/napi-pakk-huvosebb-lesz-az-ido-meg-mindig-varnak-minden-szegedit-a-jotekonysagi-veradasra/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:07:42.887467Z"
+  "updated_at": "2026-12-26T07:02:47.597615Z"
 }

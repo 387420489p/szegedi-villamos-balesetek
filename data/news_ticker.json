@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-26T10:05:57.076083Z",
+      "published_at": "2026-12-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vízmelegítő miatt riasztották a tűzoltókat Szegeden: egy társasház fürdőszobájában volt gond",
+      "url": "https://szeged365.hu/2026/12/26/vizmelegito-miatt-riasztottak-a-tuzoltokat-szegeden-egy-tarsashaz-furdoszobajaban-volt-gond/"
+    },
+    {
       "first_seen": "2026-12-26T07:02:47.597615Z",
       "published_at": "2026-12-26T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Jó ügy mellé állt a Kétfarkú Kutya Párt: ötmillió forinttal támogatták a szegedi Fatima Ház Alapítványt",
       "url": "https://szeged365.hu/2026/12/22/jo-ugy-melle-allt-a-ketfarku-kutya-part-otmillio-forinttal-tamogattak-a-szegedi-fatima-haz-alapitvanyt/"
-    },
-    {
-      "first_seen": "2026-12-22T16:03:45.140326Z",
-      "published_at": "2026-12-15T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: borongós idővel érkezik a kedd, ma is vár a Szeged Advent",
-      "url": "https://szeged365.hu/2026/12/15/napi-pakk-borongos-idovel-erkezik-a-kedd-ma-is-var-a-szeged-advent/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:02:47.597615Z"
+  "updated_at": "2026-12-26T10:05:57.076083Z"
 }

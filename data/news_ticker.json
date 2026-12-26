@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-26T13:09:25.113327Z",
+      "published_at": "2026-12-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Karácsony másnapján is vonultak a tűzoltók és a rendőrök: a szegedi Kukorica utcában intézkedtek",
+      "url": "https://szeged365.hu/2026/12/26/karacsony-masnapjan-is-vonultak-a-tuzoltok-es-a-rendorok-a-szegedi-kukorica-utcaban-intezkedtek/"
+    },
+    {
+      "first_seen": "2026-12-26T13:09:25.113327Z",
+      "published_at": "2026-12-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szürreál az ünnepekre: nem törődött bele a szegedi fiatal a karácsonyi boltzárba, behajtott kocsival a lezárt Árkádba",
+      "url": "https://szeged365.hu/2026/12/26/szurreal-az-unnepekre-nem-torodott-bele-a-szegedi-fiatal-a-karacsonyi-boltzarba-behajtott-kocsival-a-lezart-arkadba/"
+    },
+    {
       "first_seen": "2026-12-26T10:05:57.076083Z",
       "published_at": "2026-12-26T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: enyhe idővel indul a hét, ma is vár a Dóm tér",
       "url": "https://szeged365.hu/2026/12/14/napi-pakk-enyhe-idovel-indul-a-het-ma-is-var-a-dom-ter/"
-    },
-    {
-      "first_seen": "2026-12-22T19:05:45.916013Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Eleinte borult, felhős időnk lesz szerdán, majd egy kicsit a napot is láthatjuk Szegeden",
-      "url": "https://szeged365.hu/2026/12/22/eleinte-borult-felhos-idonk-lesz-szerdan-majd-egy-kicsit-a-napot-is-lathatjuk-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-22T19:05:45.916013Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Jó ügy mellé állt a Kétfarkú Kutya Párt: ötmillió forinttal támogatták a szegedi Fatima Ház Alapítványt",
-      "url": "https://szeged365.hu/2026/12/22/jo-ugy-melle-allt-a-ketfarku-kutya-part-otmillio-forinttal-tamogattak-a-szegedi-fatima-haz-alapitvanyt/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:05:57.076083Z"
+  "updated_at": "2026-12-26T13:09:25.113327Z"
 }

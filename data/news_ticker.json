@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-26T16:08:02.816812Z",
+      "published_at": "2026-12-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "“A szegedi Forrest Gump” – így szerzett országos hírnevet a Táskás Ember, már a Youtube-on is róla beszélnek (videó)",
+      "url": "https://szeged365.hu/2026/12/26/a-szegedi-forrest-gump-igy-szerzett-orszagos-hirnevet-a-taskas-ember-mar-a-youtube-on-is-rola-beszelnek-video/"
+    },
+    {
+      "first_seen": "2026-12-26T16:08:02.816812Z",
+      "published_at": "2026-12-26T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Pofátlan parkolás level1000: a padkától fényévre, forgalommal szemben, két helyet is elfoglalt az autós Szegeden",
+      "url": "https://szeged365.hu/2026/12/26/pofatlan-parkolas-level1000-a-padkatol-fenyevre-forgalommal-szemben-ket-helyet-is-elfoglalt-az-autos-szegeden/"
+    },
+    {
       "first_seen": "2026-12-26T13:09:25.113327Z",
       "published_at": "2026-12-26T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: felhős, majd naposabb időt hoz a szerda Szegedre, indulhat a karácsonyi roham, már csak ma vannak nyitva a boltok",
       "url": "https://szeged365.hu/2026/12/23/napi-pakk-felhos-majd-naposabb-idot-hoz-a-szerda-szegedre-indulhat-a-karacsonyi-roham-mar-csak-ma-vannak-nyitva-a-boltok/"
-    },
-    {
-      "first_seen": "2026-12-23T07:00:45.985403Z",
-      "published_at": "2026-12-13T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: melegfront jön, ma felgyullad a Dóm téren is a harmadik gyertya lángja",
-      "url": "https://szeged365.hu/2026/12/13/napi-pakk-melegfront-jon-ma-felgyullad-a-dom-teren-is-a-harmadik-gyertya-langja/"
-    },
-    {
-      "first_seen": "2026-12-23T07:00:45.985403Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: enyhe idővel indul a hét, ma is vár a Dóm tér",
-      "url": "https://szeged365.hu/2026/12/14/napi-pakk-enyhe-idovel-indul-a-het-ma-is-var-a-dom-ter/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:09:25.113327Z"
+  "updated_at": "2026-12-26T16:08:02.816812Z"
 }

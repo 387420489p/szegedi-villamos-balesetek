@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T10:06:35.920578Z",
+      "published_at": "2027-01-20T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Óriási GasztroTalkShow-al indul az új év Szegeden! Stohl András és Alföldi Róbert Kiss Balázs vendégei lesznek!",
+      "url": "https://szeged365.hu/2026/12/27/oriasi-gasztrotalkshow-al-indul-az-uj-ev-szegeden-stohl-andras-es-alfoldi-robert-kiss-balazs-vendegei-lesznek/"
+    },
+    {
+      "first_seen": "2026-12-27T10:06:35.920578Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Aranyérmes évzárás után jön a szilveszteri nagyágyú: limitált desszertkollekcióval robbant Szeged kedvenc cukrászda-párosa",
+      "url": "https://szeged365.hu/2026/12/27/aranyermes-evzaras-utan-jon-a-szilveszteri-nagyagyu-limitalt-desszertkollekcioval-robbant-szeged-kedvenc-cukraszda-parosa/"
+    },
+    {
+      "first_seen": "2026-12-27T10:06:35.920578Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "La Dolce Vita a Garden Bistróban: olasz borok és DJ-párbaj zárja az évet Szegeden",
+      "url": "https://szeged365.hu/2026/12/27/la-dolce-vita-a-garden-bistroban-olasz-borok-es-dj-parbaj-zarja-az-evet-szegeden/"
+    },
+    {
       "first_seen": "2026-12-27T07:08:42.929952Z",
       "published_at": "2026-12-27T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Ünnepi leállás a kormányablakokban: a két ünnep között csak a Rákóczi téren lehet majd ügyeket intézni Szegeden",
       "url": "https://szeged365.hu/2026/12/23/unnepi-leallas-a-kormanyablakokban-a-ket-unnep-kozott-csak-a-rakoczi-teren-lehet-majd-ugyeket-intezni-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-23T13:05:45.909836Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“Szívügyem az újszülöttek gyógyítása” – második alkalommal vehette át a Hippokratész-díjat Prof. Dr. Katona Márta Szegeden",
-      "url": "https://szeged365.hu/2026/12/23/szivugyem-az-ujszulottek-gyogyitasa-masodik-alkalommal-vehette-at-a-hippokratesz-dijat-prof-dr-katona-marta-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-23T10:10:45.921597Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A klasszikus, illatos lucfenyő a sláger – Szeged365 fenyőfa-mustra Mesi Virágoskertjében",
-      "url": "https://szeged365.hu/2026/12/23/a-klasszikus-illatos-lucfenyo-a-slager-szeged365-fenyofa-mustra-mesi-viragoskertjeben/"
-    },
-    {
-      "first_seen": "2026-12-23T07:00:45.985403Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A gyógyítás új korszakára készülnek a Szegedi Tudományegyetemen: CAR-T-sejtterápiás centrumot nyitnak Szegeden",
-      "url": "https://szeged365.hu/2026/12/23/a-gyogyitas-uj-korszakara-keszulnek-a-szegedi-tudomanyegyetemen-car-t-sejtterapias-centrumot-nyitnak-szegeden/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:08:42.929952Z"
+  "updated_at": "2026-12-27T10:06:35.920578Z"
 }

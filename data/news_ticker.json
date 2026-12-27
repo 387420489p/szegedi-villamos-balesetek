@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T07:08:42.929952Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: újabb hidegfront érkezik, még tart a téli szünet, ritkábbak az SZKT járatai",
+      "url": "https://szeged365.hu/2026/12/27/napi-pakk-ujabb-hidegfront-erkezik-meg-tart-a-teli-szunet-ritkabbak-az-szkt-jaratai/"
+    },
+    {
       "first_seen": "2026-12-26T19:02:08.831751Z",
       "published_at": "2026-12-26T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "A gyógyítás új korszakára készülnek a Szegedi Tudományegyetemen: CAR-T-sejtterápiás centrumot nyitnak Szegeden",
       "url": "https://szeged365.hu/2026/12/23/a-gyogyitas-uj-korszakara-keszulnek-a-szegedi-tudomanyegyetemen-car-t-sejtterapias-centrumot-nyitnak-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-23T07:00:45.985403Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Leállhatott a gyártás a szegedi BYD-gyárban, mert nincs fűtés az összeszerelő üzemben",
-      "url": "https://szeged365.hu/2026/12/23/leallhatott-a-gyartas-a-szegedi-byd-gyarban-mert-nincs-futes-az-osszeszerelo-uzemben/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:02:08.831751Z"
+  "updated_at": "2026-12-27T07:08:42.929952Z"
 }

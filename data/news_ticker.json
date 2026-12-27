@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T19:00:32.918957Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Esős, ködös, hideg idővel indul a hét Szegeden",
+      "url": "https://szeged365.hu/2026/12/27/esos-kodos-hideg-idovel-indul-a-het-szegeden/"
+    },
+    {
       "first_seen": "2026-12-27T16:00:43.477634Z",
       "published_at": "2026-12-27T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napos délelőttöt és esős délutánt hoz Szegedre a szenteste napja",
       "url": "https://szeged365.hu/2026/12/23/napos-delelottot-es-esos-delutant-hoz-szegedre-a-szenteste-napja/"
-    },
-    {
-      "first_seen": "2026-12-23T19:01:33.326558Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Robotfutárok jöhetnek a magyarországi ételkiszállításba? Az egyik Szegeden is működő futárcég már készül a bevezetésre",
-      "url": "https://szeged365.hu/2026/12/23/robotfutarok-johetnek-a-magyarorszagi-etelkiszallitasba-az-egyik-szegeden-is-mukodo-futarceg-mar-keszul-a-bevezetesre/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:00:43.477634Z"
+  "updated_at": "2026-12-27T19:00:32.918957Z"
 }

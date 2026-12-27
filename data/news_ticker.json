@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T13:07:38.950177Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "GTA magyar módra: ittasan, csupasz felnin, forgalommal szemben hajtott egy autós az M6-oson (videó+fotók)",
+      "url": "https://szeged365.hu/2026/12/27/gta-magyar-modra-ittasan-csupasz-felnin-forgalommal-szemben-hajtott-egy-autos-az-m6-oson-videofotok/"
+    },
+    {
       "first_seen": "2026-12-27T10:06:35.920578Z",
       "published_at": "2027-01-20T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "“Hegyet” kaphatna Szeged? Megkaptuk a látványterveket, kilátó, amfiteátrum és még szánkópálya is épülhetne a BYD földjéből",
       "url": "https://szeged365.hu/2026/12/23/hegyet-kaphatna-szeged-megkaptuk-a-latvanyterveket-kilato-amfiteatrum-es-meg-szankopalya-is-epulhetne-a-byd-foldjebol/"
-    },
-    {
-      "first_seen": "2026-12-23T13:05:45.909836Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Ünnepi leállás a kormányablakokban: a két ünnep között csak a Rákóczi téren lehet majd ügyeket intézni Szegeden",
-      "url": "https://szeged365.hu/2026/12/23/unnepi-leallas-a-kormanyablakokban-a-ket-unnep-kozott-csak-a-rakoczi-teren-lehet-majd-ugyeket-intezni-szegeden/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:06:35.920578Z"
+  "updated_at": "2026-12-27T13:07:38.950177Z"
 }

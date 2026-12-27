@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T16:00:43.477634Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Kerékpár- és sajtófotó-kiállítást is rendeznek jövőre a szegedi Móra Ferenc Múzeumban",
+      "url": "https://szeged365.hu/2026/12/27/kerekpar-es-sajtofoto-kiallitast-is-rendeznek-jovore-a-szegedi-mora-ferenc-muzeumban/"
+    },
+    {
+      "first_seen": "2026-12-27T16:00:43.477634Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szürreális decemberben: ellepték a szúnyogok Szegedet, érdemes vigyázni velük",
+      "url": "https://szeged365.hu/2026/12/27/szurrealis-decemberben-elleptek-a-szunyogok-szegedet-erdemes-vigyazni-veluk/"
+    },
+    {
+      "first_seen": "2026-12-27T16:00:43.477634Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Most kaptuk: ráfutásos baleset történt az 55-ösön, rendőrök irányítják a forgalmat (frissítve)",
+      "url": "https://szeged365.hu/2026/12/27/most-kaptuk-rafutasos-baleset-tortent-az-55-oson-rendorok-iranyitjak-a-forgalmat/"
+    },
+    {
+      "first_seen": "2026-12-27T16:00:43.477634Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Indul a nagy projekt: felújítják a szegedi Belvárosi hidat",
+      "url": "https://szeged365.hu/2026/12/27/indul-a-nagy-projekt-felujitjak-a-szegedi-belvarosi-hidat/"
+    },
+    {
       "first_seen": "2026-12-27T13:07:38.950177Z",
       "published_at": "2026-12-27T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Robotfutárok jöhetnek a magyarországi ételkiszállításba? Az egyik Szegeden is működő futárcég már készül a bevezetésre",
       "url": "https://szeged365.hu/2026/12/23/robotfutarok-johetnek-a-magyarorszagi-etelkiszallitasba-az-egyik-szegeden-is-mukodo-futarceg-mar-keszul-a-bevezetesre/"
-    },
-    {
-      "first_seen": "2026-12-23T16:01:45.900186Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi cukiság: látogatóba érkezett Szegedre Aman, a fiatal indiai orrszarvúbika(videó és galéria)",
-      "url": "https://szeged365.hu/2026/12/23/napi-cukisag-szegedre-latogatoba-erkezett-aman-a-fiatal-indiai-orrszarvubikavideo-es-galeria/"
-    },
-    {
-      "first_seen": "2026-12-23T13:05:45.909836Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Olajleválasztókkal lehetne megelőzni a szennyezést a Béketelepi csatornánál az MKKP szerint (fotókkal)",
-      "url": "https://szeged365.hu/2026/12/23/olajlevalasztokkal-lehetne-megelozni-a-szennyezest-a-beketelepi-csatornanal-az-mkkp-szerint-fotokkal/"
-    },
-    {
-      "first_seen": "2026-12-23T13:05:45.909836Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegedtől egy csobbanásnyira, a téli szünetben is: újra működik a Hód-Fürdő akadálypályája! (videóval)",
-      "url": "https://szeged365.hu/2026/12/23/szegedtol-egy-csobbanasnyira-a-teli-szunetben-is-ujra-mukodik-a-hod-furdo-akadalypalyaja-videoval/"
-    },
-    {
-      "first_seen": "2026-12-23T13:05:45.909836Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“Hegyet” kaphatna Szeged? Megkaptuk a látványterveket, kilátó, amfiteátrum és még szánkópálya is épülhetne a BYD földjéből",
-      "url": "https://szeged365.hu/2026/12/23/hegyet-kaphatna-szeged-megkaptuk-a-latvanyterveket-kilato-amfiteatrum-es-meg-szankopalya-is-epulhetne-a-byd-foldjebol/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:07:38.950177Z"
+  "updated_at": "2026-12-27T16:00:43.477634Z"
 }

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-28T19:02:57.120515Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szó szerint “letarolta” valaki a parkolásgátló oszlopokat a szegedi Székely soron (fotók)",
+      "url": "https://szeged365.hu/2026/12/28/szo-szerint-letarolta-valaki-a-parkolasgatlo-oszlopokat-a-szegedi-szekely-soron-fotok/"
+    },
+    {
+      "first_seen": "2026-12-28T19:02:57.120515Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Végre van elég víz a Tiszában: ma útra keltek Csongrádról a 570 tonnás ipari reaktort szállító bárkák (fotók)",
+      "url": "https://szeged365.hu/2026/12/28/vegre-van-eleg-viz-a-tiszaban-ma-utra-keltek-csongradrol-a-570-tonnas-ipari-reaktort-szallito-barkak/"
+    },
+    {
+      "first_seen": "2026-12-28T19:02:57.120515Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Egy picit enyhébb, napos-felhős időt hoz a kedd Szegedre",
+      "url": "https://szeged365.hu/2026/12/28/egy-picit-enyhebb-napos-felhos-idot-hoz-a-kedd-szegedre/"
+    },
+    {
+      "first_seen": "2026-12-28T19:02:57.120515Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "A szegediektől kér segítséget egy eltűnt lány családja, utolsó információjuk, hogy erre járt (fotó)",
+      "url": "https://szeged365.hu/2026/12/28/a-szegediektol-ker-segitseget-egy-eltunt-lany-csaladja-utolso-informaciojuk-hogy-erre-jart-foto/"
+    },
+    {
       "first_seen": "2026-12-28T16:07:42.878279Z",
       "published_at": "2026-12-28T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napos, olykor kissé felhős időnk lesz karácsony napján Szegeden",
       "url": "https://szeged365.hu/2026/12/24/napos-olykor-kisse-felhos-idonk-lesz-karacsony-napjan-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-24T16:03:10.308114Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“Mindig a gyermek az első” – országos minta lehet a szegedi gyermekvédelmi koordinációs modell",
-      "url": "https://szeged365.hu/2026/12/24/mindig-a-gyermek-az-elso-orszagos-minta-lehet-a-szegedi-gyermekvedelmi-koordinacios-modell/"
-    },
-    {
-      "first_seen": "2026-12-24T13:05:45.948134Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A gyalogosok és a kerékpárosok szemszögéből tervezteti át az önkormányzat a Mars teret, kiírták a közbeszerzést",
-      "url": "https://szeged365.hu/2026/12/23/a-gyalogosok-es-a-kerekparosok-szemszogebol-tervezteti-at-az-onkormanyzat-a-mars-teret-kiirtak-a-kozbeszerzest/"
-    },
-    {
-      "first_seen": "2026-12-24T13:05:45.948134Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "“A legfontosabb, hogy mindenki épségben hazaérjen” – baleset történt hajnalban az 5-ös főúton, a polgárőrök nyújtottak segítséget a helyszínen",
-      "url": "https://szeged365.hu/2026/12/24/a-legfontosabb-hogy-mindenki-epsegben-hazaerjen-baleset-tortent-hajnalban-az-5-os-fouton-a-polgarorok-nyujtottak-segitseget-a-helyszinen/"
-    },
-    {
-      "first_seen": "2026-12-24T13:05:45.948134Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegedi Pletykák: “felesleges kidobni rá a pénzt, mert januárban tele lesznek a kukák vele” – avagy arról kérdeztük a szegedieket, mennyit költöttek idén karácsonyi ajándékokra (videó)",
-      "url": "https://szeged365.hu/2026/12/24/szegedi-pletykak-felesleges-kidobni-ra-a-penzt-mert-januarban-tele-lesznek-a-kukak-vele-avagy-arrol-kerdeztuk-a-szegedieket-mennyit-koltottek-iden-karacsonyi-ajandekokra-video/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:07:42.878279Z"
+  "updated_at": "2026-12-28T19:02:57.120515Z"
 }

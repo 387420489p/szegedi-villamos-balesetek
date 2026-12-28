@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-28T16:07:42.878279Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Közleményt adott ki a Külügyminisztérium, azt kérik, senki se utazzon most Kubába",
+      "url": "https://szeged365.hu/2026/12/28/kozlemenyt-adott-ki-a-kulugyminiszterium-azt-kerik-senki-se-utazzon-most-kubaba/"
+    },
+    {
       "first_seen": "2026-12-28T13:06:47.838001Z",
       "published_at": "2026-12-28T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szegedi Pletykák: “felesleges kidobni rá a pénzt, mert januárban tele lesznek a kukák vele” – avagy arról kérdeztük a szegedieket, mennyit költöttek idén karácsonyi ajándékokra (videó)",
       "url": "https://szeged365.hu/2026/12/24/szegedi-pletykak-felesleges-kidobni-ra-a-penzt-mert-januarban-tele-lesznek-a-kukak-vele-avagy-arrol-kerdeztuk-a-szegedieket-mennyit-koltottek-iden-karacsonyi-ajandekokra-video/"
-    },
-    {
-      "first_seen": "2026-12-24T10:04:45.916277Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Érdemes lesz feltekinteni az égboltra Szegeden: 1787 óta nem látott szuperhold ragyog majd az égen szenteste",
-      "url": "https://szeged365.hu/2026/12/24/erdemes-lesz-feltekinteni-szenteste-az-egboltra-szegeden-1787-ota-nem-latott-szuperhold-ragyog-majd-az-egen/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-28T13:06:47.838001Z"
+  "updated_at": "2026-12-28T16:07:42.878279Z"
 }

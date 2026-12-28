@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-28T07:00:59.716016Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: marad a hideg erős széllel, a parkolás ma már nem ingyenes Szegeden",
+      "url": "https://szeged365.hu/2026/12/28/napi-pakk-marad-a-hideg-eros-szellel-a-parkolas-mar-nem-ingyenes/"
+    },
+    {
+      "first_seen": "2026-12-28T07:00:59.716016Z",
+      "published_at": "2026-12-18T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szeged365 Kikapcs: fényárban úszó Szili, adventi forgatag és fergeteges bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
+      "url": "https://szeged365.hu/2026/12/18/szeged365-kikapcs-fenyarban-uszo-szili-adventi-forgatag-es-fergeteges-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
+    },
+    {
       "first_seen": "2026-12-27T19:00:32.918957Z",
       "published_at": "2026-12-27T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Stumpf Péter: „Vizsgálatot rendeltünk el a BYD Szegeden épülő üzemére vonatkozóan” (videó)",
       "url": "https://szeged365.hu/2026/12/23/stumpf-peter-vizsgalatot-rendeltunk-el-a-byd-szegeden-epulo-uzemere-vonatkozoan/"
-    },
-    {
-      "first_seen": "2026-12-23T19:01:33.326558Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Alig várom, hogy pályára léphessek!” – harmadik kapusként csatlakozik a PICK Szeged felnőtt keretéhez Tóth Mélykúti Dávid (videó)",
-      "url": "https://szeged365.hu/2026/12/23/alig-varom-hogy-palyara-lephessek-harmadik-kapuskent-csatlakozik-a-pick-szeged-felnott-keretehez-toth-melykuti-david-video/"
-    },
-    {
-      "first_seen": "2026-12-23T19:01:33.326558Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napos délelőttöt és esős délutánt hoz Szegedre a szenteste napja",
-      "url": "https://szeged365.hu/2026/12/23/napos-delelottot-es-esos-delutant-hoz-szegedre-a-szenteste-napja/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T19:00:32.918957Z"
+  "updated_at": "2026-12-28T07:00:59.716016Z"
 }

@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-28T13:06:47.838001Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Meghibásodott egy mozdony, késik a szegedi Napfény InterCity",
+      "url": "https://szeged365.hu/2026/12/28/meghibasodott-egy-mozdony-kesik-a-szegedi-napfeny-intercity/"
+    },
+    {
+      "first_seen": "2026-12-28T13:06:47.838001Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Közeleg az óriásplakátok eltávolítására megadott határidő, súlyos büntetés jár érte, ha szabálytalanul fent maradnak",
+      "url": "https://szeged365.hu/2026/12/28/kozeleg-az-oriasplakatok-eltavolitasara-megadott-hatarido-sulyos-buntetes-jar-erte-ha-szabalytalanul-fent-maradnak/"
+    },
+    {
+      "first_seen": "2026-12-28T13:06:47.838001Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szeged365 Kisokos: ne maradj virsli és pezsgő nélkül! Mutatjuk, mikor zárnak a szegedi boltok szilveszterkor",
+      "url": "https://szeged365.hu/2026/12/28/szeged365-kisokos-ne-maradj-virsli-es-pezsgo-nelkul-mutatjuk-mikor-zarnak-a-szegedi-boltok-szilveszterkor/"
+    },
+    {
+      "first_seen": "2026-12-28T13:06:47.838001Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Büntetőeljárás indult az a férfi ellen, aki gépkocsival hajtott be a szegedi bevásárlóközpont üvegajtaján – végül a pszichiátriai klinikára szállították",
+      "url": "https://szeged365.hu/2026/12/28/buntetoeljaras-indult-az-a-ferfi-ellen-aki-gepkocsival-hajtott-be-a-szegedi-bevasarlokozpont-uvegajtajan-vegul-a-pszichiatriai-klinikara-szallitottak/"
+    },
+    {
+      "first_seen": "2026-12-28T13:06:47.838001Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Egy éve van Szegeden ingyenes intim betét-automata a rászorulóknak: kiderült, mekkora szükség van rá",
+      "url": "https://szeged365.hu/2026/12/28/egy-eve-van-szegeden-ingyenes-intim-betet-automata-a-raszoruloknak-kiderult-mekkora-szukseg-van-ra/"
+    },
+    {
       "first_seen": "2026-12-28T10:05:09.833885Z",
       "published_at": "2026-12-27T00:00:00",
       "reason": "prefiltered",
@@ -279,48 +319,8 @@
       "source_name": "Szeged365",
       "title": "Érdemes lesz feltekinteni az égboltra Szegeden: 1787 óta nem látott szuperhold ragyog majd az égen szenteste",
       "url": "https://szeged365.hu/2026/12/24/erdemes-lesz-feltekinteni-szenteste-az-egboltra-szegeden-1787-ota-nem-latott-szuperhold-ragyog-majd-az-egen/"
-    },
-    {
-      "first_seen": "2026-12-24T10:04:45.916277Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Isten nemcsak megüzente, hogy szeret minket, hanem maga is közénk jött” – interjú a szegedi Kardos atyával a karácsony valódi jelentőségéről",
-      "url": "https://szeged365.hu/2026/12/24/isten-nemcsak-meguzente-hogy-szeret-minket-hanem-maga-is-kozenk-jott-interju-a-szegedi-kardos-atyaval-a-karacsony-valodi-jelentosegerol/"
-    },
-    {
-      "first_seen": "2026-12-24T10:04:45.916277Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Balesettel indul a nap: szalagkorlátnak ütközött egy személygépkocsi az M5-ösön, Szeged felé",
-      "url": "https://szeged365.hu/2026/12/24/balesettel-indul-a-nap-szalagkorlatnak-utkozott-egy-szemelygepkocsi-az-m5-oson-szeged-fele/"
-    },
-    {
-      "first_seen": "2026-12-24T07:10:45.096706Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: délelőtti napsütést, majd délutáni esőt hoz Szegedre a szenteste, és idén már munkaszüneti nap is",
-      "url": "https://szeged365.hu/2026/12/24/napi-pakk-delelotti-napsutest-majd-delutani-esot-hoz-szegedre-a-szenteste-iden-eloszor-munkaszuneti-nap-van/"
-    },
-    {
-      "first_seen": "2026-12-24T07:10:45.096706Z",
-      "published_at": "2026-12-16T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: hosszabb időre is kisüthet a nap, karácsonyi flashmob érkezik a Dóm térre",
-      "url": "https://szeged365.hu/2026/12/16/napi-pakk-hosszabb-idore-is-kisuthet-a-nap-karacsonyi-flashmob-erkezik-a-dom-terre/"
-    },
-    {
-      "first_seen": "2026-12-23T19:01:33.326558Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Pofátlan parkolás: két helyet foglalt el, de még azokból is kilógott az autó az egyik szegedi áruház parkolójában (fotók)",
-      "url": "https://szeged365.hu/2026/12/23/pofatlan-parkolas-ket-helyet-foglalt-el-de-meg-azokbol-is-kilogott-az-auto-az-egyik-szegedi-aruhaz-parkolojaban-fotok/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-28T10:05:09.833885Z"
+  "updated_at": "2026-12-28T13:06:47.838001Z"
 }

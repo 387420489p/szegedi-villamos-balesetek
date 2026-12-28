@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-28T10:05:09.833885Z",
+      "published_at": "2026-12-27T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: újabb hidegfront érkezik, még tart a téli szünet, ritkábbak az SZKT járatai",
+      "url": "https://szeged365.hu/2026/12/27/napi-pakk-ujabb-hidegfront-erkezik-meg-tart-a-teli-szunet-ritkabbak-az-szkt-jaratai/"
+    },
+    {
+      "first_seen": "2026-12-28T10:05:09.833885Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Tüzes hétfő: ruzsai és szegedi tűzoltókat riasztottak Csólyospálosra, melléképületek kaptak lángra, amik éghető anyagokkal voltak tele",
+      "url": "https://szeged365.hu/2026/12/28/tuzes-hetfo-ruzsai-es-szegedi-tuzoltokat-riasztottak-csolyospalosra-mellekepuletek-kaptak-langra-amik-egheto-anyagokkal-voltak-tele/"
+    },
+    {
       "first_seen": "2026-12-28T07:00:59.716016Z",
       "published_at": "2026-12-28T00:00:00",
       "reason": "prefiltered",
@@ -87,14 +103,6 @@
       "source_name": "Szeged365",
       "title": "La Dolce Vita a Garden Bistróban: olasz borok és DJ-párbaj zárja az évet Szegeden",
       "url": "https://szeged365.hu/2026/12/27/la-dolce-vita-a-garden-bistroban-olasz-borok-es-dj-parbaj-zarja-az-evet-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-27T07:08:42.929952Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: újabb hidegfront érkezik, még tart a téli szünet, ritkábbak az SZKT járatai",
-      "url": "https://szeged365.hu/2026/12/27/napi-pakk-ujabb-hidegfront-erkezik-meg-tart-a-teli-szunet-ritkabbak-az-szkt-jaratai/"
     },
     {
       "first_seen": "2026-12-26T19:02:08.831751Z",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Pofátlan parkolás: két helyet foglalt el, de még azokból is kilógott az autó az egyik szegedi áruház parkolójában (fotók)",
       "url": "https://szeged365.hu/2026/12/23/pofatlan-parkolas-ket-helyet-foglalt-el-de-meg-azokbol-is-kilogott-az-auto-az-egyik-szegedi-aruhaz-parkolojaban-fotok/"
-    },
-    {
-      "first_seen": "2026-12-23T19:01:33.326558Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Stumpf Péter: „Vizsgálatot rendeltünk el a BYD Szegeden épülő üzemére vonatkozóan” (videó)",
-      "url": "https://szeged365.hu/2026/12/23/stumpf-peter-vizsgalatot-rendeltunk-el-a-byd-szegeden-epulo-uzemere-vonatkozoan/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:00:59.716016Z"
+  "updated_at": "2026-12-28T10:05:09.833885Z"
 }

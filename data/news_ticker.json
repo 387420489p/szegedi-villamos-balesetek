@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T19:09:51.374857Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napos, majd borongósabb időt tartogat a szerda Szegedre, számottevő csapadék azonban nem várható",
+      "url": "https://szeged365.hu/2026/12/29/napos-majd-borongosabb-idot-tartogat-a-szerda-szegedre-szamottevo-csapadek-azonban-nem-varhato/"
+    },
+    {
+      "first_seen": "2026-12-29T19:09:51.374857Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "ai_rejected",
+      "source_name": "Szeged365",
+      "title": "GTA Szeged ’26: érkezzenek az év legabszurdabb és legmeredekebb autós ámokfutásai",
+      "url": "https://szeged365.hu/2026/12/29/gta-szeged-26-erkezzenek-az-ev-legabszurdabb-es-legmeredekebb-autos-amokfutasai/"
+    },
+    {
       "first_seen": "2026-12-29T16:06:58.362705Z",
       "published_at": "2026-12-29T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "“A szegedi Forrest Gump” – így szerzett országos hírnevet a Táskás Ember, már a Youtube-on is róla beszélnek (videó)",
       "url": "https://szeged365.hu/2026/12/26/a-szegedi-forrest-gump-igy-szerzett-orszagos-hirnevet-a-taskas-ember-mar-a-youtube-on-is-rola-beszelnek-video/"
-    },
-    {
-      "first_seen": "2026-12-26T16:08:02.816812Z",
-      "published_at": "2026-12-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Pofátlan parkolás level1000: a padkától fényévre, forgalommal szemben, két helyet is elfoglalt az autós Szegeden",
-      "url": "https://szeged365.hu/2026/12/26/pofatlan-parkolas-level1000-a-padkatol-fenyevre-forgalommal-szemben-ket-helyet-is-elfoglalt-az-autos-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-26T13:09:25.113327Z",
-      "published_at": "2026-12-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Karácsony másnapján is vonultak a tűzoltók és a rendőrök: a szegedi Kukorica utcában intézkedtek",
-      "url": "https://szeged365.hu/2026/12/26/karacsony-masnapjan-is-vonultak-a-tuzoltok-es-a-rendorok-a-szegedi-kukorica-utcaban-intezkedtek/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T16:06:58.362705Z"
+  "updated_at": "2026-12-29T19:09:51.374857Z"
 }

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T10:03:11.349955Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Megáll az ész: erkélyről dobálták a pirotechnikai eszközöket Szegeden, az sem zavarta az illetőket, hogy kerékpárosok és gyalogosok közlekedtek az utcán",
+      "url": "https://szeged365.hu/2026/12/29/megall-az-esz-erkelyrol-dobaltak-a-pirotechnikai-eszkozoket-szegeden-az-sem-zavarta-az-illetoket-hogy-kerekparosok-es-gyalogosok-kozlekedtek-az-utcan/"
+    },
+    {
+      "first_seen": "2026-12-29T10:03:11.349955Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegeden szerzett PhD fokozatot, most a KDNP történelmének első női frakcióvezetője lesz: Juhász Hajnalka váltja a parlamentben Rétvári Bencét",
+      "url": "https://szeged365.hu/2026/12/29/szegeden-szerzett-phd-fokozatot-most-a-kdnp-tortenelmenek-elso-noi-frakciovezetoje-lesz-juhasz-hajnalka-valtja-a-parlamentben-retvari-bencet/"
+    },
+    {
+      "first_seen": "2026-12-29T10:03:11.349955Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Lecsúszott a rézsűn és felborult egy személyautó az M0-s és az M5-ös autópálya csomópontjánál, a Szeged felé vezető lehajtón",
+      "url": "https://szeged365.hu/2026/12/29/lecsuszott-a-rezsun-es-felborult-egy-szemelyauto-az-m0-s-es-az-m5-os-autopalya-csomopontjanal-a-szeged-fele-vezeto-lehajton/"
+    },
+    {
+      "first_seen": "2026-12-29T10:03:11.349955Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Igazán büszkék lehetünk: az év férfi utánpótlás evezőse lett a szegedi Moór Ádám, aki bronzérmet nyert az ifjúsági olimpián",
+      "url": "https://szeged365.hu/2026/12/29/igazan-buszkek-lehetunk-az-ev-ferfi-utanpotlas-evezose-lett-a-szegedi-moor-adam-aki-bronzermet-nyert-az-ifjusagi-olimpian/"
+    },
+    {
       "first_seen": "2026-12-29T07:02:57.339669Z",
       "published_at": "2026-12-29T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: karácsony második napján napfényes lesz a Napfény Városa, 55 éves lett Jared Leto",
       "url": "https://szeged365.hu/2026/12/26/napi-pakk-karacsony-masodik-napjan-napfenyes-lesz-a-napfeny-varosa-55-eves-lett-jared-leto/"
-    },
-    {
-      "first_seen": "2026-12-25T19:07:42.887467Z",
-      "published_at": "2026-12-23T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Közel kétmillió forintnyi adomány gyűlt össze harminc családnak Szegeden",
-      "url": "https://szeged365.hu/2026/12/23/kozel-ketmillio-forintnyi-adomany-gyult-ossze-harminc-csaladnak-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-25T19:07:42.887467Z",
-      "published_at": "2026-12-25T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Sok napsütést hoz Szegedre karácsony második napja",
-      "url": "https://szeged365.hu/2026/12/25/napsutest-hoz-szegedre-karacsony-masodik-napja/"
-    },
-    {
-      "first_seen": "2026-12-25T16:02:39.267729Z",
-      "published_at": "2026-12-25T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Idén sem lesz fehér karácsony Szegeden, csak a hegycsúcsokon esett hó Magyarországon",
-      "url": "https://szeged365.hu/2026/12/25/iden-sem-lesz-feher-karacsony-szegeden-csak-a-hegycsucsokon-esett-ho/"
-    },
-    {
-      "first_seen": "2026-12-25T16:02:39.267729Z",
-      "published_at": "2026-12-25T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "„Olyan egyetemet szeretnék, ahol jó lenni, jó tanulni és jó dolgozni” – nagy tervekkel készülhet az SZTE jövőjére Prof. Dr. Karsai Krisztina",
-      "url": "https://szeged365.hu/2026/12/25/olyan-egyetemet-szeretnek-ahol-jo-lenni-jo-tanulni-es-jo-dolgozni-nagy-tervekkel-keszulhet-az-szte-jovojere-prof-dr-karsai-krisztina/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:02:57.339669Z"
+  "updated_at": "2026-12-29T10:03:11.349955Z"
 }

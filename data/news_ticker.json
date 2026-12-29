@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T13:00:42.856835Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Imádják a szegediek: előbb egy hóember, majd Grincs is beköltözött egy társasház építkezésére (videó)",
+      "url": "https://szeged365.hu/2026/12/22/imadjak-a-szegediek-elobb-egy-hoember-majd-grincs-is-bekoltozott-egy-tarsashaz-epitkezesere-video/"
+    },
+    {
       "first_seen": "2026-12-29T10:03:11.349955Z",
       "published_at": "2026-12-29T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Vízmelegítő miatt riasztották a tűzoltókat Szegeden: egy társasház fürdőszobájában volt gond",
       "url": "https://szeged365.hu/2026/12/26/vizmelegito-miatt-riasztottak-a-tuzoltokat-szegeden-egy-tarsashaz-furdoszobajaban-volt-gond/"
-    },
-    {
-      "first_seen": "2026-12-26T07:02:47.597615Z",
-      "published_at": "2026-12-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: karácsony második napján napfényes lesz a Napfény Városa, 55 éves lett Jared Leto",
-      "url": "https://szeged365.hu/2026/12/26/napi-pakk-karacsony-masodik-napjan-napfenyes-lesz-a-napfeny-varosa-55-eves-lett-jared-leto/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T10:03:11.349955Z"
+  "updated_at": "2026-12-29T13:00:42.856835Z"
 }

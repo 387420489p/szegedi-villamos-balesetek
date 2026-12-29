@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T16:06:58.362705Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Pofátlan parkolás: kicsi az autó, mégis el tudott foglalni két helyet egy szegedi áruház parkolójában (fotó)",
+      "url": "https://szeged365.hu/2026/12/29/pofatlan-parkolas-kicsi-az-auto-megis-el-tudott-foglalni-ket-helyet-egy-szegedi-aruhaz-parkolojaban-foto/"
+    },
+    {
+      "first_seen": "2026-12-29T16:06:58.362705Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Adatbiztonsági incidens ért egy Szegeden is működő önkiszolgáló mosodahálózatot",
+      "url": "https://szeged365.hu/2026/12/29/adatbiztonsagi-incidens-ert-egy-szegeden-is-mukodo-onkiszolgalo-mosodahalozatot/"
+    },
+    {
       "first_seen": "2026-12-29T13:00:42.856835Z",
       "published_at": "2026-12-22T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Karácsony másnapján is vonultak a tűzoltók és a rendőrök: a szegedi Kukorica utcában intézkedtek",
       "url": "https://szeged365.hu/2026/12/26/karacsony-masnapjan-is-vonultak-a-tuzoltok-es-a-rendorok-a-szegedi-kukorica-utcaban-intezkedtek/"
-    },
-    {
-      "first_seen": "2026-12-26T13:09:25.113327Z",
-      "published_at": "2026-12-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szürreál az ünnepekre: nem törődött bele a szegedi fiatal a karácsonyi boltzárba, behajtott kocsival a lezárt Árkádba",
-      "url": "https://szeged365.hu/2026/12/26/szurreal-az-unnepekre-nem-torodott-bele-a-szegedi-fiatal-a-karacsonyi-boltzarba-behajtott-kocsival-a-lezart-arkadba/"
-    },
-    {
-      "first_seen": "2026-12-26T10:05:57.076083Z",
-      "published_at": "2026-12-26T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Vízmelegítő miatt riasztották a tűzoltókat Szegeden: egy társasház fürdőszobájában volt gond",
-      "url": "https://szeged365.hu/2026/12/26/vizmelegito-miatt-riasztottak-a-tuzoltokat-szegeden-egy-tarsashaz-furdoszobajaban-volt-gond/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T13:00:42.856835Z"
+  "updated_at": "2026-12-29T16:06:58.362705Z"
 }

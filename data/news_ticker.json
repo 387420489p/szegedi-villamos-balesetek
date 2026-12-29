@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T07:02:57.339669Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegeden, Pécsen és Szombathelyen 2014-ben volt utoljára havas a szilveszter",
+      "url": "https://szeged365.hu/2026/12/29/szegeden-pecsen-es-szombathelyen-2014-ben-volt-utoljara-havas-a-szilveszter/"
+    },
+    {
+      "first_seen": "2026-12-29T07:02:57.339669Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Több járművet is bevet a MÁV a szegedi vonalon: változik a vonatok és az autóbuszok menetrendje szilveszterkor és újévkor",
+      "url": "https://szeged365.hu/2026/12/29/tobb-jarmuvet-is-bevet-a-mav-a-szegedi-vonalon-valtozik-a-vonatok-es-az-autobuszok-menetrendje-szilveszterkor-es-ujevkor-2/"
+    },
+    {
+      "first_seen": "2026-12-29T07:02:57.339669Z",
+      "published_at": "2026-12-29T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: napos-felhős idővel folytatódik a hét Szegeden, 54 éve született Jude Law",
+      "url": "https://szeged365.hu/2026/12/29/napi-pakk-napos-felhos-idovel-folytatodik-a-het-szegeden-54-eve-szuletett-jude-law/"
+    },
+    {
+      "first_seen": "2026-12-29T07:02:57.339669Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Baleset történt Algyőnél: letért az útról egy autó, a tetejére borult (frissítve)",
+      "url": "https://szeged365.hu/2026/12/28/baleset-tortent-algyonel-letert-az-utrol-egy-auto/"
+    },
+    {
+      "first_seen": "2026-12-29T07:02:57.339669Z",
+      "published_at": "2026-12-17T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: enyhe, napsütéses időt hoz a csütörtök, folytatódik a Szeged Advent és az egyenruhások karácsonyi véradó akciója",
+      "url": "https://szeged365.hu/2026/12/17/napi-pakk-enyhe-napsuteses-idot-hoz-a-csutortok-folytatodik-a-szeged-advent-es-az-egyenruhasok-karacsonyi-verado-akcioja/"
+    },
+    {
+      "first_seen": "2026-12-29T07:02:57.339669Z",
+      "published_at": "2026-12-28T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Show must go on: Magyar Péter házánál videózott a volt szegedi önkormányzati képviselő, a miniszterelnök ki is akadt, mert csak a 18 éves fia volt otthon",
+      "url": "https://szeged365.hu/2026/12/28/show-must-go-on-szabo-balint-magyar-peter-hazanal-videozott-a-miniszterelnok-ki-is-akadt-mert-csak-a-18-eves-fia-volt-otthon/"
+    },
+    {
       "first_seen": "2026-12-28T19:02:57.120515Z",
       "published_at": "2026-12-28T00:00:00",
       "reason": "prefiltered",
@@ -271,56 +319,8 @@
       "source_name": "Szeged365",
       "title": "„Olyan egyetemet szeretnék, ahol jó lenni, jó tanulni és jó dolgozni” – nagy tervekkel készülhet az SZTE jövőjére Prof. Dr. Karsai Krisztina",
       "url": "https://szeged365.hu/2026/12/25/olyan-egyetemet-szeretnek-ahol-jo-lenni-jo-tanulni-es-jo-dolgozni-nagy-tervekkel-keszulhet-az-szte-jovojere-prof-dr-karsai-krisztina/"
-    },
-    {
-      "first_seen": "2026-12-25T16:02:39.267729Z",
-      "published_at": "2026-12-25T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi cukiság: a Szegedi Vadaspark lakói is kibontották karácsonyi ajándékaikat (videó)",
-      "url": "https://szeged365.hu/2026/12/25/napi-cukisag-a-szegedi-vadaspark-lakoi-is-kibontottak-karacsonyi-ajandekaikat-video/"
-    },
-    {
-      "first_seen": "2026-12-25T13:06:06.851355Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "#SMART SZEGED",
-      "url": "https://szeged365.hu/smartszeged/"
-    },
-    {
-      "first_seen": "2026-12-25T10:09:52.922026Z",
-      "published_at": "2026-12-25T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Balesettel indult karácsony első napja: öt autó ütközött az M5-ösön",
-      "url": "https://szeged365.hu/2026/12/25/balesettel-indult-karacsony-elso-napja-ot-auto-utkozott-az-m5-oson/"
-    },
-    {
-      "first_seen": "2026-12-25T07:08:06.095279Z",
-      "published_at": "2026-12-25T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: boldog karácsonyt, Szeged365 Family! Napos-felhővel, és egy kis széllel köszönt ránk az ünnep Szegeden",
-      "url": "https://szeged365.hu/2026/12/25/napi-pakk-boldog-karacsonyt-szeged365-family-napos-felhovel-es-egy-kis-szellel-koszont-rank-az-unnep-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-25T07:08:06.095279Z",
-      "published_at": "2026-12-14T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Óriásit pörgött a Legszegedibb Szegediek 2026-os közönségszavazása! Rettentően büszkék vagyunk: több mint százezer voks után megvannak az idei győztesek!",
-      "url": "https://szeged365.hu/2026/12/14/oriasit-porgott-a-legszegedibb-szegediek-2026-os-kozonsegszavazasa-rettentoen-buszkek-vagyunk-tobb-mint-szazezer-voks-utan-megvannak-az-idei-gyoztesek/"
-    },
-    {
-      "first_seen": "2026-12-24T19:07:00.311384Z",
-      "published_at": "2026-12-24T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napos, olykor kissé felhős időnk lesz karácsony napján Szegeden",
-      "url": "https://szeged365.hu/2026/12/24/napos-olykor-kisse-felhos-idonk-lesz-karacsony-napjan-szegeden/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-28T19:02:57.120515Z"
+  "updated_at": "2026-12-29T07:02:57.339669Z"
 }

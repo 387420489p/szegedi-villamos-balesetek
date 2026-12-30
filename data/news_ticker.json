@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-30T10:07:02.839442Z",
+      "published_at": "2026-12-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Városunk az élbolyban: Egerben, Gyulán és Szegeden szilveszterezik a legtöbb belföldi utazó",
+      "url": "https://szeged365.hu/2026/12/30/varosunk-az-elbolyban-egerben-gyulan-es-szegeden-szilveszterezik-a-legtobb-belfoldi-utazo/"
+    },
+    {
+      "first_seen": "2026-12-30T10:07:02.839442Z",
+      "published_at": "2026-12-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Kezdjük az új évet tudatosabban! Szegeden abban is segítenek, hogy eligazodjunk a különböző laborvizsgálatok között (videó)",
+      "url": "https://szeged365.hu/2026/12/30/nem-tudod-milyen-laborvizsgalatra-lenne-szukseged-szegeden-abban-is-segitenek-hogy-merre-indulj-el-video/"
+    },
+    {
+      "first_seen": "2026-12-30T10:07:02.839442Z",
+      "published_at": "2026-12-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Mesterséges intelligenciával támogatott, háromdimenziós sejtkultúrákat vizsgáló platformot fejlesztenek a szegedi kutatók",
+      "url": "https://szeged365.hu/2026/12/30/mesterseges-intelligenciaval-tamogatott-haromdimenzios-sejtkulturakat-vizsgalo-platformot-fejlesztenek-a-szegedi-kutatok/"
+    },
+    {
       "first_seen": "2026-12-30T07:03:14.367850Z",
       "published_at": "2026-12-30T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szürreális decemberben: ellepték a szúnyogok Szegedet, érdemes vigyázni velük",
       "url": "https://szeged365.hu/2026/12/27/szurrealis-decemberben-elleptek-a-szunyogok-szegedet-erdemes-vigyazni-veluk/"
-    },
-    {
-      "first_seen": "2026-12-27T16:00:43.477634Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Most kaptuk: ráfutásos baleset történt az 55-ösön, rendőrök irányítják a forgalmat (frissítve)",
-      "url": "https://szeged365.hu/2026/12/27/most-kaptuk-rafutasos-baleset-tortent-az-55-oson-rendorok-iranyitjak-a-forgalmat/"
-    },
-    {
-      "first_seen": "2026-12-27T16:00:43.477634Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Indul a nagy projekt: felújítják a szegedi Belvárosi hidat",
-      "url": "https://szeged365.hu/2026/12/27/indul-a-nagy-projekt-felujitjak-a-szegedi-belvarosi-hidat/"
-    },
-    {
-      "first_seen": "2026-12-27T13:07:38.950177Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "GTA magyar módra: ittasan, csupasz felnin, forgalommal szemben hajtott egy autós az M6-oson (videó+fotók)",
-      "url": "https://szeged365.hu/2026/12/27/gta-magyar-modra-ittasan-csupasz-felnin-forgalommal-szemben-hajtott-egy-autos-az-m6-oson-videofotok/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T07:03:14.367850Z"
+  "updated_at": "2026-12-30T10:07:02.839442Z"
 }

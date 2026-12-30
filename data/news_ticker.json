@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-30T19:00:35.357976Z",
+      "published_at": "2026-12-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Felhős, borongós, és szeles időben telik majd a szilveszter Szegeden",
+      "url": "https://szeged365.hu/2026/12/30/felhos-borongos-es-szeles-idoben-telik-majd-a-szilveszter-szegeden/"
+    },
+    {
       "first_seen": "2026-12-30T16:06:32.408336Z",
       "published_at": "2026-12-30T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: marad a hideg erős széllel, a parkolás ma már nem ingyenes Szegeden",
       "url": "https://szeged365.hu/2026/12/28/napi-pakk-marad-a-hideg-eros-szellel-a-parkolas-mar-nem-ingyenes/"
-    },
-    {
-      "first_seen": "2026-12-28T07:00:59.716016Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 Kikapcs: fényárban úszó Szili, adventi forgatag és fergeteges bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
-      "url": "https://szeged365.hu/2026/12/18/szeged365-kikapcs-fenyarban-uszo-szili-adventi-forgatag-es-fergeteges-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T16:06:32.408336Z"
+  "updated_at": "2026-12-30T19:00:35.357976Z"
 }

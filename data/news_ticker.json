@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-30T16:06:32.408336Z",
+      "published_at": "2026-12-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Hátvakaró vagy finom falat? Különleges ajándékot kaptak a Szegedi Vadaspark lakói (videó)",
+      "url": "https://szeged365.hu/2026/12/30/hatvakaro-vagy-finom-falat-kulonleges-ajandekot-kaptak-a-szegedi-vadaspark-lakoi-video/"
+    },
+    {
       "first_seen": "2026-12-30T13:06:00.392683Z",
       "published_at": "2026-12-30T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szeged365 Kikapcs: fényárban úszó Szili, adventi forgatag és fergeteges bulik – mutatjuk, mivel pörög Szeged a hétvégén!",
       "url": "https://szeged365.hu/2026/12/18/szeged365-kikapcs-fenyarban-uszo-szili-adventi-forgatag-es-fergeteges-bulik-mutatjuk-mivel-porog-szeged-a-hetvegen/"
-    },
-    {
-      "first_seen": "2026-12-27T19:00:32.918957Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Esős, ködös, hideg idővel indul a hét Szegeden",
-      "url": "https://szeged365.hu/2026/12/27/esos-kodos-hideg-idovel-indul-a-het-szegeden/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:06:00.392683Z"
+  "updated_at": "2026-12-30T16:06:32.408336Z"
 }

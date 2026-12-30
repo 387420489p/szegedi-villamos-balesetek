@@ -7305,8 +7305,33 @@
       "status": "published",
       "summary": "A 3-as villamos elütött egy elé kanyarodó 13 éves kerékpáros fiút a Kálvária sugárút 92. előtt. A balesetben a fiú nyolc napon túl gyógyuló, súlyos sérüléseket szenvedett.",
       "updated_at": "2026-11-25T19:07:01.612563Z"
+    },
+    {
+      "confidence": 0.9,
+      "created_at": "2026-12-30T16:06:32.408336Z",
+      "event_date": "2026-12-30",
+      "event_time": null,
+      "event_type": "other",
+      "id": "szvb-20261230-001",
+      "injuries": "unknown",
+      "location": "Kossuth Lajos sugárút (Rókusi templomnál)",
+      "location_normalized": "kossuth lajos sugarut rokusi templomnal",
+      "mode": "tram",
+      "other_party": "unknown",
+      "sources": [
+        {
+          "added_at": "2026-12-30T16:06:32.408336Z",
+          "published_at": "2026-12-30T00:00:00",
+          "source_name": "Webrádió",
+          "title": "Baleset miatt áll a 2-es villamos forgalma Szegeden (Frissítve)",
+          "url": "https://webradio.hu/hirek/belfold/baleset-miatt-all-a-2-es-villamos-forgalma-szegeden-frissitve"
+        }
+      ],
+      "status": "published",
+      "summary": "2026. december 30-án, nem sokkal 14 óra előtt elesett egy utas a 2-es villamoson Szegeden, a Kossuth Lajos sugárúton, a Rókusi templomnál. A baleset miatt pótlóbuszok közlekedtek a Szeged Plaza és az Anna-kút között, és a forgalmi zavar negyed 3 után helyreállt.",
+      "updated_at": "2026-12-30T16:06:32.408336Z"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-25T19:07:01.612563+00:00"
+  "updated_at": "2026-12-30T16:06:32.408336+00:00"
 }

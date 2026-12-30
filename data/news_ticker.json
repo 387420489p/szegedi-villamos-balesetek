@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-30T13:06:00.392683Z",
+      "published_at": "2026-12-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Kigyulladt egy lakóház födémje Szegeden, Bakson is ház égett",
+      "url": "https://szeged365.hu/2026/12/30/kigyulladt-egy-lakohaz-fodemje-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-30T13:06:00.392683Z",
+      "published_at": "2026-12-30T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Aláírták a szerződést: érkeznek Szegedre is az alacsonypadlós, svájci motorvonatok",
+      "url": "https://szeged365.hu/2026/12/30/alairtak-a-szerzodest-erkeznek-szegedre-is-az-alacsonypadlos-svajci-motorvonatok/"
+    },
+    {
       "first_seen": "2026-12-30T10:07:02.839442Z",
       "published_at": "2026-12-30T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Esős, ködös, hideg idővel indul a hét Szegeden",
       "url": "https://szeged365.hu/2026/12/27/esos-kodos-hideg-idovel-indul-a-het-szegeden/"
-    },
-    {
-      "first_seen": "2026-12-27T16:00:43.477634Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Kerékpár- és sajtófotó-kiállítást is rendeznek jövőre a szegedi Móra Ferenc Múzeumban",
-      "url": "https://szeged365.hu/2026/12/27/kerekpar-es-sajtofoto-kiallitast-is-rendeznek-jovore-a-szegedi-mora-ferenc-muzeumban/"
-    },
-    {
-      "first_seen": "2026-12-27T16:00:43.477634Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szürreális decemberben: ellepték a szúnyogok Szegedet, érdemes vigyázni velük",
-      "url": "https://szeged365.hu/2026/12/27/szurrealis-decemberben-elleptek-a-szunyogok-szegedet-erdemes-vigyazni-veluk/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T10:07:02.839442Z"
+  "updated_at": "2026-12-30T13:06:00.392683Z"
 }

@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-31T19:07:09.562289Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szilveszteri „visszatekintés”: 6 percbe sűrítették Szeged 19 ezer évnyi történetét (videó)",
+      "url": "https://szeged365.hu/2026/12/31/szilveszteri-visszatekintes-6-percbe-suritettek-szeged-19-ezer-evnyi-tortenetet-video/"
+    },
+    {
+      "first_seen": "2026-12-31T19:07:09.562289Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Borongósan indul 2027 Szegeden, de délutánra akár a nap is kisüthet",
+      "url": "https://szeged365.hu/2026/12/31/borongosan-indul-2027-szegeden-de-delutanra-akar-a-nap-is-kisuthet/"
+    },
+    {
+      "first_seen": "2026-12-31T19:07:09.562289Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi cukiság: a Szegedi Vadaspark a lakóiról készült szilveszteri fotóalbummal búcsúztatta az évet (galéria)",
+      "url": "https://szeged365.hu/2026/12/31/napi-cukisag-a-szegedi-vadaspark-a-lakoirol-keszult-szilveszteri-fotoalbummal-bucsuztatta-az-evet-galeria/"
+    },
+    {
       "first_seen": "2026-12-31T16:00:17.874218Z",
       "published_at": "2026-12-31T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: enyhe, napsütéses időt hoz a csütörtök, folytatódik a Szeged Advent és az egyenruhások karácsonyi véradó akciója",
       "url": "https://szeged365.hu/2026/12/17/napi-pakk-enyhe-napsuteses-idot-hoz-a-csutortok-folytatodik-a-szeged-advent-es-az-egyenruhasok-karacsonyi-verado-akcioja/"
-    },
-    {
-      "first_seen": "2026-12-29T07:02:57.339669Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Show must go on: Magyar Péter házánál videózott a volt szegedi önkormányzati képviselő, a miniszterelnök ki is akadt, mert csak a 18 éves fia volt otthon",
-      "url": "https://szeged365.hu/2026/12/28/show-must-go-on-szabo-balint-magyar-peter-hazanal-videozott-a-miniszterelnok-ki-is-akadt-mert-csak-a-18-eves-fia-volt-otthon/"
-    },
-    {
-      "first_seen": "2026-12-28T19:02:57.120515Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szó szerint “letarolta” valaki a parkolásgátló oszlopokat a szegedi Székely soron (fotók)",
-      "url": "https://szeged365.hu/2026/12/28/szo-szerint-letarolta-valaki-a-parkolasgatlo-oszlopokat-a-szegedi-szekely-soron-fotok/"
-    },
-    {
-      "first_seen": "2026-12-28T19:02:57.120515Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Végre van elég víz a Tiszában: ma útra keltek Csongrádról a 570 tonnás ipari reaktort szállító bárkák (fotók)",
-      "url": "https://szeged365.hu/2026/12/28/vegre-van-eleg-viz-a-tiszaban-ma-utra-keltek-csongradrol-a-570-tonnas-ipari-reaktort-szallito-barkak/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:00:17.874218Z"
+  "updated_at": "2026-12-31T19:07:09.562289Z"
 }

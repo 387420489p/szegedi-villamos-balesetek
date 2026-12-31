@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-31T16:00:17.874218Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Újra lendületben a Táskás Ember: a két ünnep között ismét a 47-es mellett futott a szegedi Forrest Gump",
+      "url": "https://szeged365.hu/2026/12/31/ujra-lenduletben-a-taskas-ember-a-ket-unnep-kozott-ismet-a-47-es-mellett-futott-a-szegedi-forrest-gump/"
+    },
+    {
       "first_seen": "2026-12-31T13:04:51.346058Z",
       "published_at": "2027-02-16T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Végre van elég víz a Tiszában: ma útra keltek Csongrádról a 570 tonnás ipari reaktort szállító bárkák (fotók)",
       "url": "https://szeged365.hu/2026/12/28/vegre-van-eleg-viz-a-tiszaban-ma-utra-keltek-csongradrol-a-570-tonnas-ipari-reaktort-szallito-barkak/"
-    },
-    {
-      "first_seen": "2026-12-28T19:02:57.120515Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egy picit enyhébb, napos-felhős időt hoz a kedd Szegedre",
-      "url": "https://szeged365.hu/2026/12/28/egy-picit-enyhebb-napos-felhos-idot-hoz-a-kedd-szegedre/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T13:04:51.346058Z"
+  "updated_at": "2026-12-31T16:00:17.874218Z"
 }

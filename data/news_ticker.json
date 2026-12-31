@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-31T07:01:35.909618Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Kitartó küzdelem után sem sikerült itthon tartani a 2 pontot, nem tudott visszavágni a Szedeák a Kaposvárnak Szegeden",
+      "url": "https://szeged365.hu/2026/12/31/kitarto-kuzdelem-utan-sem-sikerult-itthon-tartani-a-2-pontot-nem-tudott-visszavagni-a-szedeak-a-kaposvarnak-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-31T07:01:35.909618Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "2026 utolsó napi pakkja: borongós időt hoz a szilveszter Szegedre, változik a közlekedés menetrendje, és buli lesz a Széchenyi téren",
+      "url": "https://szeged365.hu/2026/12/31/2026-utolso-napi-pakkja-borongos-idot-hoz-a-szilveszter-szegedre-valtozik-a-kozlekedes-menetrendje-es-buli-lesz-a-szechenyi-teren/"
+    },
+    {
+      "first_seen": "2026-12-31T07:01:35.909618Z",
+      "published_at": "2026-12-19T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: kora tavaszias időt, 12 fokot hoz a szombat Szegedre, visszatér Fény Szili a városunkba",
+      "url": "https://szeged365.hu/2026/12/19/napi-pakk-kora-tavaszias-idot-12-fokot-hoz-a-szombat-szegedre-es-visszater-feny-szili-is-a-varosunkba/"
+    },
+    {
       "first_seen": "2026-12-30T19:00:35.357976Z",
       "published_at": "2026-12-30T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Egy éve van Szegeden ingyenes intim betét-automata a rászorulóknak: kiderült, mekkora szükség van rá",
       "url": "https://szeged365.hu/2026/12/28/egy-eve-van-szegeden-ingyenes-intim-betet-automata-a-raszoruloknak-kiderult-mekkora-szukseg-van-ra/"
-    },
-    {
-      "first_seen": "2026-12-28T10:05:09.833885Z",
-      "published_at": "2026-12-27T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: újabb hidegfront érkezik, még tart a téli szünet, ritkábbak az SZKT járatai",
-      "url": "https://szeged365.hu/2026/12/27/napi-pakk-ujabb-hidegfront-erkezik-meg-tart-a-teli-szunet-ritkabbak-az-szkt-jaratai/"
-    },
-    {
-      "first_seen": "2026-12-28T10:05:09.833885Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Tüzes hétfő: ruzsai és szegedi tűzoltókat riasztottak Csólyospálosra, melléképületek kaptak lángra, amik éghető anyagokkal voltak tele",
-      "url": "https://szeged365.hu/2026/12/28/tuzes-hetfo-ruzsai-es-szegedi-tuzoltokat-riasztottak-csolyospalosra-mellekepuletek-kaptak-langra-amik-egheto-anyagokkal-voltak-tele/"
-    },
-    {
-      "first_seen": "2026-12-28T07:00:59.716016Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: marad a hideg erős széllel, a parkolás ma már nem ingyenes Szegeden",
-      "url": "https://szeged365.hu/2026/12/28/napi-pakk-marad-a-hideg-eros-szellel-a-parkolas-mar-nem-ingyenes/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-30T19:00:35.357976Z"
+  "updated_at": "2026-12-31T07:01:35.909618Z"
 }

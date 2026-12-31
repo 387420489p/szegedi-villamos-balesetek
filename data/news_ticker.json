@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-31T10:02:33.349969Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegedi papucs ihlette épület nőhetne ki a Centrum-gödörből? Különleges javaslattal állt elő a KAAS Otthon csapata",
+      "url": "https://szeged365.hu/2026/12/31/szegedi-papucs-ihlette-epulet-nohetne-ki-a-centrum-godorbol-kulonleges-javaslattal-allt-elo-a-kaas-otthon-csapata/"
+    },
+    {
+      "first_seen": "2026-12-31T10:02:33.349969Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Holtan találtak egy nőt a szegedi Búvár-tóban (+18)",
+      "url": "https://szeged365.hu/2026/12/31/holtan-talaltak-egy-not-a-szegedi-buvar-toban-18/"
+    },
+    {
+      "first_seen": "2026-12-31T10:02:33.349969Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "„Szeretnénk ezzel is megköszönni azoknak a munkáját, akik az év utolsó napján is szolgálatot teljesítenek” – egy önzetlen felajánlásnak köszönhetően szilveszteri malacsülttel lepik meg az SBO dolgozóit Szegeden",
+      "url": "https://szeged365.hu/2026/12/31/szeretnenk-ezzel-is-megkoszonni-azoknak-a-munkajat-akik-az-ev-utolso-napjan-is-szolgalatot-teljesitenek-egy-onzetlen-felajanlasnak-koszonhetoen-szilveszteri-malacsulttel-lepik-meg/"
+    },
+    {
       "first_seen": "2026-12-31T07:01:35.909618Z",
       "published_at": "2026-12-31T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Közeleg az óriásplakátok eltávolítására megadott határidő, súlyos büntetés jár érte, ha szabálytalanul fent maradnak",
       "url": "https://szeged365.hu/2026/12/28/kozeleg-az-oriasplakatok-eltavolitasara-megadott-hatarido-sulyos-buntetes-jar-erte-ha-szabalytalanul-fent-maradnak/"
-    },
-    {
-      "first_seen": "2026-12-28T13:06:47.838001Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szeged365 Kisokos: ne maradj virsli és pezsgő nélkül! Mutatjuk, mikor zárnak a szegedi boltok szilveszterkor",
-      "url": "https://szeged365.hu/2026/12/28/szeged365-kisokos-ne-maradj-virsli-es-pezsgo-nelkul-mutatjuk-mikor-zarnak-a-szegedi-boltok-szilveszterkor/"
-    },
-    {
-      "first_seen": "2026-12-28T13:06:47.838001Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Büntetőeljárás indult az a férfi ellen, aki gépkocsival hajtott be a szegedi bevásárlóközpont üvegajtaján – végül a pszichiátriai klinikára szállították",
-      "url": "https://szeged365.hu/2026/12/28/buntetoeljaras-indult-az-a-ferfi-ellen-aki-gepkocsival-hajtott-be-a-szegedi-bevasarlokozpont-uvegajtajan-vegul-a-pszichiatriai-klinikara-szallitottak/"
-    },
-    {
-      "first_seen": "2026-12-28T13:06:47.838001Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Egy éve van Szegeden ingyenes intim betét-automata a rászorulóknak: kiderült, mekkora szükség van rá",
-      "url": "https://szeged365.hu/2026/12/28/egy-eve-van-szegeden-ingyenes-intim-betet-automata-a-raszoruloknak-kiderult-mekkora-szukseg-van-ra/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:01:35.909618Z"
+  "updated_at": "2026-12-31T10:02:33.349969Z"
 }

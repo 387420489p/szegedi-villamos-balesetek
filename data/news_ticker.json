@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-31T13:04:51.346058Z",
+      "published_at": "2027-02-16T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Újabb lépés a Szeged–Temesvár vasúti összeköttetés felé: Romániában kiírták a közbeszerzést, akár új Maros-híd is épülhet",
+      "url": "https://szeged365.hu/2026/12/31/ujabb-lepes-a-szeged-temesvar-vasuti-osszekottetes-fele-romaniaban-kiirtak-a-kozbeszerzest-akar-uj-maros-hid-is-epulhet/"
+    },
+    {
+      "first_seen": "2026-12-31T13:04:51.346058Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Best of 2026: tömegbunyó karácsonyig, híd alá szorult rendőrautó és 294 milliós (!) megtekintés – köszönjük, Szeged365 Family!",
+      "url": "https://szeged365.hu/2026/12/31/best-of-2026-tomegbunyo-karacsonyig-hid-ala-szorult-rendorauto-es-294-millios-megtekintes-koszonjuk-szeged365-family/"
+    },
+    {
+      "first_seen": "2026-12-31T13:04:51.346058Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szeged365 Kikapcs, különkiadás: folyhat a pezsgő és indulhat a tánc, mutatjuk, milyen bulik várnak szilveszterkor Szegeden",
+      "url": "https://szeged365.hu/2026/12/31/szeged365-kikapcs-kulonkiadas-folyhat-a-pezsgo-es-indulhat-a-tanc-mutatjuk-milyen-bulik-varnak-szilveszterkor-szegeden/"
+    },
+    {
+      "first_seen": "2026-12-31T13:04:51.346058Z",
+      "published_at": "2026-12-31T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Egy szegedi lakásépítési projekttől is megvonta a kiemelt jelentőségű státuszt a kormány, 33-ból 28 beruházás esett el a felülvizsgálaton",
+      "url": "https://szeged365.hu/2026/12/31/egy-szegedi-lakasepitesi-projekttol-is-megvonta-a-kiemelt-jelentosegu-statuszt-a-kormany-33-bol-28-beruhazas-esett-el-a-felulvizsgalaton/"
+    },
+    {
       "first_seen": "2026-12-31T10:02:33.349969Z",
       "published_at": "2026-12-31T00:00:00",
       "reason": "prefiltered",
@@ -287,40 +319,8 @@
       "source_name": "Szeged365",
       "title": "Egy picit enyhébb, napos-felhős időt hoz a kedd Szegedre",
       "url": "https://szeged365.hu/2026/12/28/egy-picit-enyhebb-napos-felhos-idot-hoz-a-kedd-szegedre/"
-    },
-    {
-      "first_seen": "2026-12-28T19:02:57.120515Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "A szegediektől kér segítséget egy eltűnt lány családja, utolsó információjuk, hogy erre járt (fotó)",
-      "url": "https://szeged365.hu/2026/12/28/a-szegediektol-ker-segitseget-egy-eltunt-lany-csaladja-utolso-informaciojuk-hogy-erre-jart-foto/"
-    },
-    {
-      "first_seen": "2026-12-28T16:07:42.878279Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Közleményt adott ki a Külügyminisztérium, azt kérik, senki se utazzon most Kubába",
-      "url": "https://szeged365.hu/2026/12/28/kozlemenyt-adott-ki-a-kulugyminiszterium-azt-kerik-senki-se-utazzon-most-kubaba/"
-    },
-    {
-      "first_seen": "2026-12-28T13:06:47.838001Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Meghibásodott egy mozdony, késik a szegedi Napfény InterCity",
-      "url": "https://szeged365.hu/2026/12/28/meghibasodott-egy-mozdony-kesik-a-szegedi-napfeny-intercity/"
-    },
-    {
-      "first_seen": "2026-12-28T13:06:47.838001Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Közeleg az óriásplakátok eltávolítására megadott határidő, súlyos büntetés jár érte, ha szabálytalanul fent maradnak",
-      "url": "https://szeged365.hu/2026/12/28/kozeleg-az-oriasplakatok-eltavolitasara-megadott-hatarido-sulyos-buntetes-jar-erte-ha-szabalytalanul-fent-maradnak/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T10:02:33.349969Z"
+  "updated_at": "2026-12-31T13:04:51.346058Z"
 }

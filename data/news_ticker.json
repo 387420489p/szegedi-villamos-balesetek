@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T10:02:07.866125Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szeged365 Kisokos: minimálbér, adók, családtámogatások, szegedi fejlesztések – összegyűjtöttük, mi mindenre számíthatunk 2027-ben!",
+      "url": "https://szeged365.hu/2027/01/01/szeged365-kisokos-minimalber-adok-csaladtamogatasok-szegedi-fejlesztesek-osszegyujtottuk-mi-mindenre-szamithatunk-2027-ben/"
+    },
+    {
       "first_seen": "2027-01-01T07:05:07.896511Z",
       "published_at": "2027-01-01T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szegeden, Pécsen és Szombathelyen 2014-ben volt utoljára havas a szilveszter",
       "url": "https://szeged365.hu/2026/12/29/szegeden-pecsen-es-szombathelyen-2014-ben-volt-utoljara-havas-a-szilveszter/"
-    },
-    {
-      "first_seen": "2026-12-29T07:02:57.339669Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Több járművet is bevet a MÁV a szegedi vonalon: változik a vonatok és az autóbuszok menetrendje szilveszterkor és újévkor",
-      "url": "https://szeged365.hu/2026/12/29/tobb-jarmuvet-is-bevet-a-mav-a-szegedi-vonalon-valtozik-a-vonatok-es-az-autobuszok-menetrendje-szilveszterkor-es-ujevkor-2/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T07:05:07.896511Z"
+  "updated_at": "2027-01-01T10:02:07.866125Z"
 }

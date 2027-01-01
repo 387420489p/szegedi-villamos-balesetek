@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T19:01:18.347412Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Halálos vonatgázolás történt: elütött egy embert a szegedi Napfény InterCity",
+      "url": "https://szeged365.hu/2027/01/01/halalos-vonatgazolas-tortent-elutott-egy-embert-a-szegedi-napfeny-intercity/"
+    },
+    {
+      "first_seen": "2027-01-01T19:01:18.347412Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Mediterrán ciklon hoz nagy esőt Szegedre az év második napján",
+      "url": "https://szeged365.hu/2027/01/01/mediterran-ciklon-hoz-nagy-esot-szegedre-az-ev-masodik-napjan/"
+    },
+    {
+      "first_seen": "2027-01-01T19:01:18.347412Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Leesett egy 16 éves lány egy vásárhelyi társasház 5. emeletéről",
+      "url": "https://szeged365.hu/2027/01/01/kiesett-egy-16-eves-lany-egy-vasarhelyi-tarsashaz-5-emeleterol/"
+    },
+    {
       "first_seen": "2027-01-01T16:03:41.887018Z",
       "published_at": "2027-01-01T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Adatbiztonsági incidens ért egy Szegeden is működő önkiszolgáló mosodahálózatot",
       "url": "https://szeged365.hu/2026/12/29/adatbiztonsagi-incidens-ert-egy-szegeden-is-mukodo-onkiszolgalo-mosodahalozatot/"
-    },
-    {
-      "first_seen": "2026-12-29T13:00:42.856835Z",
-      "published_at": "2026-12-22T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Imádják a szegediek: előbb egy hóember, majd Grincs is beköltözött egy társasház építkezésére (videó)",
-      "url": "https://szeged365.hu/2026/12/22/imadjak-a-szegediek-elobb-egy-hoember-majd-grincs-is-bekoltozott-egy-tarsashaz-epitkezesere-video/"
-    },
-    {
-      "first_seen": "2026-12-29T10:03:11.349955Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Megáll az ész: erkélyről dobálták a pirotechnikai eszközöket Szegeden, az sem zavarta az illetőket, hogy kerékpárosok és gyalogosok közlekedtek az utcán",
-      "url": "https://szeged365.hu/2026/12/29/megall-az-esz-erkelyrol-dobaltak-a-pirotechnikai-eszkozoket-szegeden-az-sem-zavarta-az-illetoket-hogy-kerekparosok-es-gyalogosok-kozlekedtek-az-utcan/"
-    },
-    {
-      "first_seen": "2026-12-29T10:03:11.349955Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegeden szerzett PhD fokozatot, most a KDNP történelmének első női frakcióvezetője lesz: Juhász Hajnalka váltja a parlamentben Rétvári Bencét",
-      "url": "https://szeged365.hu/2026/12/29/szegeden-szerzett-phd-fokozatot-most-a-kdnp-tortenelmenek-elso-noi-frakciovezetoje-lesz-juhasz-hajnalka-valtja-a-parlamentben-retvari-bencet/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T16:03:41.887018Z"
+  "updated_at": "2027-01-01T19:01:18.347412Z"
 }

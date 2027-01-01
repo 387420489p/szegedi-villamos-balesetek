@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T16:03:41.887018Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegedre is érkezik A diótörő a Szentpétervári Balett Társulat előadásában",
+      "url": "https://szeged365.hu/2027/01/01/szegedre-is-erkezik-a-diotoro-a-szentpetervari-balett-tarsulat-eloadasaban/"
+    },
+    {
       "first_seen": "2027-01-01T13:04:08.338862Z",
       "published_at": "2027-01-01T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Szegeden szerzett PhD fokozatot, most a KDNP történelmének első női frakcióvezetője lesz: Juhász Hajnalka váltja a parlamentben Rétvári Bencét",
       "url": "https://szeged365.hu/2026/12/29/szegeden-szerzett-phd-fokozatot-most-a-kdnp-tortenelmenek-elso-noi-frakciovezetoje-lesz-juhasz-hajnalka-valtja-a-parlamentben-retvari-bencet/"
-    },
-    {
-      "first_seen": "2026-12-29T10:03:11.349955Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Lecsúszott a rézsűn és felborult egy személyautó az M0-s és az M5-ös autópálya csomópontjánál, a Szeged felé vezető lehajtón",
-      "url": "https://szeged365.hu/2026/12/29/lecsuszott-a-rezsun-es-felborult-egy-szemelyauto-az-m0-s-es-az-m5-os-autopalya-csomopontjanal-a-szeged-fele-vezeto-lehajton/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T13:04:08.338862Z"
+  "updated_at": "2027-01-01T16:03:41.887018Z"
 }

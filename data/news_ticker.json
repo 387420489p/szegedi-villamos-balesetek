@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T13:04:08.338862Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Gólyahír: megérkezett Csongrád-Csanád megye idei, első babája Szegeden!",
+      "url": "https://szeged365.hu/2027/01/01/golyahir-megerkezett-csongrad-csanad-megye-idei-elso-babaja-szegeden/"
+    },
+    {
+      "first_seen": "2027-01-01T13:04:08.338862Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Szegedi Pletykák: “a klasszikus, hogy le fogok fogyni” – avagy lássuk, mik a szegediek újévi fogadalmai (videó)",
+      "url": "https://szeged365.hu/2027/01/01/szegedi-pletykak-a-klasszikus-hogy-le-fogok-fogyni-avagy-lassuk-mik-a-szegediek-ujevi-fogadalmai-video/"
+    },
+    {
       "first_seen": "2027-01-01T10:02:07.866125Z",
       "published_at": "2027-01-01T00:00:00",
       "reason": "prefiltered",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Lecsúszott a rézsűn és felborult egy személyautó az M0-s és az M5-ös autópálya csomópontjánál, a Szeged felé vezető lehajtón",
       "url": "https://szeged365.hu/2026/12/29/lecsuszott-a-rezsun-es-felborult-egy-szemelyauto-az-m0-s-es-az-m5-os-autopalya-csomopontjanal-a-szeged-fele-vezeto-lehajton/"
-    },
-    {
-      "first_seen": "2026-12-29T10:03:11.349955Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Igazán büszkék lehetünk: az év férfi utánpótlás evezőse lett a szegedi Moór Ádám, aki bronzérmet nyert az ifjúsági olimpián",
-      "url": "https://szeged365.hu/2026/12/29/igazan-buszkek-lehetunk-az-ev-ferfi-utanpotlas-evezose-lett-a-szegedi-moor-adam-aki-bronzermet-nyert-az-ifjusagi-olimpian/"
-    },
-    {
-      "first_seen": "2026-12-29T07:02:57.339669Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Szegeden, Pécsen és Szombathelyen 2014-ben volt utoljára havas a szilveszter",
-      "url": "https://szeged365.hu/2026/12/29/szegeden-pecsen-es-szombathelyen-2014-ben-volt-utoljara-havas-a-szilveszter/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T10:02:07.866125Z"
+  "updated_at": "2027-01-01T13:04:08.338862Z"
 }

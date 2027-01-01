@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T07:05:07.896511Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Íme 2027 első napi pakkja: Boldog új évet, Szeged!",
+      "url": "https://szeged365.hu/2027/01/01/ime-2027-elso-napi-pakkja-boldog-uj-evet-szeged/"
+    },
+    {
+      "first_seen": "2027-01-01T07:05:07.896511Z",
+      "published_at": "2026-12-21T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: tavaszias, esős idővel indítjuk a hetet Szegeden, és ma is utazhatunk Fény Szilivel",
+      "url": "https://szeged365.hu/2026/12/21/napi-pakk-tavaszias-esos-idovel-inditjuk-a-hetet-szegeden-es-ma-is-utazhatunk-feny-szilivel/"
+    },
+    {
+      "first_seen": "2027-01-01T07:05:07.896511Z",
+      "published_at": "2026-12-22T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: hűvösebb lesz az idő, még mindig várnak minden szegedit a jótékonysági véradásra",
+      "url": "https://szeged365.hu/2026/12/22/napi-pakk-huvosebb-lesz-az-ido-meg-mindig-varnak-minden-szegedit-a-jotekonysagi-veradasra/"
+    },
+    {
       "first_seen": "2026-12-31T19:07:09.562289Z",
       "published_at": "2026-12-31T00:00:00",
       "reason": "prefiltered",
@@ -295,32 +319,8 @@
       "source_name": "Szeged365",
       "title": "Több járművet is bevet a MÁV a szegedi vonalon: változik a vonatok és az autóbuszok menetrendje szilveszterkor és újévkor",
       "url": "https://szeged365.hu/2026/12/29/tobb-jarmuvet-is-bevet-a-mav-a-szegedi-vonalon-valtozik-a-vonatok-es-az-autobuszok-menetrendje-szilveszterkor-es-ujevkor-2/"
-    },
-    {
-      "first_seen": "2026-12-29T07:02:57.339669Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: napos-felhős idővel folytatódik a hét Szegeden, 54 éve született Jude Law",
-      "url": "https://szeged365.hu/2026/12/29/napi-pakk-napos-felhos-idovel-folytatodik-a-het-szegeden-54-eve-szuletett-jude-law/"
-    },
-    {
-      "first_seen": "2026-12-29T07:02:57.339669Z",
-      "published_at": "2026-12-28T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Baleset történt Algyőnél: letért az útról egy autó, a tetejére borult (frissítve)",
-      "url": "https://szeged365.hu/2026/12/28/baleset-tortent-algyonel-letert-az-utrol-egy-auto/"
-    },
-    {
-      "first_seen": "2026-12-29T07:02:57.339669Z",
-      "published_at": "2026-12-17T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: enyhe, napsütéses időt hoz a csütörtök, folytatódik a Szeged Advent és az egyenruhások karácsonyi véradó akciója",
-      "url": "https://szeged365.hu/2026/12/17/napi-pakk-enyhe-napsuteses-idot-hoz-a-csutortok-folytatodik-a-szeged-advent-es-az-egyenruhasok-karacsonyi-verado-akcioja/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-31T19:07:09.562289Z"
+  "updated_at": "2027-01-01T07:05:07.896511Z"
 }

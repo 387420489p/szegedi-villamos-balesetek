@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-02T16:08:02.457926Z",
+      "published_at": "2027-01-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi trash, újévi kiadás: olvasói fotókon mutatjuk, milyen volt a helyzet Szeged belvárosában a szilveszteri buli után (galéria)",
+      "url": "https://szeged365.hu/2027/01/02/napi-trash-ujevi-kiadas-olvasoi-fotokon-mutatjuk-milyen-volt-a-helyzet-szeged-belvarosaban-a-szilveszteri-buli-utan-galeria/"
+    },
+    {
       "first_seen": "2027-01-02T13:07:16.416819Z",
       "published_at": "2027-01-01T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Bekrepált a fék a Napfény Intercity-n, késésekre kell számítani",
       "url": "https://szeged365.hu/2026/12/29/bekrepalt-a-fek-a-napfeny-intercity-n-kesesekre-kell-szamitani/"
-    },
-    {
-      "first_seen": "2026-12-30T07:03:14.367850Z",
-      "published_at": "2026-12-18T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napi pakk: marad a kora tavaszias idő, ma este is fényfestés lesz a Dóm falán",
-      "url": "https://szeged365.hu/2026/12/18/napi-pakk-marad-a-kora-tavaszias-ido-ma-este-is-fenyfestes-lesz-a-dom-falan/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T13:07:16.416819Z"
+  "updated_at": "2027-01-02T16:08:02.457926Z"
 }

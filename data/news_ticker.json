@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-02T19:06:29.971336Z",
+      "published_at": "2027-01-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vasárnap csapadékos, télies időre számíthatunk Szegeden",
+      "url": "https://szeged365.hu/2027/01/02/vasarnap-csapadekos-telies-idore-szamithatunk-szegeden/"
+    },
+    {
       "first_seen": "2027-01-02T16:08:02.457926Z",
       "published_at": "2027-01-02T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: melegfront érkezik, még tart a téli szünet, másként járnak a vonatok és a villamosok",
       "url": "https://szeged365.hu/2026/12/30/napi-pakk-melegfront-erkezik-meg-tart-a-teli-szunet-maskent-jarnak-a-vonatok-es-a-villamosok/"
-    },
-    {
-      "first_seen": "2026-12-30T07:03:14.367850Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Bekrepált a fék a Napfény Intercity-n, késésekre kell számítani",
-      "url": "https://szeged365.hu/2026/12/29/bekrepalt-a-fek-a-napfeny-intercity-n-kesesekre-kell-szamitani/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T16:08:02.457926Z"
+  "updated_at": "2027-01-02T19:06:29.971336Z"
 }

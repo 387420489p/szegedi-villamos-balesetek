@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-02T13:07:16.416819Z",
+      "published_at": "2027-01-01T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Gólyahír: megérkezett Csongrád-Csanád megye idei, első babája Szegeden!",
+      "url": "https://szeged365.hu/2027/01/01/golyahir-megerkezett-csongrad-csanad-megye-idei-elso-babaja-szegeden/"
+    },
+    {
+      "first_seen": "2027-01-02T13:07:16.416819Z",
+      "published_at": "2027-01-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Vitézy Dávid: Kiskunfélegyháza és Szeged között is közlekedhetnek a Svájcból érkező motorvonatok",
+      "url": "https://szeged365.hu/2027/01/02/vitezy-david-kiskunfelegyhaza-es-szeged-kozott-is-kozlekedhetnek-a-svajcbol-erkezo-motorvonatok/"
+    },
+    {
+      "first_seen": "2027-01-02T13:07:16.416819Z",
+      "published_at": "2027-01-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi cukiság: önkéntes tűzoltók és polgárőrök siettek egy fiatal hattyú segítségére Szegeden (videó)",
+      "url": "https://szeged365.hu/2027/01/02/napi-cukisag-onkentes-tuzoltok-es-polgarorok-siettek-egy-fiatal-hattyu-segitsegere-szegeden-video/"
+    },
+    {
       "first_seen": "2027-01-02T10:07:36.964011Z",
       "published_at": "2027-01-02T00:00:00",
       "reason": "prefiltered",
@@ -47,14 +71,6 @@
       "source_name": "Szeged365",
       "title": "Szegedre is érkezik A diótörő a Szentpétervári Balett Társulat előadásában",
       "url": "https://szeged365.hu/2027/01/01/szegedre-is-erkezik-a-diotoro-a-szentpetervari-balett-tarsulat-eloadasaban/"
-    },
-    {
-      "first_seen": "2027-01-01T13:04:08.338862Z",
-      "published_at": "2027-01-01T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Gólyahír: megérkezett Csongrád-Csanád megye idei, első babája Szegeden!",
-      "url": "https://szeged365.hu/2027/01/01/golyahir-megerkezett-csongrad-csanad-megye-idei-elso-babaja-szegeden/"
     },
     {
       "first_seen": "2027-01-01T13:04:08.338862Z",
@@ -303,24 +319,8 @@
       "source_name": "Szeged365",
       "title": "Napi pakk: marad a kora tavaszias idő, ma este is fényfestés lesz a Dóm falán",
       "url": "https://szeged365.hu/2026/12/18/napi-pakk-marad-a-kora-tavaszias-ido-ma-este-is-fenyfestes-lesz-a-dom-falan/"
-    },
-    {
-      "first_seen": "2026-12-29T19:09:51.374857Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Napos, majd borongósabb időt tartogat a szerda Szegedre, számottevő csapadék azonban nem várható",
-      "url": "https://szeged365.hu/2026/12/29/napos-majd-borongosabb-idot-tartogat-a-szerda-szegedre-szamottevo-csapadek-azonban-nem-varhato/"
-    },
-    {
-      "first_seen": "2026-12-29T19:09:51.374857Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "ai_rejected",
-      "source_name": "Szeged365",
-      "title": "GTA Szeged ’26: érkezzenek az év legabszurdabb és legmeredekebb autós ámokfutásai",
-      "url": "https://szeged365.hu/2026/12/29/gta-szeged-26-erkezzenek-az-ev-legabszurdabb-es-legmeredekebb-autos-amokfutasai/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T10:07:36.964011Z"
+  "updated_at": "2027-01-02T13:07:16.416819Z"
 }

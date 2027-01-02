@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-02T07:04:44.396611Z",
+      "published_at": "2027-01-02T00:00:00",
+      "reason": "prefiltered",
+      "source_name": "Szeged365",
+      "title": "Napi pakk: mediterrán ciklon hoz esőt Szegedre, néhány utcában ma már díjköteles a parkolás",
+      "url": "https://szeged365.hu/2027/01/02/napi-pakk-mediterran-ciklon-hoz-esot-szegedre-26-eve-ezen-a-napon-hunyt-el-zambo-jimmy/"
+    },
+    {
       "first_seen": "2027-01-01T19:01:18.347412Z",
       "published_at": "2027-01-01T00:00:00",
       "reason": "prefiltered",
@@ -311,16 +319,8 @@
       "source_name": "Szeged365",
       "title": "Pofátlan parkolás: kicsi az autó, mégis el tudott foglalni két helyet egy szegedi áruház parkolójában (fotó)",
       "url": "https://szeged365.hu/2026/12/29/pofatlan-parkolas-kicsi-az-auto-megis-el-tudott-foglalni-ket-helyet-egy-szegedi-aruhaz-parkolojaban-foto/"
-    },
-    {
-      "first_seen": "2026-12-29T16:06:58.362705Z",
-      "published_at": "2026-12-29T00:00:00",
-      "reason": "prefiltered",
-      "source_name": "Szeged365",
-      "title": "Adatbiztonsági incidens ért egy Szegeden is működő önkiszolgáló mosodahálózatot",
-      "url": "https://szeged365.hu/2026/12/29/adatbiztonsagi-incidens-ert-egy-szegeden-is-mukodo-onkiszolgalo-mosodahalozatot/"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T19:01:18.347412Z"
+  "updated_at": "2027-01-02T07:04:44.396611Z"
 }
